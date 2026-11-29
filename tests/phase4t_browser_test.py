@@ -2,20 +2,20 @@ from pathlib import Path
 import json,sys
 sys.path.insert(0,str(Path.home()/'.cache/phase4p-browser'))
 from playwright.sync_api import sync_playwright
-r=Path(__file__).resolve().parents[1];base='http://localhost:5213';checks=[]
+r=Path(__file__).resolve().parents[1];base='http://localhost:5214';checks=[]
 def check(ok,label):
  assert ok,label
  checks.append(label)
 with sync_playwright() as pw:
  browser=pw.chromium.launch(channel='msedge',headless=True)
  one=browser.new_context(viewport={'width':1440,'height':1000});page=one.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
- check(one.request.get(base+'/api/v1/system/health').json()['version']=='3.2.2','local version 3.2.2')
+ check(one.request.get(base+'/api/v1/system/health').json()['version']=='3.3.2','local version 3.3.2')
  check(one.request.get(base+'/api/v1/scoring/readiness').status==401,'anonymous scoring denied')
  check(one.request.post(base+'/Account/LocalGuest').status==400,'guest POST requires CSRF')
  page.goto(base+'/Account/Login');page.get_by_role('button',name='以本機訪客使用（免 Google 登入）').click();page.wait_for_url('**/StockAnalysis/Swing')
  owner1=page.locator('#swing-app').get_attribute('data-owner');check(bool(owner1),'guest Identity owner assigned')
  check('合成測試資料' in page.locator('body').inner_text(),'synthetic banner shown')
- cookies=one.cookies();check(any(c['name']=='WorkJournal.LocalGuest.322.Phase4T' and c['httpOnly'] for c in cookies),'isolated HttpOnly cookie')
+ cookies=one.cookies();check(any(c['name']=='WorkJournal.LocalGuest.332' and c['httpOnly'] for c in cookies),'isolated HttpOnly cookie')
  page.locator('#swing-query').fill('2330');page.locator('#swing-search-form').get_by_role('button').click();page.get_by_role('button',name='加入追蹤',exact=True).click()
  page.wait_for_selector('.swing-card .unified-score');panel=page.locator('.swing-card .unified-score').first;panel.locator('summary').click()
  text=panel.inner_text();check('LegacySwing75-v1' in text and 'V3EvidenceCandidate-v1' in text and 'NOT_PROMOTED' in text,'Swing dual model UI')
@@ -75,5 +75,5 @@ with sync_playwright() as pw:
 
  check(not errors,'browser has no script errors: '+str(errors))
  browser.close()
-(r/'artifacts/phase4t-browser.json').write_text(json.dumps({'version':'3.2.2','evidenceClass':'Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately','checks':checks,'count':len(checks),'status':'PASS'},ensure_ascii=False,indent=2),encoding='utf-8')
+(r/'artifacts/phase4t-browser.json').write_text(json.dumps({'version':'3.3.2','evidenceClass':'Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately','checks':checks,'count':len(checks),'status':'PASS'},ensure_ascii=False,indent=2),encoding='utf-8')
 print('Phase 4T local browser:',len(checks),'PASS')

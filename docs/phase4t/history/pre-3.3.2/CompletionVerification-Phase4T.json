@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "Phase4T-Completion-v1",
+  "specificationVersion": "3.3.2",
+  "deliveryVersion": "3.2.2",
+  "verifiedAt": "2026-11-29T19:28:39Z",
+  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "verifiedHeadSha": "c82b447c4db8a1648bbdc312cded2c4dbba5c9aa",
+  "inputVersions": [
+    "Phase4R-v1",
+    "V3EvidenceCandidate-v1",
+    "CandidateFeatureCatalog",
+    "TrendSample-v1",
+    "Phase4T-Protocol-v1"
+  ],
+  "evidenceClass": "Repository inspection; verified prior local execution receipts; exact-head remote CI",
+  "localComparison": {
+    "trackedFiles": 861,
+    "exactBlobs": 526,
+    "lineEndingOrBomOnly": 335,
+    "substantiveDifferences": 0,
+    "missing": 0,
+    "localGitHeadIsDeliverySource": false
+  },
+  "localEvidence": {
+    "verifiedLogHashes": 19,
+    "verifiedJsonReportDigests": 8,
+    "apiSqlChecks": 736,
+    "syntheticIdentityChecks": 127,
+    "candidateFormulaChecks": 107,
+    "browserChecks": 35,
+    "rerunThisAudit": false,
+    "administratorBrowserRendering": "SYNTHETIC_MOCK; server authorization separately tested"
+  },
+  "ci": {
+    "runId": 46246862299,
+    "url": "https://github.com/a7716013-stack/worklog/actions/runs/46246862299",
+    "headSha": "c82b447c4db8a1648bbdc312cded2c4dbba5c9aa",
+    "event": "pull_request",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "v3-research",
+        "id": 141295871784,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-pit-dataset",
+        "id": 141295871901,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "api-contract",
+        "id": 141295871924,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-authority-resolution",
+        "id": 141295871934,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v2-foundation",
+        "id": 141295871938,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "legacy-fast",
+        "id": 141295871944,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-real-data-contract",
+        "id": 141295871952,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "legacy-sql",
+        "id": 141295871957,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-model",
+        "id": 141295871971,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v2-evidence",
+        "id": 141295871972,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "build",
+        "id": 141295871980,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-closure",
+        "id": 141295871992,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-component-dataset",
+        "id": 141295872003,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v3-authority",
+        "id": 141295872024,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "legacy-golden-master",
+        "id": 141296269885,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "followupCommit": "Requires independent CI after upload"
+  },
+  "document": {
+    "path": "docs/phase4t/CompletionAudit-Phase4T.md",
+    "sha256": "0e154f90ef16436e91fd8119051f075d52d38108b988be18dbe5dc66ccf22791"
+  },
+  "parentEvidenceDigests": {
+    "engineering": "59251b325d544e3e9588c862ec585d3d8dd3742148a1825cbf083a0902b8cfd4",
+    "regression": "4223aa6751500a946c8d873f671667b3e54254910ca78e9069a3e94092ebbfd9"
+  },
+  "engineeringStatus": "COMPLETE_WITH_EXTERNAL_GATES_BLOCKED",
+  "blockingReasons": [
+    "INDEPENDENT_SCOPED_PROVIDER_RIGHTS_REQUIRED",
+    "SCOPE_ENVIRONMENT_RUN_CONSENT_REQUIRED",
+    "NO_APPROVED_SIX_COMPONENT_DATASET",
+    "HISTORICAL_AUTHORITY_AND_PIT_EVIDENCE_REQUIRED",
+    "REAL_BASELINE_OOS_SHADOW_NOT_RUN",
+    "INDEPENDENT_PROMOTION_ENABLE_APPROVAL_REQUIRED"
+  ],
+  "research": {
+    "approvedSixComponentDatasets": 0,
+    "baseline": "NOT_RUN",
+    "oos": "NOT_RUN",
+    "shadow": "BLOCKED_BY_DATA",
+    "promotion": "NOT_PROMOTED",
+    "candidatePrimary": "DENIED_NOT_PROMOTED",
+    "phase5": "LOCKED"
+  },
+  "changes": {
+    "api": "NONE_IN_COMPLETION_COMMIT",
+    "databaseMigration": false,
+    "productionDatabase": false,
+    "realAcquisition": 0,
+    "productionScheduler": "Disabled",
+    "deployment": "NOT_PERFORMED",
+    "release": "NOT_CREATED",
+    "merge": "NOT_PERFORMED"
+  }
+}

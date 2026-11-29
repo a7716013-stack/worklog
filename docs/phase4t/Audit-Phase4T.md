@@ -1,6 +1,6 @@
-# Phase 4T Architecture Audit — delivery 3.2.2
+# Phase 4T Architecture Audit — delivery 3.3.2
 
-Specification: Worklog v3.3.2 Phase 4T, desktop 股票 folder. User override: delivery 3.2.2. Historical Phase 4L/M artifacts are preserved. Audit: 2026-11-29.
+Specification: Worklog v3.3.2 Phase 4T, desktop 股票 folder. Delivery corrected to 3.3.2 on 2026-11-30; original audit context is retained. Historical Phase 4L/M artifacts are preserved. Audit: 2026-11-29.
 
 Re-read GitHub: main 4105024fbfce15c98e4dc1ab0526ab88984fe8b3; PR #25 open at e6692f1b184787f72e861c578c25e43adb24e1c7; PR #26 open at 6e80ca4ee68c845b08cc904aa10a28984f530fc4, stacked on #25. Phase 4S CI 45535384483 succeeded. Use #26 as parent without merging either PR. Local .git predates these deliveries: never stage all/reset the workspace; upload the Phase 4T delta on the verified Phase 4S tree.
 

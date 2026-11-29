@@ -83,7 +83,7 @@ public static class ModelAcceptanceProjection
             blocked("ShadowComparison", "UnifiedStockScoringService", "NO_COMPARABLE_APPROVED_DATA"),
             blocked("ProductAcceptanceRollback", "Independent deployment acceptance evidence", "LOCAL_FIXTURE_IS_NOT_PRODUCTION_ACCEPTANCE"),
             blocked("IndependentPromotionEnableApproval", "CandidateGovernance; no new promotion authority", PromotionLifecycle.NOT_ELIGIBLE.ToString())];
-        var r = new ModelAcceptanceReport("Phase4T-v1", "3.2.2", "3.3.2", sha, parent.Digest,
+        var r = new ModelAcceptanceReport("Phase4T-v1", "3.3.2", "3.3.2", sha, parent.Digest,
             ["Phase4R-v1", "V3EvidenceCandidate-v1", "CandidateFeatureCatalog", "TrendSample-v1", "Phase4T-Protocol-v1"], now,
             "Published evidence projection; not live data or real research", ExpectedFormula, Requirements(), research, gates,
             Window(parent.Proposal.Scope, sha, now), parent.Rights.Purposes, parent.SamplePolicy, parent.Production,

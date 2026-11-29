@@ -19,8 +19,8 @@ if action=='Identity':run(['dotnet','artifacts/phase4t-build/bin/AuthCalendarChe
 if action=='Regression':
  for p in projects:
   name=p.split('/')[-1];run(['dotnet',f'artifacts/phase4t-build/bin/{name}/release/{name}.dll'],name)
-if action=='Publish':run(['dotnet','publish','src/WorkJournal.Api','-c','Release','-o','artifacts/preview322-phase4t','--artifacts-path','artifacts/phase4t-publish-build','--disable-build-servers','-p:UseSharedCompilation=false','-p:SourceRevisionId='+sha],'publish')
+if action=='Publish':run(['dotnet','publish','src/WorkJournal.Api','-c','Release','-o','artifacts/preview332-phase4t','--artifacts-path','artifacts/phase4t-publish-build','--disable-build-servers','-p:UseSharedCompilation=false','-p:SourceRevisionId='+sha],'publish')
 if action=='Start':
  out=(r/'artifacts/local-phase4t.log').open('w');err=(r/'artifacts/local-phase4t-error.log').open('w')
- p=subprocess.Popen(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(r/'Start-WorkJournal322Phase4T.ps1')],cwd=r,stdout=out,stderr=err,creationflags=subprocess.CREATE_NO_WINDOW)
+ p=subprocess.Popen(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-File',str(r/'Start-WorkJournal3320.ps1')],cwd=r,stdout=out,stderr=err,creationflags=subprocess.CREATE_NO_WINDOW)
  print('Local preview process:',p.pid)

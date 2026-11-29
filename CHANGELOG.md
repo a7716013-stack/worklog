@@ -1,4 +1,4 @@
-# 3.2.2 — Phase 4T（2026-11-29，本機交付版號）
+# 3.3.2 — Phase 4T（2026-11-30，版號更正）
 
 實作 v3.3.2 Phase 4T 規格：19 特徵資料需求、六構面研究投影、八項模型驗收、候選窗口過期重提、唯讀研究 API/工作台與 nullable Shadow 比較身分。Legacy 排序、Swing 七策略、Strategy/Paper 行為保持；專屬本機訪客資料庫與 cookie。無真實下載、研究、模型啟用或線上部署。詳 docs/phase4t。
 

@@ -18,7 +18,7 @@ public static class Phase4TChecks
         var parent=HistoricalDatasetStore.Read<Phase4RReport>("docs/phase4r/OperationsReport-Phase4R.json");
         var sha=new string('a',40);var now=new DateTimeOffset(2026,11,29,0,0,0,TimeSpan.Zero);
         var report=ModelAcceptanceProjection.Create(parent,sha,now);
-        check(report.Version=="3.2.2"&&report.SpecificationVersion=="3.3.2"&&report.Digest==ResearchMath.Digest(report with{Digest=""}),"4T delivery version and evidence digest");
+        check(report.Version=="3.3.2"&&report.SpecificationVersion=="3.3.2"&&report.Digest==ResearchMath.Digest(report with{Digest=""}),"4T delivery version and evidence digest");
         var catalog=CandidateFeatureCatalog.Create(Guid.Empty);
         check(report.Coverage.Length==catalog.Length&&catalog.Length==19&&report.Coverage.Select(x=>x.Feature).SequenceEqual(catalog.Select(x=>x.Code)),"4T feature identity derives from the canonical catalog");
         check(report.Coverage.Select(x=>x.RequiredLookback).SequenceEqual(catalog.Select(x=>x.LookbackDefinition)),"4T horizons are canonical definitions, not invented calibration");
@@ -66,7 +66,7 @@ public static class Phase4TChecks
         foreach(var env in new[]{"Production","Development"}){
             var builder=WebApplication.CreateBuilder(new WebApplicationOptions{EnvironmentName=env});
             builder.Configuration["LocalGuest:Enabled"]="true";
-            builder.Configuration["ConnectionStrings:JournalDatabase"]=@"Server=.\SQLEXPRESS;Database="+(env=="Production"?"WorkJournal_LocalGuest_322_Phase4T":"WorkJournal")+";Trusted_Connection=True;TrustServerCertificate=True;";
+            builder.Configuration["ConnectionStrings:JournalDatabase"]=@"Server=.\SQLEXPRESS;Database="+(env=="Production"?"WorkJournal_LocalGuest_332":"WorkJournal")+";Trusted_Connection=True;TrustServerCertificate=True;";
             try{LocalGuestHost.Configure(builder);throw new Exception("unsafe guest accepted");}catch(InvalidOperationException e) when(e.Message.StartsWith("Local guest requires")){check(true,"4T guest rejects "+env+" unsafe configuration");}
         }
         var services=new ServiceCollection();services.AddHttpClient("guest-test");services.AddSingleton<Microsoft.Extensions.Http.IHttpMessageHandlerBuilderFilter,GuestNetworkFilter>();

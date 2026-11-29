@@ -1,6 +1,6 @@
-# Worklog 3.2.2 — Phase 4T
+# Worklog 3.3.2 — Phase 4T
 
-Implements the v3.3.2 Phase 4T specification using the user's requested delivery version 3.2.2. Continues unmerged Phase 4S PR #26 without losing Phase 4R; historical 3.2.2 Phase 4L/M files remain intact. Local-only entry Start-WorkJournal322Phase4T.ps1, http://localhost:5213; dedicated synthetic guest DB/cookie, no external login required.
+Implements the v3.3.2 Phase 4T specification with corrected delivery version 3.3.2. Continues unmerged Phase 4S PR #26 without losing Phase 4R; historical 3.2.2 Phase 4L/M files remain intact. Local-only entry Start-WorkJournal3320.ps1, http://localhost:5214; dedicated synthetic guest DB/cookie, no external login required.
 
 Added catalog-derived 19-feature/six-component data requirements, separate unknown coverage/zero available weight, six-component research status, eight model acceptance gates and independently blocked source purposes. Existing Phase4R rights/scope/evidence chain remains authoritative; expired candidate windows produce new unapproved review identities, never renewed approvals. Added /api/v1/scoring/research and ResearchValidation workspace. Added optional identified Shadow comparison metadata with null missing Candidate scores/ranks and compatible old snapshots. Recommendation/Swing present missing coverage and comparison state without changing ranking, strategies or fills. Strategy/Paper changes are contract preparation only.
 
