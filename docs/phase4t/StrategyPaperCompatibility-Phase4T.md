@@ -1,0 +1,7 @@
+# Strategy Signal / Snapshot / Paper Trading compatibility
+
+Phase 4T prepares the optional DecisionModelMetadata contract: ModelVersion, FormulaDigest, nullable ParameterSetId, DecisionPolicyVersion, nullable DatasetSnapshotId and DataCutoff. This is a transport design seam only; this release does not attach new semantics to existing StrategySignal or PaperOrder records. Missing metadata on old snapshots remains missing, not retroactively assigned Candidate identity. An eventual producer must freeze the envelope at decision time and consumers must preserve unknown versions rather than silently map to current model.
+
+Future additive plan (not executed): add optional metadata JSON to newly created signal snapshots; validate versioned envelope/checksum before writes; preserve old reader compatibility; gate any consumer switch independently. If a relational field/index becomes necessary, propose nullable additive columns and a separate reviewed migration with rollback before use; never rewrite old immutable snapshot JSON. Existing signal generation, order fills, balances/positions, idempotency, optimistic concurrency, owner isolation and automated behavior remain unchanged. No EF migration or production DB write in this delivery. Only the separate Local Guest test database may run existing migrations for local acceptance.
+
+Validation: envelope roundtrip, absent old comparison metadata, existing StrategyCenter/PaperTrading/SQL and owner-isolation regressions. Model rollout is not authorized by this contract.

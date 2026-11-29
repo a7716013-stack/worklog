@@ -1,3 +1,7 @@
+# 3.2.2 — Phase 4T（2026-11-29，本機交付版號）
+
+實作 v3.3.2 Phase 4T 規格：19 特徵資料需求、六構面研究投影、八項模型驗收、候選窗口過期重提、唯讀研究 API/工作台與 nullable Shadow 比較身分。Legacy 排序、Swing 七策略、Strategy/Paper 行為保持；專屬本機訪客資料庫與 cookie。無真實下載、研究、模型啟用或線上部署。詳 docs/phase4t。
+
 # 3.2.7 — Phase 4R
 
 首批候選 Pilot 改為 10 檔／3 個月／30 項唯一請求／最多 90 次嘗試，僅供審查、未核准、不得取得。新增權利判定與替代來源相容性、隔離環境和 Capture 驗收清單、三項就緒狀態與安全唯讀 API。補強獨立審查者大小寫比對。真實取得 0、Baseline/OOS NOT_RUN；僅本機與 Git，不部署網站。詳 docs/phase4r。

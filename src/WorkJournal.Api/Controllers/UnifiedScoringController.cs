@@ -7,7 +7,7 @@ using WorkJournal.Web.Models;
 using WorkJournal.Web.Services;
 namespace WorkJournal.Api.Controllers;
 [ApiController, Route("api/v1/scoring"), Authorize(Policy="ApiAuthenticatedUser"), EnableRateLimiting("ReadPolicy")]
-public sealed class UnifiedScoringController(IUnifiedStockScoringService scoring, FinMindStockService stocks, IConfiguration config) : ControllerBase
+public sealed class UnifiedScoringController(IUnifiedStockScoringService scoring, FinMindStockService stocks, IConfiguration config, WorkJournal.Api.Services.ModelAcceptanceReadAdapter acceptance) : ControllerBase
 {
     [HttpGet("readiness")]
     public ActionResult<ScoreComparison> Readiness(string mode = "Legacy")
@@ -19,6 +19,8 @@ public sealed class UnifiedScoringController(IUnifiedStockScoringService scoring
         if (mode != "Legacy" && !User.IsInRole("Administrator")) throw new ApiFault(403, "FORBIDDEN");
         return scoring.Compare(empty, mode, User.IsInRole("Administrator"), config.GetValue<bool>("Scoring:ResearchEnabled"));
     }
+    [HttpGet("research"), Authorize(Policy="ApiAuthorityAdmin")]
+    public ActionResult<ModelAcceptanceReport> Research() => acceptance.Read();
     [HttpGet("swing")]
     public async Task<ActionResult<SwingAnalysis>> Swing(string symbol, CancellationToken ct)
     {

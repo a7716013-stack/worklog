@@ -4,6 +4,8 @@ window.unifiedScorePanel = function (comparison) {
  const add=(tag,text,parent=box)=>{const e=document.createElement(tag);e.textContent=text;parent.append(e);return e;};
  add("summary","模型比較 · Legacy / Candidate 研究預覽");
  if(!comparison){add("p","舊快照未保存版本化比較；保留當時分數，不以新版回填。");return box;}
+ add("p",`資料覆蓋率：未知（不可由可用權重推算） · 比較狀態 ${comparison.comparison?.status??"舊快照未保存比較身分"}`);
+ if(comparison.comparison)add("p",`股票 ${comparison.comparison.stockId??"未選取"} · 交易日 ${comparison.comparison.tradeDate??"未知"} · 分數差 ${comparison.comparison.scoreDifference??"不可比較"} · 排名差 ${comparison.comparison.rankDifference??"不可比較"}`);
  for(const score of [comparison.legacy,comparison.candidate]) {
   add("h4",score.modelVersion);add("p",`分數 ${score.totalScore??"—"} · 可用權重 ${score.availableWeight}/100 · ${score.scoreStatus}`);
   add("p",score.researchStatus); const list=add("ul","");

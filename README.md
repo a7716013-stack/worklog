@@ -1,3 +1,7 @@
+## 3.2.2 — Phase 4T（本機開發交付）
+
+依使用者指定，以 3.2.2 交付 v3.3.2 Phase 4T 規格；不是舊 Phase 4L/M。六構面研究工作台、資料需求與模型驗收投影，詳 [Phase 4T](docs/phase4t/implementation-Phase4T.md)。本機執行 `Start-WorkJournal322Phase4T.ps1`（http://localhost:5213），使用獨立合成訪客資料庫。未部署線上；真實研究 NOT_RUN，CandidatePrimary 禁用。
+
 ## 3.2.2 — Phase 4L
 
 受控 ETL 排程、故障恢復、證據結案與監控 API；修正登出 Cookie 撤銷。本機 `Start-WorkJournal3220.ps1`（http://localhost:5208）。詳 [實作報告](docs/implementation-3.2.2.md)。

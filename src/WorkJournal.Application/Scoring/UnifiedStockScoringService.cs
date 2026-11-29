@@ -27,7 +27,7 @@ public sealed class UnifiedStockScoringService : IUnifiedStockScoringService
     public MarketRadarStock Radar(MarketQuote quote, RadarHistory history, MarketEvent[] events)
     {
         var result = MarketRadarScoreCalculator.Calculate(quote, history, events);
-        result.Scoring = Compare(RadarScore(result));
+        result.Scoring = Identify(Compare(RadarScore(result)), quote.Stock.Symbol, quote.Date);
         return result;
     }
     public static VersionedScore RadarScore(MarketRadarStock value, DateTimeOffset? cutoff = null) => new(
@@ -43,7 +43,7 @@ public sealed class UnifiedStockScoringService : IUnifiedStockScoringService
             summary.Rules.Select(p => new ScoreComponent(p.Label, p.Points, p.Passed.HasValue ? (p.Passed.Value ? p.Points : 0) : null,
                 p.Passed.HasValue ? "Available" : "Missing", p.Group)).ToArray(), [], null, null,
             summary.Rules.Where(p => !p.Passed.HasValue).Select(p => p.Label).ToArray(), "LEGACY_NOT_CANDIDATE_VALIDATION");
-        return new(history.Stock, summary, SwingCalculator.Chart(history.Bars), history.Message) { Scoring = Compare(legacy) };
+        return new(history.Stock, summary, SwingCalculator.Chart(history.Bars), history.Message) { Scoring = Identify(Compare(legacy), history.Stock.Symbol, history.Bars.LastOrDefault()?.Date) };
     }
     public ScoreComparison Compare(VersionedScore legacy, string mode = "Legacy", bool authorizedResearchRole = false, bool researchEnabled = false)
     {
@@ -51,9 +51,20 @@ public sealed class UnifiedStockScoringService : IUnifiedStockScoringService
         if (mode == "CandidatePrimary") throw new InvalidOperationException("CANDIDATE_NOT_PROMOTED");
         if (mode != "Legacy" && !authorizedResearchRole) throw new UnauthorizedAccessException("RESEARCH_ROLE_REQUIRED");
         var reason = mode == "Legacy" ? "CANDIDATE_NOT_REQUESTED" : !researchEnabled ? "RESEARCH_FEATURE_DISABLED" : "NO_APPROVED_SIX_COMPONENT_DATASET";
-        // No approved source is configured for 3.3.1. Fail closed even when the feature flag is on.
-        return new(mode, legacy, Blocked(reason), null, "NOT_RUN", "NOT_RUN", "NOT_PROMOTED");
+        // No approved source is configured for this delivery. Fail closed even when the feature flag is on.
+        
+        var candidate = Blocked(reason);
+        return new(mode, legacy, candidate, null, "NOT_RUN", "NOT_RUN", "NOT_PROMOTED") {
+            Comparison = new(null, null, legacy.DataCutoff, legacy.ModelVersion, candidate.ModelVersion, candidate.FormulaDigest,
+                candidate.ParameterSetId, legacy.TotalScore, null, null, null, null, null, candidate.AvailableWeight,
+                candidate.DatasetSnapshotId, "BLOCKED_BY_DATA", "BLOCKED_BY_DATA", null,
+                [reason, "COMPARABLE_DECISION_TIME_AND_UNIVERSE_REQUIRED"])
+        };
     }
+
+    public static ScoreComparison Identify(ScoreComparison comparison, string stock, DateOnly? date) => comparison with {
+        Comparison = comparison.Comparison is {} row ? row with { StockId=stock, TradeDate=date } : null
+    };
     public static VersionedScore Blocked(string reason) => new(V3CandidateCalculator.Version, FormulaCatalog.Identity.FormulaDigest,
         null, null, 0, "Incomplete", FullEvidenceModel.Weights.Select(p => new ScoreComponent(p.Key.ToString(), p.Value, null, "Missing", reason)).ToArray(),
         [], null, null, [reason], "BLOCKED_BY_DATA");
