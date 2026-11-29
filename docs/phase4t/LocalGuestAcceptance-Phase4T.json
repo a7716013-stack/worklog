@@ -1,8 +1,8 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.2",
   "specificationVersion": "3.3.2",
   "phase": "4T",
-  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
   "inputVersions": [
     "Phase4R-v1",
     "V3EvidenceCandidate-v1",
@@ -11,21 +11,22 @@
     "Phase4T-Protocol-v1"
   ],
   "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
-  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
-  "evidenceClass": "Published evidence projection; not live data or real research",
+  "generatedAt": "2026-11-29T19:49:38.981333+00:00",
+  "evidenceClass": "Engineering validation and blocked publication projection; not live data or real research",
   "blockingReasons": [
     "NO_APPROVED_SIX_COMPONENT_DATASET",
     "REAL_RESEARCH_NOT_RUN"
   ],
   "payload": {
     "status": "PASS_LOCAL_SYNTHETIC_ONLY",
-    "database": "WorkJournal_LocalGuest_322_Phase4T",
-    "cookie": "WorkJournal.LocalGuest.322.Phase4T",
+    "database": "WorkJournal_LocalGuest_332",
+    "cookie": "WorkJournal.LocalGuest.332",
+    "url": "http://localhost:5214",
     "browser": {
-      "version": "3.2.2",
+      "version": "3.3.2",
       "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
       "checks": [
-        "local version 3.2.2",
+        "local version 3.3.2",
         "anonymous scoring denied",
         "guest POST requires CSRF",
         "guest Identity owner assigned",
@@ -64,10 +65,15 @@
       "count": 35,
       "status": "PASS"
     },
-    "securityTests": "API/Identity regression",
+    "sourceHealth": {
+      "status": "ok",
+      "version": "3.3.2",
+      "commitSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+    },
+    "securityTests": "Fresh API/Identity regression at sourceCodeSha",
     "productionAcceptance": "NOT_RUN",
     "network": "DENIED_BY_HANDLER_FILTER",
-    "migration": "Existing migrations applied to isolated guest database only"
+    "migration": "Existing migrations applied only to the new isolated guest database; no old DB copy"
   },
-  "digest": "ac8e60f27d120c8e59252debae7f068618cade14f8cfcc97b3e65936fb5b2cea"
+  "digest": "e75521cfa33734ec24d19a40941956c51e5b37c30b6c5847bbcdfa31a0fe87b1"
 }

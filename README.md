@@ -1,5 +1,7 @@
 ## 3.3.2 — Phase 4T（本機開發交付）
 
+逐節完成程度與尚未實作的真實研究／模型切換路徑，見 [規格實作核對](docs/phase4t/ImplementationAssessment-Phase4T.md)。工程驗證不代表資料啟用或模型驗收通過。
+
 交付版號已更正為 3.3.2，與 Phase 4T 規格一致。六構面研究工作台、資料需求與模型驗收投影，詳 [Phase 4T](docs/phase4t/implementation-Phase4T.md)。本機執行 `Start-WorkJournal3320.ps1`（http://localhost:5214），使用獨立合成訪客資料庫。未部署線上；真實研究 NOT_RUN，CandidatePrimary 禁用。
 
 ## 3.2.2 — Phase 4L

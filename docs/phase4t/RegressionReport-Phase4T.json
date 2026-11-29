@@ -1,8 +1,8 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.2",
   "specificationVersion": "3.3.2",
   "phase": "4T",
-  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
   "inputVersions": [
     "Phase4R-v1",
     "V3EvidenceCandidate-v1",
@@ -11,8 +11,8 @@
     "Phase4T-Protocol-v1"
   ],
   "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
-  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
-  "evidenceClass": "Published evidence projection; not live data or real research",
+  "generatedAt": "2026-11-29T19:49:38.981333+00:00",
+  "evidenceClass": "Engineering validation and blocked publication projection; not live data or real research",
   "blockingReasons": [
     "NO_APPROVED_SIX_COMPONENT_DATASET",
     "REAL_RESEARCH_NOT_RUN"
@@ -23,7 +23,7 @@
     "logs": {
       "api": {
         "exitCode": 0,
-        "sha256": "372a47f9676745b2f050a5b880da3543a78fb1ef1bf29a8272d7616c00782675",
+        "sha256": "f49d3bd87173cfa79ff705319ce556f25205e6c6889fa177c7a935fc751ab49d",
         "lastLines": [
           "PASS: private entity fields omitted",
           "PASS: empty portfolio isolated",
@@ -33,8 +33,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:16:47.086950+00:00",
-          "sha": "985ce012d821f480e1e4bca742239cacebb0bcf6"
+          "at": "2026-11-29T19:45:55.048019+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "identity": {
@@ -49,8 +49,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T08:22:15.470253+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:52.928757+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "MarketDataChecks": {
@@ -61,8 +61,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:03:24.090793+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:43.898542+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "MarketRadarChecks": {
@@ -77,8 +77,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:03:29.826665+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:47.589018+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "FinMindChecks": {
@@ -92,8 +92,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:03:32.333653+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:49.075174+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "LegacySwing75Checks": {
@@ -107,13 +107,13 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:03:33.567844+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:49.811766+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "PaperTradingChecks": {
         "exitCode": 0,
-        "sha256": "9d83ea3639dd17b99ca7c063efe4484cb2d21dc976bc5a53971bbf2419f0be05",
+        "sha256": "f76f43d8b0dfb1414f078832a0d81f13af6a4eed93295d7dec05079c27cad2f8",
         "lastLines": [
           "PASS: Bob cannot remove Alice tracking entry",
           "PASS: Watchlist limit is enforced atomically on server",
@@ -123,8 +123,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:03:49.802577+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:45:59.052231+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "StrategyCenterChecks": {
@@ -139,8 +139,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:04:04.611516+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:46:10.521843+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "MarketRadarTrackingChecks": {
@@ -155,8 +155,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:04:29.183320+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:46:28.356744+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V2FoundationChecks": {
@@ -171,8 +171,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:04:46.384304+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:46:38.748097+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V2EvidenceChecks": {
@@ -187,8 +187,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:05:05.291429+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:46:49.905269+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3ModelChecks": {
@@ -203,24 +203,24 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:05:08.367574+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:46:52.224595+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3ResearchChecks": {
         "exitCode": 0,
-        "sha256": "88624df8e958ba8bb278a33da5544f1b044f707a05a5d8026616469e79a3ecaa",
+        "sha256": "17434a7ea876fc8861d3211975d3a6a1fbae4db6e03ea88f0e1c130c9c9ff503",
         "lastLines": [
           "PASS: artifact tampering detected",
           "PASS: failed research persisted separately",
           "PASS: failure artifact retained",
-          "Research persistence fixture: C:\\Users\\a7716\\AppData\\Local\\Temp\\WorkJournalResearchChecks_748dd406ec51454086d2bcf3e9638335",
+          "Research persistence fixture: C:\\Users\\a7716\\AppData\\Local\\Temp\\WorkJournalResearchChecks_7d8929489c7f40e5808bdfad67815750",
           "V3 Research checks passed: 78; synthetic infrastructure only, no model promotion."
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:05:31.225103+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:47:19.101037+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3PitDatasetChecks": {
@@ -235,8 +235,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:06:10.919237+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:47:45.547698+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3AuthorityChecks": {
@@ -251,8 +251,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:06:34.916317+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:48:01.601664+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3RealDataChecks": {
@@ -267,8 +267,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:06:59.865289+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:48:15.480834+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3ClosureChecks": {
@@ -283,8 +283,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:07:09.390834+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:48:20.912490+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3ComponentDatasetChecks": {
@@ -299,8 +299,8 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:07:19.898070+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:48:27.087068+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       },
       "V3AuthorityResolutionChecks": {
@@ -315,16 +315,123 @@
         ],
         "execution": {
           "exitCode": 0,
-          "at": "2026-11-29T09:08:50.053763+00:00",
-          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+          "at": "2026-11-29T19:49:20.615471+00:00",
+          "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
         }
       }
     },
+    "builds": {
+      "phase4t-tests-ApiContractChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:41:46.502041+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-AuthCalendarChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:41:56.116445+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-FinMindChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:16.018895+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-FinMindChecks-LegacySwing75Checks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:19.979274+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-MarketDataChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:00.142406+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-MarketRadarChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:09.210920+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-MarketRadarTrackingChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:53.014297+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-PaperTradingChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:30.335328+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-StrategyCenterChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:42:40.878763+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V2EvidenceChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:12.179373+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V2FoundationChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:03.332444+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3AuthorityChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:50.300931+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3AuthorityResolutionChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:44:26.657906+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3ClosureChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:44:08.671887+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3ComponentDatasetChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:44:17.649299+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3ModelChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:21.535516+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3PitDatasetChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:41.124965+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3RealDataChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:59.621532+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-tests-V3ResearchChecks-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:43:31.046239+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      },
+      "phase4t-WorkJournal.sln-build.exit.json": {
+        "exitCode": 0,
+        "at": "2026-11-29T19:41:34.897382+00:00",
+        "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+      }
+    },
+    "publish": {
+      "exitCode": 0,
+      "at": "2026-11-29T19:46:34.702694+00:00",
+      "sha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+    },
     "browser": {
-      "version": "3.2.2",
+      "version": "3.3.2",
       "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
       "checks": [
-        "local version 3.2.2",
+        "local version 3.3.2",
         "anonymous scoring denied",
         "guest POST requires CSRF",
         "guest Identity owner assigned",
@@ -363,14 +470,19 @@
       "count": 35,
       "status": "PASS"
     },
+    "sourceHealth": {
+      "status": "ok",
+      "version": "3.3.2",
+      "commitSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+    },
     "fixture": "Local deterministic synthetic tests",
     "integration": "Isolated local SQL and synthetic Google identity",
     "liveData": "NOT_RUN",
     "realResearch": "NOT_RUN",
     "productionAcceptance": "NOT_RUN",
     "onlineDeployment": "NOT_PERFORMED",
-    "ci": "See exact uploaded head PR checks; local results are not CI",
-    "sourceBinding": "SourceCodeSha identifies the implementation content commit. Initial local suites were executed before that commit with the parent informational revision; API acceptance was repeated with the implementation SHA. Each execution receipt preserves its actual stamp. Exact final-head CI independently recompiles and verifies the uploaded tree."
+    "ci": "Check final PR head independently; local tests are not CI",
+    "sourceBinding": "All rebuilt local test receipts and published guest health bind this corrected 3.3.2 sourceCodeSha. Historical 3.2.2 receipts are archived without relabeling."
   },
-  "digest": "4223aa6751500a946c8d873f671667b3e54254910ca78e9069a3e94092ebbfd9"
+  "digest": "f35fcb23b4f60cec2ddbaf4fb0bd12eb216f46e749963c9ec6ea984763279cde"
 }

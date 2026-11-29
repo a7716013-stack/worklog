@@ -1,8 +1,8 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.2",
   "specificationVersion": "3.3.2",
   "phase": "4T",
-  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
   "inputVersions": [
     "Phase4R-v1",
     "V3EvidenceCandidate-v1",
@@ -11,8 +11,8 @@
     "Phase4T-Protocol-v1"
   ],
   "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
-  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
-  "evidenceClass": "Published evidence projection; not live data or real research",
+  "generatedAt": "2026-11-29T19:49:38.981333+00:00",
+  "evidenceClass": "Engineering validation and blocked publication projection; not live data or real research",
   "blockingReasons": [
     "NO_APPROVED_SIX_COMPONENT_DATASET",
     "REAL_RESEARCH_NOT_RUN"
@@ -23,7 +23,7 @@
       "windowStatus": "NOT_STARTED",
       "previousScopeId": "C90B3F6DD21DA41BD0E23A672709E1085A307615E33E714B7A6DBCEF60FE2FD5",
       "candidateScope": {
-        "id": "4877C3A92D353C524D2F5B69ABC72592A29349ED0BEC67939241DE09F418B752",
+        "id": "09087397C2E136EAF342A1FFE5C241579762BF1927D210F7503E940B5323F9AB",
         "market": "TWSE",
         "instruments": [
           "1101",
@@ -54,7 +54,7 @@
         "requestedBy": "UNASSIGNED_REQUIRES_HUMAN",
         "requests": [
           {
-            "id": "747C4DB2C0274842C7A8C646DFE79C66BF5707FB1941FBFBE7348FEBD7CAC6BB",
+            "id": "0BEF203865EF158D53AACD2F0A2F06A9269F67129B6B43BE307B6FA543F51AAA",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1101",
@@ -63,13 +63,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1101&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "865AC3F42461728AD4AE18699F6BC754E875423AEFF109F678A425CF0D7F1CD4",
+            "id": "392EB702CC938ED84AE89173ED70293D4D99C08CC531D02A4075B0DBF29326F1",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1101",
@@ -78,13 +78,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1101&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "2C743F2C1013930EE2A1C174FF25C35C16ADE35CDD01521153AB9E7DF3BA1516",
+            "id": "146C21A086530311C4D7A7B6FD0D28AB183B5E94B38E195AE221336B7C3D12BE",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1101",
@@ -93,13 +93,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1101&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "A77E0C2DD7688889695870E10335588192AAE378B0133CC1F8A1DA4F93DFEC95",
+            "id": "C093F0272CEFFE1BF62543312D93468DF5EE0B6C9438DA149912C9C9FFDF482E",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1102",
@@ -108,13 +108,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1102&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "B23346CEEC153E117A53D1DF76D72D82C06C4F59C8F6A7A25F192BC6D3FFD887",
+            "id": "02459500AF7D3C0618EE0DCBA55791BE4F46C9E458AA592053294EB2B2A6E5F0",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1102",
@@ -123,13 +123,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1102&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "78F9CCD80A49C543CBC80C57C4480A671CE621605E597AA447A12FAE3697035C",
+            "id": "D79FB6412487BEA65BBF7D613137E550E4D99478E92FF09628FE2B3AE1E1F59A",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1102",
@@ -138,13 +138,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1102&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "BFB7E88FD786230C13A89839F2190C1B8067C376647FD3B65398AF08236C6816",
+            "id": "4DCC08E085CBE97BFCEF5FFD2AED6BC4B9F9D1660EB05E4ADE8A875C8B76A32A",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1216",
@@ -153,13 +153,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1216&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "29FB467DC32A6A248782AA5D203343BA5E2AAF381825DCCC2082AA4BEF8ECC4D",
+            "id": "E97F483691042198E9F63DB11136EB8DE18F5C0F326930FE7C20A706EE1F8F4E",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1216",
@@ -168,13 +168,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1216&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "5A22807699076CC653DB65BBF8FBBF12A36699C66AEE66188C5A8174F46EAEFB",
+            "id": "8F35A747EE7B33FEBF99713BB89DEDE23D79B0E211CA0962A484229455A40E92",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1216",
@@ -183,13 +183,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1216&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "C8A65287351FD0B037E91E1A90D6A863FF84B5B519B5F5C63F3A3FF79D832B1E",
+            "id": "893C98142529FD5D2354FC5D2FC69881FB7CDC84BED6A09CFF387AED0CB9B6C2",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1301",
@@ -198,13 +198,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1301&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "A791D14B583D56656E75E053B975DAD402728FE210B30AB907B52A610AB0B477",
+            "id": "C551EC5DD4911B84A30F1474E2EC8DBFBCF287F2D180423E831837D6D6F14A8E",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1301",
@@ -213,13 +213,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1301&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "8E0A73EAE15695322400213DD2C2528B8442BF9D1A8E428CBED5D4D751AF6FAF",
+            "id": "2C4932AE0292A6A82B1769B695B25B1DAA3C68B97D571FFE0DDF37830CC1BB07",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1301",
@@ -228,13 +228,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1301&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "BB3938A6C034DF4A9934ED2B58515B428820255C2C5A1EFAFF9DB3B2A452F907",
+            "id": "A3962FF93E9D126F44A9FEA557EC2B81E6BB425A1CB700F5AF9F5423BC41BDC1",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1303",
@@ -243,13 +243,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1303&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "928749C95F072DE046CE734F6324906ADF87A129629D92517698AA34E526BC4E",
+            "id": "BDB2D61D33C8C3ADDB90A38E1E76FD5752A4F47490E50FD62038DEEF142F30A0",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1303",
@@ -258,13 +258,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1303&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "E2A16E6AC62BF36D9E6C1ED674C8BF1EBAFC2F103042BAF381CA5B44067DDA8E",
+            "id": "9E5415CC389797596E35EFB221D48850118D64EEB259F61E23F8A93C4E9EF095",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1303",
@@ -273,13 +273,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1303&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "3353A923DA4E9A12AE43C63454FD4B9AD66676FACDBFD91DE22EFEF1698804B4",
+            "id": "24095E5BB9549DDD8A08FDBFD8AA93B93500ABFA978DF1D32DCC0E957CA311B0",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1326",
@@ -288,13 +288,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1326&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "24AAF264424CF562CBEB641B4767A896A380CAEA6B55346D995377ABC2DEA0C2",
+            "id": "ADB5F4DF18C29ED2218E017B8B35EDA3B7738D732DEB0B7902E1243849EB5831",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1326",
@@ -303,13 +303,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1326&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "FA2F66B970EBD8F242398D7130560FAC9669208343567E365526FF7217495AAA",
+            "id": "4D5BCF5E4054FFFB65812BDD243B2E3694AA6AC396AE3EC48B319C24E7797E83",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1326",
@@ -318,13 +318,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1326&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "3E994CB0E64E4AA3BD9B4609DB720E8B74E87A8067FFE44A393DA03F252BD65D",
+            "id": "6137A45599CAB30EAF0E8605F363FE9DEC0A6FC6D803E5EDCA30DE90D632F486",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1402",
@@ -333,13 +333,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1402&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "5FB2695DF152B899B241CAF8A4F3F1597E35E636FAB4620747FDA184DBE4101B",
+            "id": "FA201FBEDEE265B954B449812085B13A1A09566B810B566CB92FF0C106D1BF80",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1402",
@@ -348,13 +348,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1402&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "493DB328661A94E1A8C8A9DB7BB615E51EF6AC84F5301A9DD4E2CC7D690AFFAE",
+            "id": "5F4C5E84CAC73900FE573AA41AA478E5DE0E6B75C631DE9AB1F493689B665E26",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1402",
@@ -363,13 +363,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1402&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "F98332CA463D057C9ADB170FE464D17DE309A1B4A27F008CB4911B21D1CA01D8",
+            "id": "5345431C48E37B5DEABFFD8AEA3C914AB32FB3E47E93928BCAD3902A1ACC9994",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1476",
@@ -378,13 +378,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1476&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "0706B11435BF419EF234FED6C44DF97EE4B85B4EB89F0E09543B42FAE51556A9",
+            "id": "6E5708F7F98AEC6C9046F80F8EDD64B911978CB873915C7CACD3F53B92878F89",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1476",
@@ -393,13 +393,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1476&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "81F0E1A5E525B886FD2D18B95BFD030AA155E0DFEA6F127DF0641468E1DD3EF8",
+            "id": "D6168486BBB07B4F7965374FD3741C57AE5096A4EC439CF074ACB2E1503C8DE4",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1476",
@@ -408,13 +408,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1476&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "119ABF34EE67C965AC16B2CA5C8B20203AA41C836147CB4A6F788E752CEA3924",
+            "id": "17833D85250511A9BA86C10BD18B7055F817EC278CB64D49BE5E4F06C9C37BE9",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1590",
@@ -423,13 +423,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1590&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "122E814EB57EEC1206561C7A50F88AC6FBF2C620B4AA476A01C825EDC9789431",
+            "id": "94F2CFAA8BCF190C0F59E25160431545489AD6B799EBFDF9053F463AE9A1C64A",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1590",
@@ -438,13 +438,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1590&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "387ACEFFB55AEC0FBE85F6BFD5FF85A90FA1F519A87D4476AED329530F7A0D72",
+            "id": "C43D88EC7C4C079284D4BBBA3CB8435863B6621423E4A6959FDAD0741143DFD3",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1590",
@@ -453,13 +453,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1590&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "17BF99876F27AB5320608F52D469BBBAFA5CC3810534F562407EE46FD17483F7",
+            "id": "C8AF9F0F06BED6EEF8032F04C8ED46B90507D9F5A5DA31DB7573A807C0EAB883",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1605",
@@ -468,13 +468,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260701&stockNo=1605&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "0B1A72B4D7A8B14AAE3EE12C1B3A2FEC6CE19221C93659B3CB05F90A963BCA09",
+            "id": "4873C5913807A066B5502DB78DC7E06651A4E13E7396AE890131688B1DAFF3C0",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1605",
@@ -483,13 +483,13 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260801&stockNo=1605&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
           },
           {
-            "id": "07DA7A5A26B105CA84D8B8C8824923AC29A9BE1BB3F46EEDED11DE1316D8052C",
+            "id": "C268D9085D1D66753132CFFDD3B3CF8534930C363B521F0C4F9EADE805FB3F36",
             "provider": "TWSE",
             "dataset": "Price",
             "instrument": "1605",
@@ -498,7 +498,7 @@
             "coverageEnd": "2026-09-30",
             "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20260901&stockNo=1605&response=json",
             "schemaVersion": "HistoricalNormalized-v1",
-            "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+            "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
             "fixture": false,
             "minimumRetentionDays": 90,
             "retentionPolicy": "PROPOSED_90_DAYS_REQUIRES_STORE_APPROVAL"
@@ -594,5 +594,5 @@
     "realDownloads": 0,
     "productionScheduler": "Disabled"
   },
-  "digest": "922b4eed426b3825c082755c87f4eed06d0ce39e5f980b83011e19dafc6bb5c0"
+  "digest": "8a076e8c0185ed6b99d2285be4d7254451eb849765a6c24d9a7db9fe88ad796a"
 }

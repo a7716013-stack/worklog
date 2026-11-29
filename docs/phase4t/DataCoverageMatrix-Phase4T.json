@@ -1,8 +1,8 @@
 {
-  "version": "3.2.2",
+  "version": "3.3.2",
   "specificationVersion": "3.3.2",
   "phase": "4T",
-  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
   "inputVersions": [
     "Phase4R-v1",
     "V3EvidenceCandidate-v1",
@@ -11,8 +11,8 @@
     "Phase4T-Protocol-v1"
   ],
   "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
-  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
-  "evidenceClass": "Published evidence projection; not live data or real research",
+  "generatedAt": "2026-11-29T19:49:38.981333+00:00",
+  "evidenceClass": "Engineering validation and blocked publication projection; not live data or real research",
   "blockingReasons": [
     "NO_APPROVED_SIX_COMPONENT_DATASET",
     "REAL_RESEARCH_NOT_RUN"
@@ -767,5 +767,5 @@
       ]
     }
   ],
-  "digest": "4e65825c8246544d19e2e07c8cad39bc9bf8686ff1c711e2fcb0f6fb2c84a410"
+  "digest": "f064ce8babd715cf0a42e9fb94f3308257feaaa5fa8d8212ac05c237344be81e"
 }

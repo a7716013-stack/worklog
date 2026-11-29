@@ -16,3 +16,7 @@
 | Deployment/downloads/optimization/trading | Out Of Scope | No execution |
 
 Final results: implementation-Phase4T.md and RegressionReport-Phase4T.json. Preserve this initial gap classification.
+
+## Reassessment for corrected delivery 3.3.2
+
+See [ImplementationAssessment-Phase4T.md](ImplementationAssessment-Phase4T.md) for every specification section and its code/evidence boundary. Requirements and blocked projections are implemented; approved-data execution, real Shadow ranking and primary-model enablement are not integrated. Research protocol and Strategy/Paper metadata are design/contract preparation, not completed experiments or live producers. Browser Administrator rendering is a labeled mock; API authorization is independently integration-tested. External rights, data approvals, real research and production acceptance remain blocked. The original initial classifications above are historical, not the current completion verdict.
