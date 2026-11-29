@@ -1,0 +1,376 @@
+{
+  "version": "3.2.2",
+  "specificationVersion": "3.3.2",
+  "phase": "4T",
+  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "inputVersions": [
+    "Phase4R-v1",
+    "V3EvidenceCandidate-v1",
+    "CandidateFeatureCatalog",
+    "TrendSample-v1",
+    "Phase4T-Protocol-v1"
+  ],
+  "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
+  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
+  "evidenceClass": "Published evidence projection; not live data or real research",
+  "blockingReasons": [
+    "NO_APPROVED_SIX_COMPONENT_DATASET",
+    "REAL_RESEARCH_NOT_RUN"
+  ],
+  "payload": {
+    "status": "PASS",
+    "localSuites": 19,
+    "logs": {
+      "api": {
+        "exitCode": 0,
+        "sha256": "372a47f9676745b2f050a5b880da3543a78fb1ef1bf29a8272d7616c00782675",
+        "lastLines": [
+          "PASS: private entity fields omitted",
+          "PASS: empty portfolio isolated",
+          "PASS: empty trades isolated",
+          "PASS: real SQL readiness",
+          "API contract checks: 736 PASS"
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:16:47.086950+00:00",
+          "sha": "985ce012d821f480e1e4bca742239cacebb0bcf6"
+        }
+      },
+      "identity": {
+        "exitCode": 0,
+        "sha256": "121deaa46e0fb81d9a4cb012fb4e1a9220cbc862869f91f3a945fea203b01495",
+        "lastLines": [
+          "PASS: Logout denies portfolio JSON",
+          "PASS: Previously issued cookie cannot be replayed after logout",
+          "PASS: Invalid Calendar authorization rejected",
+          "Completed 127 checks using synthetic Google responses. Real OAuth has NOT been tested.",
+          "Removed only this run's isolated database."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T08:22:15.470253+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "MarketDataChecks": {
+        "exitCode": 0,
+        "sha256": "82cb2798f89c4b87359f6577d3b7405753b6ec2d1aded9460dfd9c2b5ac9d160",
+        "lastLines": [
+          "PASS: official schemas, exact/missing volume, date validation, holiday, institutional groups, coalescing, restart cache, expiry, cancellation, persisted budget, shared cooldown and routing."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:03:24.090793+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "MarketRadarChecks": {
+        "exitCode": 0,
+        "sha256": "2069fe481d156493864289b3f46fdbcde49b759d907cdd4226ea1a21877869ab",
+        "lastLines": [
+          "PASS: Official ROC dates and share units",
+          "PASS: OTC parser, malformed-date skip and shares not lots",
+          "PASS: TWSE sign markup, corporate-action unknowns and malformed rows",
+          "PASS: Official event timestamp and non-speculative impact",
+          "220 market radar checks passed."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:03:29.826665+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "FinMindChecks": {
+        "exitCode": 0,
+        "sha256": "84e4a63166dc38458987b68645b9911ce8ed45ac28a984da2b522d519f1b4ee4",
+        "lastLines": [
+          "PASS: fundamentals, partial failures, MA, Wilder RSI, MACD, warmup, sorting and missing data.",
+          "PASS: latest-day mapping, percent calculation, nulls, quota, malformed JSON, cache and token header.",
+          "PASS: ETF classification, dated NAV/premium, assets units, holdings, dividend revisions and partial failure.",
+          "PASS: swing scoring, prior-only breakout/volume, flow windows, missing data, no-lookahead fills, fees and corporate-action guard."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:03:32.333653+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "LegacySwing75Checks": {
+        "exitCode": 0,
+        "sha256": "fd36d445f8081c5a2d8ca9b29a815bdfef5be5eccff4ba48118a179099de6b93",
+        "lastLines": [
+          "PASS: LegacySwing75_74_IsNotEligible",
+          "PASS: LegacySwing75_75_IsEligible_NextOpenFill",
+          "PASS: LegacySwing75_NoSameDayFill",
+          "PASS: LegacySwing75_Missing_IsNotEligible"
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:03:33.567844+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "PaperTradingChecks": {
+        "exitCode": 0,
+        "sha256": "9d83ea3639dd17b99ca7c063efe4484cb2d21dc976bc5a53971bbf2419f0be05",
+        "lastLines": [
+          "PASS: Bob cannot remove Alice tracking entry",
+          "PASS: Watchlist limit is enforced atomically on server",
+          "PASS: Watchlist removal persists in a new SQL context",
+          "PASS: 59 SQL-backed paper trading and watchlist checks.",
+          "Isolated test database removed."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:03:49.802577+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "StrategyCenterChecks": {
+        "exitCode": 0,
+        "sha256": "93b4195cfaf1c71ccd86a6e9f901fda03ab2dd514831d5da9aadfede628d089c",
+        "lastLines": [
+          "PASS: snapshot unchanged after denied update",
+          "PASS: same-day differentprofile allowed",
+          "PASS: snapshot failure propagated",
+          "PASS: failure rolledback evaluation signal episode",
+          "StrategyCenter checks PASS: 41"
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:04:04.611516+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "MarketRadarTrackingChecks": {
+        "exitCode": 0,
+        "sha256": "ba351280475311aa2b2cc58d315efd9f957dfd806393325266b8f7ab53fec203",
+        "lastLines": [
+          "PASS: upgrade copies existing swing without deleting it",
+          "PASS: repeated migration does not duplicate favorites",
+          "StockResearchChecks: 16 PASS",
+          "MarketRadarTrackingChecks: 35 PASS",
+          "Isolated radar database removed."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:04:29.183320+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V2FoundationChecks": {
+        "exitCode": 0,
+        "sha256": "8874c1bbb34ddcb5db5d4628b94e33e069cb0aec8ab48e2c0378d48f856686fd",
+        "lastLines": [
+          "PASS: trace rejects unknown parameter reference",
+          "PASS: trace rejects snapshot version mismatch",
+          "PASS: historical benchmark definition immutable",
+          "PASS: cross-connection concurrent snapshot retries create one row",
+          "V2 foundation checks: 45 passed"
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:04:46.384304+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V2EvidenceChecks": {
+        "exitCode": 0,
+        "sha256": "071afcdd2f6bdf6347fd39d252b928f501ca00bd0a78c9b6ca75e406f7769346",
+        "lastLines": [
+          "PASS: instrument outside research universe rejected",
+          "PASS: unknown parameter reference rejected",
+          "PASS: ineligible historical universe is not silently scored",
+          "PASS: preparation is read-only and does not persist fake scores or decisions",
+          "V2EvidenceChecks: 64 PASS (partial Phase 3: aggregation/contracts/PIT preparation; normalization unresolved)"
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:05:05.291429+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3ModelChecks": {
+        "exitCode": 0,
+        "sha256": "7e9d06174e8dc0e6cd3f189d83139ab0c7c697f1db077c1e7b5aa05eb18bcecd",
+        "lastLines": [
+          "PASS: input digest prevents same identity silently reusing changed payload",
+          "PASS: liquidity price proxy must be explicit",
+          "PASS: liquidity price proxy must be explicit blocks total",
+          "PASS: omitted array rejected",
+          "V3 Candidate model checks passed: 107. Synthetic fixtures only; Research/OOS not performed."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:05:08.367574+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3ResearchChecks": {
+        "exitCode": 0,
+        "sha256": "88624df8e958ba8bb278a33da5544f1b044f707a05a5d8026616469e79a3ecaa",
+        "lastLines": [
+          "PASS: artifact tampering detected",
+          "PASS: failed research persisted separately",
+          "PASS: failure artifact retained",
+          "Research persistence fixture: C:\\Users\\a7716\\AppData\\Local\\Temp\\WorkJournalResearchChecks_748dd406ec51454086d2bcf3e9638335",
+          "V3 Research checks passed: 78; synthetic infrastructure only, no model promotion."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:05:31.225103+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3PitDatasetChecks": {
+        "exitCode": 0,
+        "sha256": "92f2d702aa943e647c609bed535a87a2efde5b3c99d82a1adddfd208a6ae21c6",
+        "lastLines": [
+          "PASS: multiple testing counts and threshold lock",
+          "PASS: historical classification gaps explicit",
+          "PASS: orphan report metrics rejected",
+          "PASS: official-shaped capture retains unknown availability and exact units",
+          "V3 PIT dataset checks passed: 52; synthetic verification, not real research validation."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:06:10.919237+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3AuthorityChecks": {
+        "exitCode": 0,
+        "sha256": "063a4688af09c204b20f1c416168cf16246b3c52e9346e65eeaf9cb76f8d0a81",
+        "lastLines": [
+          "PASS: historical audit replay survives later supersession",
+          "PASS: superseded authority blocks new research",
+          "PASS: stale approved authority cannot bypass current registry",
+          "PASS: evidence metadata tampering detected",
+          "V3 Authority checks passed: 58; simulated authority metadata only, no real source approval."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:06:34.916317+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3RealDataChecks": {
+        "exitCode": 0,
+        "sha256": "6a456a55d6fa543ed75d84179b60c20dfa1c40afc0f50c4d057178e1275fdf9f",
+        "lastLines": [
+          "PASS: superseded domain authority blocks new approval",
+          "PASS: historical baseline replay survives later authority supersession",
+          "PASS: archive byte tampering rejected",
+          "PASS: frozen evidence file tampering rejected",
+          "V3 real-data contract checks passed: 42; simulated fixtures only, not real research evidence."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:06:59.865289+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3ClosureChecks": {
+        "exitCode": 0,
+        "sha256": "ca021d534a8f97f8a8ded7301f9b2af16272389c4cb412492a3b6a49bee8ef74",
+        "lastLines": [
+          "PASS: partial replacement cannot supersede approved closure",
+          "PASS: superseded closure blocks new research",
+          "PASS: baseline rechecks live closure revisions before calculating outcomes",
+          "PASS: corrupted archive rejected",
+          "V3 closure checks passed: 120; fixture evidence only, no real component approval."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:07:09.390834+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3ComponentDatasetChecks": {
+        "exitCode": 0,
+        "sha256": "2d1ba4e9636fe0622ee661bdbcd08cd00efc9ec4c5428e911ede472c933757fa",
+        "lastLines": [
+          "PASS: raw locator binds response row symbol date",
+          "PASS: parser does not convert unavailable prices/volume to zero",
+          "PASS: raw parse deterministic replay",
+          "PASS: raw digest corruption rejected",
+          "V3 component dataset checks passed: 53; simulated fixtures, no real approval or research milestone."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:07:19.898070+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      },
+      "V3AuthorityResolutionChecks": {
+        "exitCode": 0,
+        "sha256": "610d6c222fd14ec6f685593054eafe46ca2d137de4ceeeb5bd5aef225571b188",
+        "lastLines": [
+          "PASS: revoked approval blocks new diagnostics",
+          "PASS: revoked approval blocks Phase4I sample assessment",
+          "PASS: revoked receipt blocks new baseline",
+          "PASS: archived baseline replay survives revocation",
+          "V3 authority resolution checks passed: 97; simulated fixtures, no real milestones."
+        ],
+        "execution": {
+          "exitCode": 0,
+          "at": "2026-11-29T09:08:50.053763+00:00",
+          "sha": "6e80ca4ee68c845b08cc904aa10a28984f530fc4"
+        }
+      }
+    },
+    "browser": {
+      "version": "3.2.2",
+      "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
+      "checks": [
+        "local version 3.2.2",
+        "anonymous scoring denied",
+        "guest POST requires CSRF",
+        "guest Identity owner assigned",
+        "synthetic banner shown",
+        "isolated HttpOnly cookie",
+        "Swing dual model UI",
+        "seven strategies and six Candidate components",
+        "blocked Candidate has no manufactured score",
+        "fixture provider not mislabeled FinMind",
+        "guest cannot assume research administrator",
+        "CandidatePrimary denied",
+        "non-local Host rejected by host filter or guest boundary",
+        "radar API synthetic data and versioned score",
+        "separate guest owners",
+        "guest member isolation",
+        "first guest data retained",
+        "reset creates fresh isolated workspace",
+        "reset workspace empty",
+        "radar dual model presentation",
+        "new immutable recommendation stores dual model metadata",
+        "private snapshot isolated from another guest",
+        "snapshot comparison immutable on reread",
+        "ordinary guest cannot access admin workspace",
+        "identified comparison never invents Candidate ranks",
+        "six component workspace render fixture",
+        "19 canonical feature requirements rendered",
+        "coverage distinct from weight and model remains denied",
+        "render fixture explicitly labeled",
+        "research workspace mobile layout",
+        "workspace clears evidence on status 401",
+        "workspace clears evidence on status 403",
+        "workspace clears evidence on status 429",
+        "workspace clears evidence on status 503",
+        "browser has no script errors: []"
+      ],
+      "count": 35,
+      "status": "PASS"
+    },
+    "fixture": "Local deterministic synthetic tests",
+    "integration": "Isolated local SQL and synthetic Google identity",
+    "liveData": "NOT_RUN",
+    "realResearch": "NOT_RUN",
+    "productionAcceptance": "NOT_RUN",
+    "onlineDeployment": "NOT_PERFORMED",
+    "ci": "See exact uploaded head PR checks; local results are not CI",
+    "sourceBinding": "SourceCodeSha identifies the implementation content commit. Initial local suites were executed before that commit with the parent informational revision; API acceptance was repeated with the implementation SHA. Each execution receipt preserves its actual stamp. Exact final-head CI independently recompiles and verifies the uploaded tree."
+  },
+  "digest": "4223aa6751500a946c8d873f671667b3e54254910ca78e9069a3e94092ebbfd9"
+}

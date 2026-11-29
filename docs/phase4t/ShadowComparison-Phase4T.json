@@ -1,0 +1,42 @@
+{
+  "version": "3.2.2",
+  "specificationVersion": "3.3.2",
+  "phase": "4T",
+  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "inputVersions": [
+    "Phase4R-v1",
+    "V3EvidenceCandidate-v1",
+    "CandidateFeatureCatalog",
+    "TrendSample-v1",
+    "Phase4T-Protocol-v1"
+  ],
+  "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
+  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
+  "evidenceClass": "Published evidence projection; not live data or real research",
+  "blockingReasons": [
+    "NO_APPROVED_SIX_COMPONENT_DATASET",
+    "REAL_RESEARCH_NOT_RUN"
+  ],
+  "payload": {
+    "status": "BLOCKED_BY_DATA",
+    "rows": [],
+    "stockId": null,
+    "tradeDate": null,
+    "dataCutoff": null,
+    "legacyModelVersion": "LegacyRadar-v1",
+    "candidateModelVersion": "V3EvidenceCandidate-v1",
+    "formulaDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+    "parameterSetId": null,
+    "legacyScore": null,
+    "candidateScore": null,
+    "scoreDifference": null,
+    "legacyRank": null,
+    "candidateRank": null,
+    "rankDifference": null,
+    "availableWeight": 0,
+    "datasetSnapshotId": null,
+    "researchStatus": "NOT_RUN",
+    "reason": "No selected comparable decision universe or approved six-component dataset; zero real comparisons"
+  },
+  "digest": "94cade3ede98d03ebf592a768e47c1eb1accd4df070812b07c8f8f51020320d9"
+}

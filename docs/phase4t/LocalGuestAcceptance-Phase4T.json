@@ -1,0 +1,73 @@
+{
+  "version": "3.2.2",
+  "specificationVersion": "3.3.2",
+  "phase": "4T",
+  "sourceCodeSha": "985ce012d821f480e1e4bca742239cacebb0bcf6",
+  "inputVersions": [
+    "Phase4R-v1",
+    "V3EvidenceCandidate-v1",
+    "CandidateFeatureCatalog",
+    "TrendSample-v1",
+    "Phase4T-Protocol-v1"
+  ],
+  "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
+  "generatedAt": "2026-11-29T09:17:33.492180+00:00",
+  "evidenceClass": "Published evidence projection; not live data or real research",
+  "blockingReasons": [
+    "NO_APPROVED_SIX_COMPONENT_DATASET",
+    "REAL_RESEARCH_NOT_RUN"
+  ],
+  "payload": {
+    "status": "PASS_LOCAL_SYNTHETIC_ONLY",
+    "database": "WorkJournal_LocalGuest_322_Phase4T",
+    "cookie": "WorkJournal.LocalGuest.322.Phase4T",
+    "browser": {
+      "version": "3.2.2",
+      "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
+      "checks": [
+        "local version 3.2.2",
+        "anonymous scoring denied",
+        "guest POST requires CSRF",
+        "guest Identity owner assigned",
+        "synthetic banner shown",
+        "isolated HttpOnly cookie",
+        "Swing dual model UI",
+        "seven strategies and six Candidate components",
+        "blocked Candidate has no manufactured score",
+        "fixture provider not mislabeled FinMind",
+        "guest cannot assume research administrator",
+        "CandidatePrimary denied",
+        "non-local Host rejected by host filter or guest boundary",
+        "radar API synthetic data and versioned score",
+        "separate guest owners",
+        "guest member isolation",
+        "first guest data retained",
+        "reset creates fresh isolated workspace",
+        "reset workspace empty",
+        "radar dual model presentation",
+        "new immutable recommendation stores dual model metadata",
+        "private snapshot isolated from another guest",
+        "snapshot comparison immutable on reread",
+        "ordinary guest cannot access admin workspace",
+        "identified comparison never invents Candidate ranks",
+        "six component workspace render fixture",
+        "19 canonical feature requirements rendered",
+        "coverage distinct from weight and model remains denied",
+        "render fixture explicitly labeled",
+        "research workspace mobile layout",
+        "workspace clears evidence on status 401",
+        "workspace clears evidence on status 403",
+        "workspace clears evidence on status 429",
+        "workspace clears evidence on status 503",
+        "browser has no script errors: []"
+      ],
+      "count": 35,
+      "status": "PASS"
+    },
+    "securityTests": "API/Identity regression",
+    "productionAcceptance": "NOT_RUN",
+    "network": "DENIED_BY_HANDLER_FILTER",
+    "migration": "Existing migrations applied to isolated guest database only"
+  },
+  "digest": "ac8e60f27d120c8e59252debae7f068618cade14f8cfcc97b3e65936fb5b2cea"
+}
