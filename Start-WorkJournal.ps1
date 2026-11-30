@@ -1,4 +1,4 @@
-﻿$ErrorActionPreference = 'Stop'
-Set-Location -LiteralPath $PSScriptRoot
-& 'C:\Program Files\dotnet\dotnet.exe' run --project src\WorkJournal.Web --launch-profile https
+$ErrorActionPreference = 'Stop'
+# Stable local entry point. Future versions keep http://localhost:5214.
+& (Join-Path $PSScriptRoot 'Start-WorkJournal3320.ps1')
 
