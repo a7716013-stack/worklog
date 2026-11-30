@@ -1,5 +1,6 @@
 @model WorkJournal.Domain.Scoring.ScoreComparison
 <details class="panel mb-3"><summary>保存的模型比較（不回填歷史）</summary>
+<p>資料覆蓋率：未知（不可由可用權重推算） · 比較狀態 @(Model.Comparison?.Status??"舊快照未保存比較身分") · 排名差 @(Model.Comparison?.RankDifference?.ToString()??"不可比較")</p>
 @foreach(var score in new[]{Model.Legacy,Model.Candidate}) {
 <h3>@score.ModelVersion</h3><p>分數 @(score.TotalScore?.ToString()??"—") · 可用權重 @score.AvailableWeight /100 · @score.ScoreStatus · @score.ResearchStatus</p>
 <ul>@foreach(var c in score.ComponentScores){<li>@c.Code：@(c.Points?.ToString()??"—") / @c.Weight · @c.Status · @c.Reason</li>}</ul>

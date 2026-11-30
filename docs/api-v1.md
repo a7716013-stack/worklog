@@ -194,3 +194,10 @@ ApiV1ContractSnapshot 記錄 digest、關鍵 endpoint/schema/enum/problem codes�
 - Existing market/radar analysis DTO adds optional `scoring`. Existing fields and thresholds are unchanged. New recommendation snapshots save that metadata; historical snapshots remain untouched.
 
 All scores carry version/digest/parameters/dataset/cutoff/component status. Missing score values are null, never renormalized. Candidate 19-feature fixture adapter has no HTTP raw input route. No HTTP approval or primary activation endpoint exists. Reads follow existing session, no-store and rate-limit policies. `/Account/LocalGuest` is a CSRF-protected MVC login POST available only to the explicitly isolated Development loopback host; it is not a production API or a bypass for research approvals.
+
+
+## Phase 4T（交付 3.2.2，規格 3.3.2）
+
+新增 Administrator 唯讀 `GET /api/v1/scoring/research`：六構面資料/研究/驗收與候選窗口投影。ScoreComparison 新增 optional comparison；缺少 Candidate 資料時分數及排名差保持 null。沿用 ReadPolicy、no-store、401/403/429/503；無核准、取得或切換寫入。詳 [契約差異](phase4t/APIContractChange-Phase4T.md)。
+
+Phase 4T version correction: runtime health and ModelAcceptanceReport.version now report 3.3.2 (specificationVersion remains 3.3.2). No route, DTO shape, authorization, formula or v1 contract change. Historical evidence keeps its actual version under docs/phase4t/history/pre-3.3.2. Local launcher uses an isolated WorkJournal_LocalGuest_332 database and WorkJournal.LocalGuest.332 cookie; no migration or copy from ordinary/old guest databases.

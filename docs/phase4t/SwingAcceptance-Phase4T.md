@@ -1,0 +1,5 @@
+# Swing acceptance
+
+Domain SwingCalculator and SwingBacktester remain byte-for-byte unchanged, preserving seven strategies, Legacy 75, technical indicators, chart bars, warnings and next-open Legacy backtest semantics. Application scoring adapter adds comparison identity only. Score (model value), Strategy (existing rule trigger) and Risk (warnings/limits) retain separate fields and responsibilities; Candidate score never feeds strategy predicates.
+
+The existing scoring/swing API and Swing page display Legacy and blocked Candidate component status. Unknown coverage is shown separately from weight. Research Preview remains Administrator-only and data-blocked. Local Guest uses synthetic bars/flows and labels them; it cannot obtain Candidate approval. Regression covers exact Legacy parity, future-flow rejection, seven strategies, missing components, golden masters, backtest parity and browser interaction. No Candidate backtest is executed. See RegressionReport-Phase4T.json for observed results.

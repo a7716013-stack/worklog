@@ -18,9 +18,9 @@ public static class LocalGuestHost
         builder.Configuration["LocalGuest:Validated"]="false";
         if (!builder.Configuration.GetValue<bool>("LocalGuest:Enabled")) return;
         var sql = new SqlConnectionStringBuilder(builder.Configuration.GetConnectionString("JournalDatabase"));
-        if (!builder.Environment.IsDevelopment() || sql.InitialCatalog != "WorkJournal_LocalGuest_331" ||
+        if (!builder.Environment.IsDevelopment() || sql.InitialCatalog is not ("WorkJournal_LocalGuest_331" or "WorkJournal_LocalGuest_332") ||
             sql.DataSource is not (@".\SQLEXPRESS" or @"localhost\SQLEXPRESS") || !sql.IntegratedSecurity)
-            throw new InvalidOperationException("Local guest requires Development and the isolated local WorkJournal_LocalGuest_331 database.");
+            throw new InvalidOperationException("Local guest requires Development and an explicitly allowed isolated local guest database.");
         builder.Configuration["LocalGuest:Validated"]="true";
         builder.Configuration["MarketData:Enabled"]="false";
         builder.Configuration["StrategyCenter:Enabled"]="false";
@@ -30,8 +30,9 @@ public static class LocalGuestHost
     public static void Register(WebApplicationBuilder builder)
     {
         if (!Enabled(builder.Configuration)) return;
-        builder.Services.AddDataProtection().SetApplicationName("WorkJournal.LocalGuest.331");
-        builder.Services.ConfigureApplicationCookie(o => { o.Cookie.Name="WorkJournal.LocalGuest.331"; o.Cookie.SecurePolicy=CookieSecurePolicy.SameAsRequest; });
+        var cookie = new SqlConnectionStringBuilder(builder.Configuration.GetConnectionString("JournalDatabase")).InitialCatalog == "WorkJournal_LocalGuest_332" ? "WorkJournal.LocalGuest.332" : "WorkJournal.LocalGuest.331";
+        builder.Services.AddDataProtection().SetApplicationName(cookie);
+        builder.Services.ConfigureApplicationCookie(o => { o.Cookie.Name=cookie; o.Cookie.SecurePolicy=CookieSecurePolicy.SameAsRequest; });
         builder.Services.AddSingleton<IHttpMessageHandlerBuilderFilter, GuestNetworkFilter>();
         builder.Services.AddScoped<ITaiwanMarketRankingProvider, GuestRanking>();
         builder.Services.AddScoped<IRadarTrackingDataProvider, GuestTracking>();

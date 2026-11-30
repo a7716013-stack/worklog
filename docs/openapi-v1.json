@@ -8743,6 +8743,109 @@
         ]
       }
     },
+    "/api/v1/scoring/research": {
+      "get": {
+        "operationId": "UnifiedScoringController_Research",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ModelAcceptanceReport"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
     "/api/v1/scoring/swing": {
       "get": {
         "operationId": "UnifiedScoringController_Swing",
@@ -16824,6 +16927,10 @@
           },
           "promotionStatus": {
             "type": "string"
+          },
+          "comparison": {
+            "$ref": "#/components/schemas/ShadowComparisonRow",
+            "nullable": true
           }
         },
         "required": [
@@ -16956,6 +17063,113 @@
           "code",
           "rawValue",
           "normalizedValue"
+        ]
+      },
+      "ShadowComparisonRow": {
+        "type": "object",
+        "properties": {
+          "stockId": {
+            "type": "string",
+            "nullable": true
+          },
+          "tradeDate": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "dataCutoff": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "legacyModelVersion": {
+            "type": "string"
+          },
+          "candidateModelVersion": {
+            "type": "string"
+          },
+          "formulaDigest": {
+            "type": "string"
+          },
+          "parameterSetId": {
+            "type": "string",
+            "nullable": true
+          },
+          "legacyScore": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "candidateScore": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "scoreDifference": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "legacyRank": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "candidateRank": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "rankDifference": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "availableWeight": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "datasetSnapshotId": {
+            "type": "string",
+            "nullable": true
+          },
+          "researchStatus": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "universeSnapshotId": {
+            "type": "string",
+            "nullable": true
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "stockId",
+          "tradeDate",
+          "dataCutoff",
+          "legacyModelVersion",
+          "candidateModelVersion",
+          "formulaDigest",
+          "parameterSetId",
+          "legacyScore",
+          "candidateScore",
+          "scoreDifference",
+          "legacyRank",
+          "candidateRank",
+          "rankDifference",
+          "availableWeight",
+          "datasetSnapshotId",
+          "researchStatus",
+          "status",
+          "universeSnapshotId",
+          "blockingReasons"
         ]
       },
       "TechnicalData": {
@@ -18361,6 +18575,338 @@
           "netCashAmount",
           "tradeDate",
           "executedAt"
+        ]
+      },
+      "ModelAcceptanceReport": {
+        "type": "object",
+        "properties": {
+          "schemaVersion": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          },
+          "specificationVersion": {
+            "type": "string"
+          },
+          "sourceCodeSha": {
+            "type": "string"
+          },
+          "parentDigest": {
+            "type": "string"
+          },
+          "inputVersions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "generatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "formulaDigest": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FeatureDataRequirement"
+            }
+          },
+          "research": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentResearchProgress"
+            }
+          },
+          "acceptance": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ModelAcceptanceCheck"
+            }
+          },
+          "activation": {
+            "$ref": "#/components/schemas/CandidateWindowReview"
+          },
+          "rights": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RightsEvidenceNote"
+            }
+          },
+          "samplePolicy": {
+            "$ref": "#/components/schemas/SamplePolicy"
+          },
+          "productionEtlGates": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ReadinessCheck"
+            }
+          },
+          "candidatePrimary": {
+            "type": "string"
+          },
+          "defaultMode": {
+            "type": "string"
+          },
+          "baseline": {
+            "type": "string"
+          },
+          "oos": {
+            "type": "string"
+          },
+          "promotion": {
+            "type": "string"
+          },
+          "phase5": {
+            "type": "string"
+          },
+          "digest": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "schemaVersion",
+          "version",
+          "specificationVersion",
+          "sourceCodeSha",
+          "parentDigest",
+          "inputVersions",
+          "generatedAt",
+          "evidenceClass",
+          "formulaDigest",
+          "coverage",
+          "research",
+          "acceptance",
+          "activation",
+          "rights",
+          "samplePolicy",
+          "productionEtlGates",
+          "candidatePrimary",
+          "defaultMode",
+          "baseline",
+          "oos",
+          "promotion",
+          "phase5",
+          "digest"
+        ]
+      },
+      "FeatureDataRequirement": {
+        "type": "object",
+        "properties": {
+          "feature": {
+            "type": "string"
+          },
+          "component": {
+            "type": "string"
+          },
+          "requiredDataset": {
+            "type": "string"
+          },
+          "requiredFields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "requiredLookback": {
+            "type": "string"
+          },
+          "historicalInstrumentIdentity": {
+            "type": "string"
+          },
+          "tradingCalendar": {
+            "type": "string"
+          },
+          "benchmark": {
+            "type": "string"
+          },
+          "historicalUniverse": {
+            "type": "string"
+          },
+          "sourcePermission": {
+            "type": "string"
+          },
+          "priceBasis": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          },
+          "availability": {
+            "type": "string"
+          },
+          "pitStatus": {
+            "type": "string"
+          },
+          "approvedDatasetReference": {
+            "type": "string",
+            "nullable": true
+          },
+          "datasetStatus": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "feature",
+          "component",
+          "requiredDataset",
+          "requiredFields",
+          "requiredLookback",
+          "historicalInstrumentIdentity",
+          "tradingCalendar",
+          "benchmark",
+          "historicalUniverse",
+          "sourcePermission",
+          "priceBasis",
+          "revision",
+          "availability",
+          "pitStatus",
+          "approvedDatasetReference",
+          "datasetStatus",
+          "coverage",
+          "blockingReasons"
+        ]
+      },
+      "ComponentResearchProgress": {
+        "type": "object",
+        "properties": {
+          "component": {
+            "type": "string"
+          },
+          "weight": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "formulaStatus": {
+            "type": "string"
+          },
+          "datasetStatus": {
+            "type": "string"
+          },
+          "coverageStatus": {
+            "type": "string"
+          },
+          "coverage": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "availableWeight": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "parameterStatus": {
+            "type": "string"
+          },
+          "baselineStatus": {
+            "type": "string"
+          },
+          "oosStatus": {
+            "type": "string"
+          },
+          "promotionStatus": {
+            "type": "string"
+          },
+          "researchStatus": {
+            "type": "string"
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "component",
+          "weight",
+          "formulaStatus",
+          "datasetStatus",
+          "coverageStatus",
+          "coverage",
+          "availableWeight",
+          "parameterStatus",
+          "baselineStatus",
+          "oosStatus",
+          "promotionStatus",
+          "researchStatus",
+          "blockingReasons"
+        ]
+      },
+      "ModelAcceptanceCheck": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "authority": {
+            "type": "string"
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "code",
+          "status",
+          "authority",
+          "blockingReasons"
+        ]
+      },
+      "CandidateWindowReview": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string"
+          },
+          "windowStatus": {
+            "type": "string"
+          },
+          "previousScopeId": {
+            "type": "string"
+          },
+          "candidateScope": {
+            "$ref": "#/components/schemas/PilotScope"
+          },
+          "replacesExpiredProposal": {
+            "type": "boolean"
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "status",
+          "windowStatus",
+          "previousScopeId",
+          "candidateScope",
+          "replacesExpiredProposal",
+          "blockingReasons"
         ]
       },
       "SwingAnalysis": {

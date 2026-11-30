@@ -1,0 +1,13 @@
+# Forward PIT design and operations — Phase 4T
+
+No new collector. Reuse RealAcquisitionWorker → ForwardCaptureStore/SourceArchive → immutable revision → quality/quarantine → existing Authority → PIT → ComponentDatasetStore. Scheduler remains Disabled. This delivery performs no network acquisition.
+
+Before any future operator run: independently review exact CapturePlan IDs, PilotScopeRules limits (10 symbols, 3 months, 30 unique requests, 90 attempts), four purpose-specific CapturePermission receipts, externally provisioned PilotTrust, IsolatedEnvironmentReceipt and one AcquisitionRunConsent. Every receipt must bind scope/source SHA/operator/environment/expiry/revocation. An expired candidate creates a new scope digest for review; no approval carries over. PLAN/DRY_RUN are not permission substitutes.
+
+Archive original bytes and RawDigest before normalization; never overwrite a prior SourceVersion or RevisionId. Store TradeDate, ObservedAt (first observation), PublishedAt (source-backed or UNKNOWN), RetrievedAt (actual download), AvailableAt (proven decision availability), SourceVersion, RawDigest, RevisionId, PermissionDigest and QualityStatus. Preserve original timestamp timezone and parse provenance. PublishedAt UNKNOWN never becomes RetrievedAt. A historical download today cannot prove availability in the historical decision window. New revisions retain links to prior immutable versions and their actual observation times.
+
+Operator workflow after separate authorization: verify accepted storage root/ACL and remaining durable quota; validate exact endpoint, DNS/TLS and no redirects; reserve before each request; enforce single worker/lease, response/storage budgets, timeout and bounded retries; archive; parse normalized units/identity/calendar; quarantine missing time/identity/basis or inconsistent records; replay offline and compare digests. A crash retains consumed reservations and never retries completed raw captures as new data. Cancellation stops admission and preserves audit history. Revocation invalidates downstream use through existing guards.
+
+Inspection is metadata-only: never publish raw payloads, secrets or local storage paths. ACQUIRE, STORE, RESEARCH and REDISTRIBUTE are separate permissions. Permission to store does not establish research eligibility. Raw facts, PIT-qualified observations and approved samples are separate counts. Three historical months do not establish a 250-session lookback or an independent OOS. Formal acceptance also needs durable storage, restore/replay, alerting and rollback evidence under the original eight ETL gates.
+
+Current result: no new facts, no capture/replay run, no approval. Existing archived data remains historical evidence, not this Pilot's coverage denominator.

@@ -1,0 +1,40 @@
+{
+  "version": "3.3.2",
+  "specificationVersion": "3.3.2",
+  "phase": "4T",
+  "sourceCodeSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970",
+  "inputVersions": [
+    "Phase4R-v1",
+    "V3EvidenceCandidate-v1",
+    "CandidateFeatureCatalog",
+    "TrendSample-v1",
+    "Phase4T-Protocol-v1"
+  ],
+  "parentDigest": "D4B985EA47BB8FC406C13E37703DDFD5B6D96CC42CE0339B43C8BD58CB7519AB",
+  "generatedAt": "2026-11-29T19:49:38.981333+00:00",
+  "evidenceClass": "Engineering validation and blocked publication projection; not live data or real research",
+  "blockingReasons": [
+    "NO_APPROVED_SIX_COMPONENT_DATASET",
+    "REAL_RESEARCH_NOT_RUN"
+  ],
+  "payload": {
+    "status": "ENGINEERING_VALIDATED_EXTERNAL_GATES_BLOCKED",
+    "sourceHealth": {
+      "status": "ok",
+      "version": "3.3.2",
+      "commitSha": "fb522f993fd12e78e4ca8c6d3aed4c97f8237970"
+    },
+    "localSuites": 19,
+    "browserChecks": 35,
+    "requiredDeliverables": 19,
+    "assessment": "ImplementationAssessment-Phase4T.md",
+    "auditSha256": "0d1ce49b7f6530117b821f93ebd21718015358b037640b745f886b0599670666",
+    "assessmentSha256": "ce9693a5a6755603b438e042d39bb53562ee831ebd9f0a75795dc17a73a08da2",
+    "previousHead": "e06aa12d43c4c25e3cb0af6a7320208fdd534576",
+    "ci": "Final PR head requires independent verification after upload",
+    "deployment": "NOT_PERFORMED",
+    "realAcquisition": 0,
+    "approvedSixComponentDatasets": 0
+  },
+  "digest": "ebe00e9839e916533b0a62f3c4468b2b223507de5918fdd86f79b4c62ab4449f"
+}
