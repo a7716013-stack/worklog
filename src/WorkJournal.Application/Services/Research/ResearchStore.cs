@@ -72,4 +72,15 @@ public sealed class ResearchStore(string root)
         if(ResearchMath.Canonical(actual)!=File.ReadAllText(Path.Combine(folder,"report.json")))throw new InvalidDataException("Research replay mismatch.");
         return actual;
     }
+    public ResearchReport ReadVerified(Guid runId)
+    {
+        var folder=Path.Combine(root,runId.ToString("N"));
+        var manifest=HistoricalDatasetStore.Read<Dictionary<string,string>>(Path.Combine(folder,"manifest.json"));
+        var expected=manifest.ContainsKey("authority-approval.json")?Files.Append("authority-approval.json").ToArray():Files;
+        if(manifest.Count!=expected.Length||expected.Any(name=>!manifest.TryGetValue(name,out var digest)||ResearchMath.Digest(File.ReadAllText(Path.Combine(folder,name)))!=digest))
+            throw new InvalidDataException("Research artifacts were modified.");
+        var report=HistoricalDatasetStore.Read<ResearchReport>(Path.Combine(folder,"report.json"));
+        if(report.ResearchRunId!=runId)throw new InvalidDataException("Run identity mismatch.");
+        return report;
+    }
 }

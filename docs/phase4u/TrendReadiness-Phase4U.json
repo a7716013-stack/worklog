@@ -1,0 +1,553 @@
+{
+  "version": "3.3.3",
+  "phase": "4U",
+  "generatedAt": "2026-11-30T09:51:59.058512+00:00",
+  "baseSourceSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+  "workingTreeDigest": "cc4ee4ff4f5c16fed56bc62c682b7324961135ed2e92aba12dc8fc8c815cfbca",
+  "sourceStatus": "LOCAL_UNCOMMITTED_NOT_UPLOADED",
+  "sourceIdentityNote": "baseSourceSha is the remote Phase4T baseline, not a commit containing these local changes. The workingTreeDigest and file manifest identify the tested local implementation.",
+  "formulaDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+  "inputVersions": [
+    "V3EvidenceCandidate-v1",
+    "HistoricalNormalized-v1",
+    "TrendSample-v1",
+    "PilotScope-v1",
+    "phase4u-synthetic-v1"
+  ],
+  "evidenceClass": "Local engineering verification; synthetic results are not real research validation",
+  "payload": {
+    "syntheticPreparation": {
+      "SourceCodeSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+      "ApprovalDigest": "319CD5D611530D0A66F6BF1F92C8F49D714AD2AE751D19F57D46586AA691FC4F",
+      "InputDigest": "2B89CF0C5F423F30DBE04D5E581A921C47A9AE44F72147C0C2EA38629E98EB64",
+      "FormulaDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+      "OutcomeDigest": "EC15893988B47B78774E999C6D77952342F994EC538F6CB24A5973F6D6CFB89F",
+      "Status": "PREPARED_REQUIRES_SEPARATE_BASELINE_AUTHORIZATION",
+      "Observations": [],
+      "Samples": [
+        {
+          "Fold": "F1",
+          "Partition": "Train",
+          "Horizon": 3,
+          "OutcomePairs": 288,
+          "UsableDates": 24,
+          "RequiredCrossSection": 10,
+          "Sufficient": true,
+          "Reasons": []
+        },
+        {
+          "Fold": "F1",
+          "Partition": "Validation",
+          "Horizon": 3,
+          "OutcomePairs": 288,
+          "UsableDates": 24,
+          "RequiredCrossSection": 10,
+          "Sufficient": true,
+          "Reasons": []
+        }
+      ],
+      "BlockingReasons": [],
+      "Oos": "NOT_RUN_SEPARATE_SELECTION_REQUIRED",
+      "Baseline": "NOT_RUN",
+      "Promotion": "NOT_PROMOTED",
+      "Phase5": "LOCKED",
+      "Digest": "2408EB5FEDF722DE4B1A2311CE99D633473DBC65E665DC3B52117F0D72E9CDD9"
+    },
+    "syntheticResearch": {
+      "ResearchRunId": "33300000-0000-0000-0000-000000000500",
+      "Status": 3,
+      "ResearchInputDigest": "C38AFE438840C3D8A4703E0CEF01BA776D45F427EF28CC15EBEEC464555B1B9B",
+      "ResearchOutputDigest": "DFF8FE3CF59BF47FD7A7F9DB9329629B2DCA29D86E8E321AF676710BED10CE01",
+      "PromotionStatus": "RESEARCH_INSUFFICIENT",
+      "Metrics": [
+        {
+          "Fold": "F1",
+          "Partition": 0,
+          "Variable": "Trend",
+          "Horizon": 3,
+          "ObservationCount": 324,
+          "AvailableCount": 324,
+          "OutcomePairCount": 288,
+          "Coverage": 1,
+          "MissingRate": 0,
+          "PurgedCount": 36,
+          "MeanFutureReturn": -6.729173102471876e-05,
+          "MedianFutureReturn": 0.00020040201818779095,
+          "DailyIc": [
+            {
+              "Date": "2024-07-01",
+              "Count": 12,
+              "PearsonIc": 0.5026996663408576,
+              "RankIc": 0.43356643356643354
+            },
+            {
+              "Date": "2024-07-02",
+              "Count": 12,
+              "PearsonIc": 0.5118795778101782,
+              "RankIc": 0.3916083916083916
+            },
+            {
+              "Date": "2024-07-03",
+              "Count": 12,
+              "PearsonIc": 0.5260815919322146,
+              "RankIc": 0.4405594405594406
+            },
+            {
+              "Date": "2024-07-04",
+              "Count": 12,
+              "PearsonIc": 0.5449416378754315,
+              "RankIc": 0.38461538461538464
+            },
+            {
+              "Date": "2024-07-05",
+              "Count": 12,
+              "PearsonIc": 0.5642592635329854,
+              "RankIc": 0.42657342657342656
+            },
+            {
+              "Date": "2024-07-08",
+              "Count": 12,
+              "PearsonIc": 0.5827965289696563,
+              "RankIc": 0.45454545454545453
+            },
+            {
+              "Date": "2024-07-09",
+              "Count": 12,
+              "PearsonIc": 0.6048157579417305,
+              "RankIc": 0.5314685314685315
+            },
+            {
+              "Date": "2024-07-10",
+              "Count": 12,
+              "PearsonIc": 0.6256027560668717,
+              "RankIc": 0.4755244755244755
+            },
+            {
+              "Date": "2024-07-11",
+              "Count": 12,
+              "PearsonIc": 0.6478912490861615,
+              "RankIc": 0.46153846153846156
+            },
+            {
+              "Date": "2024-07-12",
+              "Count": 12,
+              "PearsonIc": 0.6710143653255423,
+              "RankIc": 0.48951048951048953
+            },
+            {
+              "Date": "2024-07-15",
+              "Count": 12,
+              "PearsonIc": 0.6896367927573879,
+              "RankIc": 0.4405594405594406
+            },
+            {
+              "Date": "2024-07-16",
+              "Count": 12,
+              "PearsonIc": 0.7064943851489389,
+              "RankIc": 0.4755244755244755
+            },
+            {
+              "Date": "2024-07-17",
+              "Count": 12,
+              "PearsonIc": 0.7222815566300416,
+              "RankIc": 0.46853146853146854
+            },
+            {
+              "Date": "2024-07-18",
+              "Count": 12,
+              "PearsonIc": 0.7368251405278192,
+              "RankIc": 0.45454545454545453
+            },
+            {
+              "Date": "2024-07-19",
+              "Count": 12,
+              "PearsonIc": 0.7500847543323452,
+              "RankIc": 0.5384615384615384
+            },
+            {
+              "Date": "2024-07-22",
+              "Count": 12,
+              "PearsonIc": 0.7601821621935922,
+              "RankIc": 0.5314685314685315
+            },
+            {
+              "Date": "2024-07-23",
+              "Count": 12,
+              "PearsonIc": 0.7672428480977478,
+              "RankIc": 0.5524475524475524
+            },
+            {
+              "Date": "2024-07-24",
+              "Count": 12,
+              "PearsonIc": 0.7733987950774044,
+              "RankIc": 0.5874125874125874
+            },
+            {
+              "Date": "2024-07-25",
+              "Count": 12,
+              "PearsonIc": 0.7789920427944872,
+              "RankIc": 0.5874125874125874
+            },
+            {
+              "Date": "2024-07-26",
+              "Count": 12,
+              "PearsonIc": 0.7818379218418318,
+              "RankIc": 0.5874125874125874
+            },
+            {
+              "Date": "2024-07-29",
+              "Count": 12,
+              "PearsonIc": 0.7801756789241366,
+              "RankIc": 0.5244755244755245
+            },
+            {
+              "Date": "2024-07-30",
+              "Count": 12,
+              "PearsonIc": 0.7769111438685776,
+              "RankIc": 0.5734265734265734
+            },
+            {
+              "Date": "2024-07-31",
+              "Count": 12,
+              "PearsonIc": 0.7729712201354957,
+              "RankIc": 0.5454545454545454
+            },
+            {
+              "Date": "2024-08-01",
+              "Count": 12,
+              "PearsonIc": 0.7687420146727724,
+              "RankIc": 0.5874125874125874
+            },
+            {
+              "Date": "2024-08-02",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            },
+            {
+              "Date": "2024-08-05",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            },
+            {
+              "Date": "2024-08-06",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            }
+          ],
+          "MeanIc": 0.6811566188285086,
+          "MeanRankIc": 0.4976689976689977,
+          "MedianRankIc": 0.4825174825174825,
+          "StdDevRankIc": 0.06276415859131124,
+          "PositiveRankIcRatio": 1,
+          "Quantiles": [
+            {
+              "Quantile": 1,
+              "Count": 48,
+              "MeanReturn": -0.004243103902792158,
+              "MedianReturn": -0.005111194622300789,
+              "PositiveRate": 0.0625
+            },
+            {
+              "Quantile": 2,
+              "Count": 72,
+              "MeanReturn": 3.1101830981695915e-05,
+              "MedianReturn": 0.00015880028841696957,
+              "PositiveRate": 0.5416666666666666
+            },
+            {
+              "Quantile": 3,
+              "Count": 48,
+              "MeanReturn": 0.0009870559381862849,
+              "MedianReturn": 0.0003336993161633335,
+              "PositiveRate": 0.5833333333333334
+            },
+            {
+              "Quantile": 4,
+              "Count": 72,
+              "MeanReturn": 0.0013599676978155002,
+              "MedianReturn": 0.0015041683507594948,
+              "PositiveRate": 0.6805555555555556
+            },
+            {
+              "Quantile": 5,
+              "Count": 48,
+              "MeanReturn": 0.0007656932852617667,
+              "MedianReturn": 0.0004760677652217876,
+              "PositiveRate": 0.8333333333333334
+            }
+          ],
+          "TopMinusBottomSpread": 0.005008797188053925,
+          "AdjacentMonotonicity": 0.75,
+          "TurnoverProxy": 0.02564102564102564,
+          "Distribution": {
+            "Count": 324,
+            "Min": 0.37975654857242114,
+            "P01": 0.3806057845416405,
+            "P05": 0.39471507474589684,
+            "P10": 0.4183414526690908,
+            "P25": 0.488785984722728,
+            "P50": 0.518169000794462,
+            "P75": 0.5414831152006403,
+            "P90": 0.573673148707049,
+            "P95": 0.5965124052094932,
+            "P99": 0.624671169755386,
+            "Max": 0.6330430617095137,
+            "Mean": 0.5105040499167341,
+            "StdDev": 0.0546449313027541,
+            "MissingRate": 0
+          }
+        },
+        {
+          "Fold": "F1",
+          "Partition": 1,
+          "Variable": "Trend",
+          "Horizon": 3,
+          "ObservationCount": 324,
+          "AvailableCount": 324,
+          "OutcomePairCount": 288,
+          "Coverage": 1,
+          "MissingRate": 0,
+          "PurgedCount": 36,
+          "MeanFutureReturn": 0.0011013915074885668,
+          "MedianFutureReturn": 0.0017033230737968006,
+          "DailyIc": [
+            {
+              "Date": "2024-08-12",
+              "Count": 12,
+              "PearsonIc": 0.7605755798329008,
+              "RankIc": 0.6573426573426573
+            },
+            {
+              "Date": "2024-08-13",
+              "Count": 12,
+              "PearsonIc": 0.7692305873666349,
+              "RankIc": 0.6573426573426573
+            },
+            {
+              "Date": "2024-08-14",
+              "Count": 12,
+              "PearsonIc": 0.7768983770897969,
+              "RankIc": 0.6503496503496503
+            },
+            {
+              "Date": "2024-08-15",
+              "Count": 12,
+              "PearsonIc": 0.7850274915990708,
+              "RankIc": 0.6993006993006993
+            },
+            {
+              "Date": "2024-08-16",
+              "Count": 12,
+              "PearsonIc": 0.7937906697005191,
+              "RankIc": 0.6923076923076923
+            },
+            {
+              "Date": "2024-08-19",
+              "Count": 12,
+              "PearsonIc": 0.7957713078676525,
+              "RankIc": 0.7692307692307693
+            },
+            {
+              "Date": "2024-08-20",
+              "Count": 12,
+              "PearsonIc": 0.7986045168875925,
+              "RankIc": 0.8041958041958042
+            },
+            {
+              "Date": "2024-08-21",
+              "Count": 12,
+              "PearsonIc": 0.8017919461622591,
+              "RankIc": 0.8321678321678322
+            },
+            {
+              "Date": "2024-08-22",
+              "Count": 12,
+              "PearsonIc": 0.8050926787108417,
+              "RankIc": 0.8251748251748252
+            },
+            {
+              "Date": "2024-08-23",
+              "Count": 12,
+              "PearsonIc": 0.8083095648647612,
+              "RankIc": 0.8601398601398601
+            },
+            {
+              "Date": "2024-08-26",
+              "Count": 12,
+              "PearsonIc": 0.8112804668925044,
+              "RankIc": 0.9090909090909091
+            },
+            {
+              "Date": "2024-08-27",
+              "Count": 12,
+              "PearsonIc": 0.8145747455253047,
+              "RankIc": 0.8671328671328671
+            },
+            {
+              "Date": "2024-08-28",
+              "Count": 12,
+              "PearsonIc": 0.8185338011125438,
+              "RankIc": 0.8321678321678322
+            },
+            {
+              "Date": "2024-08-29",
+              "Count": 12,
+              "PearsonIc": 0.8233141639148024,
+              "RankIc": 0.8671328671328671
+            },
+            {
+              "Date": "2024-08-30",
+              "Count": 12,
+              "PearsonIc": 0.8297022755040085,
+              "RankIc": 0.8671328671328671
+            },
+            {
+              "Date": "2024-09-02",
+              "Count": 12,
+              "PearsonIc": 0.8341482752947301,
+              "RankIc": 0.8251748251748252
+            },
+            {
+              "Date": "2024-09-03",
+              "Count": 12,
+              "PearsonIc": 0.8383458726816396,
+              "RankIc": 0.916083916083916
+            },
+            {
+              "Date": "2024-09-04",
+              "Count": 12,
+              "PearsonIc": 0.8434774224927913,
+              "RankIc": 0.8811188811188811
+            },
+            {
+              "Date": "2024-09-05",
+              "Count": 12,
+              "PearsonIc": 0.8435710812688045,
+              "RankIc": 0.8391608391608392
+            },
+            {
+              "Date": "2024-09-06",
+              "Count": 12,
+              "PearsonIc": 0.8442316833906859,
+              "RankIc": 0.8601398601398601
+            },
+            {
+              "Date": "2024-09-09",
+              "Count": 12,
+              "PearsonIc": 0.8464077272488455,
+              "RankIc": 0.8881118881118881
+            },
+            {
+              "Date": "2024-09-10",
+              "Count": 12,
+              "PearsonIc": 0.8481311551106069,
+              "RankIc": 0.8601398601398601
+            },
+            {
+              "Date": "2024-09-11",
+              "Count": 12,
+              "PearsonIc": 0.849610711750526,
+              "RankIc": 0.8741258741258742
+            },
+            {
+              "Date": "2024-09-12",
+              "Count": 12,
+              "PearsonIc": 0.8514441633080269,
+              "RankIc": 0.8671328671328671
+            },
+            {
+              "Date": "2024-09-13",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            },
+            {
+              "Date": "2024-09-16",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            },
+            {
+              "Date": "2024-09-17",
+              "Count": 0,
+              "PearsonIc": null,
+              "RankIc": null
+            }
+          ],
+          "MeanIc": 0.8163277610657438,
+          "MeanRankIc": 0.8167249417249417,
+          "MedianRankIc": 0.8496503496503497,
+          "StdDevRankIc": 0.08115050340824262,
+          "PositiveRankIcRatio": 1,
+          "Quantiles": [
+            {
+              "Quantile": 1,
+              "Count": 48,
+              "MeanReturn": -0.002339400786519203,
+              "MedianReturn": -0.0028596071472831715,
+              "PositiveRate": 0.1875
+            },
+            {
+              "Quantile": 2,
+              "Count": 72,
+              "MeanReturn": -0.0009784706907783028,
+              "MedianReturn": -0.001308888612130749,
+              "PositiveRate": 0.3888888888888889
+            },
+            {
+              "Quantile": 3,
+              "Count": 48,
+              "MeanReturn": 0.0019357908187826588,
+              "MedianReturn": 0.0022635012456761416,
+              "PositiveRate": 0.9375
+            },
+            {
+              "Quantile": 4,
+              "Count": 72,
+              "MeanReturn": 0.0030790496853624963,
+              "MedianReturn": 0.0035052303084868444,
+              "PositiveRate": 1
+            },
+            {
+              "Quantile": 5,
+              "Count": 48,
+              "MeanReturn": 0.003861090520791654,
+              "MedianReturn": 0.00416477383795799,
+              "PositiveRate": 1
+            }
+          ],
+          "TopMinusBottomSpread": 0.006200491307310856,
+          "AdjacentMonotonicity": 1,
+          "TurnoverProxy": 0.07692307692307693,
+          "Distribution": {
+            "Count": 324,
+            "Min": 0.3948915085474253,
+            "P01": 0.39634778318244873,
+            "P05": 0.41178903901841335,
+            "P10": 0.4244797670456106,
+            "P25": 0.46658328621708695,
+            "P50": 0.5546215620097881,
+            "P75": 0.5745029934500399,
+            "P90": 0.5886065809435141,
+            "P95": 0.5934527086843145,
+            "P99": 0.6017903394689574,
+            "Max": 0.6037286506413535,
+            "Mean": 0.5242401271367129,
+            "StdDev": 0.06345711942490033,
+            "MissingRate": 0
+          }
+        }
+      ],
+      "CorrelationCount": 600
+    },
+    "realBaseline": "NOT_RUN",
+    "realOos": "NOT_RUN",
+    "realSampleQualification": "UNKNOWN_NO_APPROVED_DATASET",
+    "promotion": "NOT_PROMOTED",
+    "phase5": "LOCKED"
+  },
+  "digest": "61F7E7634A4DD39037A6AE0C252325AE400C4C8BC49AC06F1159FDD4B5198707"
+}

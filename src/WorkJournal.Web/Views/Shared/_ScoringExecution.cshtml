@@ -1,0 +1,9 @@
+@if(User.IsInRole("Administrator")) {
+<section class="panel mt-3" data-scoring-execution aria-live="polite" style="overflow-wrap:anywhere">
+<h2>Candidate Shadow／Preview</h2>
+<p>合成研究快照：舊模型與 Candidate-v1 使用同一交易日、資料截止時間及歷史股票池。分數為證據強度，研究結果不變更推薦、策略訊號、風險管理或交易執行。</p>
+<label>比較模型 <select data-execution-model><option value="Swing">波段 LegacySwing75</option><option value="Radar" selected="@(Context.Request.Path.Value?.Contains("RadarTracking") == true)">推薦 LegacyRadar</option></select></label>
+<button type="button" class="btn btn-light" data-load-execution>讀取已完成的合成運算</button>
+<div data-execution-result></div>
+</section>
+}

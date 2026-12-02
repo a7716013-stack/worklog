@@ -214,6 +214,7 @@ jobs:
           git rev-parse HEAD > evidence/v3-model.sha
           dotnet run --project tests/V3ModelChecks -c Release 2>&1 | tee evidence/v3-model.log
           dotnet build src/WorkJournal.Evidence.Cli -c Release 2>&1 | tee evidence/v3-cli.log
+          dotnet run --project tests/Phase4UChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4u.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:

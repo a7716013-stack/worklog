@@ -7,6 +7,7 @@
     string PageUrl(int page) {var query=Context.Request.Query.ToDictionary(x=>x.Key,x=>(string?)x.Value.ToString());query["Page"]=page.ToString();return QueryHelpers.AddQueryString(Url.Action("RadarTracking")!,query);}
 }
 <partial name="_Navigation" />
+<partial name="_ScoringExecution" />
 <section class="page-heading"><div><p class="eyebrow">RADAR TRACKING · v1.2.4</p><h1>推薦績效追蹤</h1><p class="subheading">保留推薦當下的快照，觀察後續 1／3／5／10／20 個有效交易日。</p></div></section>
 <div class="panel mb-4"><p>台灣交易日 13:30 起檢查當日資料，齊備後保存前 10 名。順序：完整 ≥70 分 → 評分不完整 → 低分補充。當日批次保存後不重寫；來源延遲則稍後重試。行情成熟後才顯示報酬，沒有資料以「—」呈現。</p>
 <div class="d-flex flex-wrap gap-2"><form asp-action="CaptureMarketRadar" method="post"><button class="btn btn-light">檢查今日推薦保存</button></form><form asp-action="UpdateRadarPerformance" method="post"><button class="btn btn-light">更新後續績效</button></form></div></div>

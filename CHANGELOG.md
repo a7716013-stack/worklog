@@ -1,3 +1,7 @@
+# 3.3.3 — Phase 4U（2026-12-03）
+
+新增共用 Candidate 計分、Swing/Radar 比較、排名與研究結果唯讀 API，以及管理員研究畫面。合成資料驗證涵蓋 19 特徵與六構面；正式網站保留既有登入及研究權限，本機合成資料與訪客入口不隨部署啟用。真實 Baseline/OOS 尚未執行，CandidatePrimary 未升級。部署改用 API 主程式並綁定同 SHA CI。實作及限制見 docs/phase4u。
+
 # 3.3.2 — Phase 4T（2026-11-30，版號更正）
 
 實作 v3.3.2 Phase 4T 規格：19 特徵資料需求、六構面研究投影、八項模型驗收、候選窗口過期重提、唯讀研究 API/工作台與 nullable Shadow 比較身分。Legacy 排序、Swing 七策略、Strategy/Paper 行為保持；專屬本機訪客資料庫與 cookie。無真實下載、研究、模型啟用或線上部署。詳 docs/phase4t。

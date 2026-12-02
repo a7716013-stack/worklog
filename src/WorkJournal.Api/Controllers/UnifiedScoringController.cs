@@ -7,16 +7,23 @@ using WorkJournal.Web.Models;
 using WorkJournal.Web.Services;
 namespace WorkJournal.Api.Controllers;
 [ApiController, Route("api/v1/scoring"), Authorize(Policy="ApiAuthenticatedUser"), EnableRateLimiting("ReadPolicy")]
-public sealed class UnifiedScoringController(IUnifiedStockScoringService scoring, FinMindStockService stocks, IConfiguration config, WorkJournal.Api.Services.ModelAcceptanceReadAdapter acceptance) : ControllerBase
+public sealed class UnifiedScoringController(IUnifiedStockScoringService scoring, FinMindStockService stocks, IConfiguration config, WorkJournal.Api.Services.ModelAcceptanceReadAdapter acceptance, WorkJournal.Api.Services.ScoringExecutionReadService execution) : ControllerBase
 {
     [HttpGet("readiness")]
-    public ActionResult<ScoreComparison> Readiness(string mode = "Legacy")
+    public ActionResult<ScoreComparison> Readiness(string mode = "Legacy", Guid? runId = null, Guid? instrumentId = null)
     {
         var empty = new VersionedScore(UnifiedStockScoringService.RadarVersion, UnifiedStockScoringService.RadarDigest,
             "LegacyRadar-fixed-v1", null, 0, "Incomplete", [], [], null, null, ["NO_STOCK_SELECTED"], "LEGACY_NOT_CANDIDATE_VALIDATION");
         if (mode == "CandidatePrimary") throw new ApiFault(409, "CANDIDATE_NOT_PROMOTED");
         if (mode is not ("Legacy" or "Shadow" or "Preview")) throw new ApiFault(400, "VALIDATION_ERROR");
         if (mode != "Legacy" && !User.IsInRole("Administrator")) throw new ApiFault(403, "FORBIDDEN");
+        if (runId.HasValue || instrumentId.HasValue) {
+            if (!User.IsInRole("Administrator")) throw new ApiFault(403,"FORBIDDEN");
+            if (!runId.HasValue || !instrumentId.HasValue || mode == "Legacy") throw new ApiFault(400,"VALIDATION_ERROR");
+            if (!config.GetValue<bool>("Scoring:ResearchEnabled")) throw new ApiFault(409,"DATA_NOT_READY");
+            var row=execution.Find(runId.Value).Ranking.Rows.SingleOrDefault(r=>r.InstrumentId==instrumentId.Value) ?? throw new ApiFault(404,"RESOURCE_NOT_FOUND");
+            return row.Scores with { Mode=mode };
+        }
         return scoring.Compare(empty, mode, User.IsInRole("Administrator"), config.GetValue<bool>("Scoring:ResearchEnabled"));
     }
     [HttpGet("research"), Authorize(Policy="ApiAuthorityAdmin")]

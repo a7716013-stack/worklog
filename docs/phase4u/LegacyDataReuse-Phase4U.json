@@ -1,0 +1,71 @@
+{
+  "version": "3.3.3",
+  "phase": "4U",
+  "generatedAt": "2026-11-30T09:51:59.058512+00:00",
+  "baseSourceSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+  "workingTreeDigest": "cc4ee4ff4f5c16fed56bc62c682b7324961135ed2e92aba12dc8fc8c815cfbca",
+  "sourceStatus": "LOCAL_UNCOMMITTED_NOT_UPLOADED",
+  "sourceIdentityNote": "baseSourceSha is the remote Phase4T baseline, not a commit containing these local changes. The workingTreeDigest and file manifest identify the tested local implementation.",
+  "formulaDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+  "inputVersions": [
+    "V3EvidenceCandidate-v1",
+    "HistoricalNormalized-v1",
+    "TrendSample-v1",
+    "PilotScope-v1",
+    "phase4u-synthetic-v1"
+  ],
+  "evidenceClass": "Local engineering verification; synthetic results are not real research validation",
+  "payload": {
+    "inventory": [
+      {
+        "location": "src/WorkJournal.Web/App_Data",
+        "exists": true,
+        "files": 1228,
+        "bytes": 90301103,
+        "dataContentsRead": false,
+        "reuseStatus": "NOT_APPROVED",
+        "reason": "File/cache existence does not prove original publication, historical identity/universe, revision, scoped rights, or dataset approval."
+      },
+      {
+        "location": "App_Data",
+        "exists": false,
+        "files": 0,
+        "bytes": 0,
+        "dataContentsRead": false,
+        "reuseStatus": "NOT_APPROVED",
+        "reason": "File/cache existence does not prove original publication, historical identity/universe, revision, scoped rights, or dataset approval."
+      },
+      {
+        "location": "artifacts/preview332-phase4t/App_Data",
+        "exists": false,
+        "files": 0,
+        "bytes": 0,
+        "dataContentsRead": false,
+        "reuseStatus": "NOT_APPROVED",
+        "reason": "File/cache existence does not prove original publication, historical identity/universe, revision, scoped rights, or dataset approval."
+      }
+    ],
+    "legacySql": {
+      "scope": "Schema/code inspected only; production and old guest rows not queried or copied",
+      "researchEligibility": "UNKNOWN"
+    },
+    "cacheContract": {
+      "source": "src/WorkJournal.MarketData/SourceCache.cs",
+      "storedEnvelope": [
+        "ExpiresAt",
+        "Rows"
+      ],
+      "missingResearchProof": [
+        "OriginalPublishedAt",
+        "AvailableAtPolicy",
+        "HistoricalUniverse",
+        "RevisionLineage",
+        "DatasetApproval",
+        "SourcePermissions"
+      ]
+    },
+    "reuseDecision": "DO_NOT_REUSE_WITHOUT_EXISTING_APPROVAL_ADAPTER",
+    "approvedRealDatasetsConfigured": 0
+  },
+  "digest": "30E99BF31AF7A08734A9055FD54F40662A0E490D869ABBEAFF8BF2427CD8EA6F"
+}

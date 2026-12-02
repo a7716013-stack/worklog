@@ -1,0 +1,464 @@
+# Worklog v3.3.3 — Phase 4U
+
+## Real Data Activation & Scoring Execution
+
+### 0. 開發目標
+
+延續 Worklog v3.3.2 Phase 4T，完成百分模型實際運算、合格資料集轉接、Shadow Comparison、同股票池排名及研究執行路徑。
+
+本階段不得僅新增靜態報告、Mock UI 或永遠回傳 BLOCKED 的占位程式，必須建立可測試的完整執行路徑。
+
+### 1. 開發基準
+
+Repository：
+https://github.com/a7716013-stack/worklog
+
+已知基準：
+
+- main：4105024fbfce15c98e4dc1ab0526ab88984fe8b3
+- 正式版本：v3.2.6
+- PR #25：Phase 4R
+- PR #26：Phase 4S
+- PR #27：Phase 4T
+- Phase 4T HEAD：aaf1f9b9e34c1dff73c5a40d2a171d8d5dcd6a97
+- 目標版本：3.3.3
+- 目標階段：Phase 4U
+
+開始前重新查核 GitHub、git status、git log、AGENTS.md、分支及未提交變更。
+
+若 GitHub 已有更新，以實際查核結果為準，並記錄基準差異。
+
+不得直接 reset、覆蓋使用者修改或自行合併既有 PR。
+
+若 PR #27 仍未合併，先確認依賴及分支整合方式；需要建立堆疊分支時，明確記錄依賴並取得確認。
+
+建議分支名稱：
+
+feature/phase4u-scoring-execution-333
+
+### 2. Architecture Audit
+
+完整檢查現有：
+
+- UnifiedStockScoringService
+- VersionedScore
+- ShadowComparisonRow
+- DecisionModelMetadata
+- CandidateFeatureCatalog
+- V3CandidateCalculator
+- FullEvidenceScoreCalculator
+- CandidateGovernance
+- ComponentDatasetStore
+- ComponentDatasetGate
+- HistoricalDatasetBuilder
+- PilotFeatureOutcomeFactory
+- ResearchOutcomeCalculator
+- RealAcquisitionWorker
+- ForwardCaptureStore
+- MarketRadarRecommendationService
+- SwingCalculator
+- SwingBacktester
+- ModelAcceptanceProjection
+- LocalGuestHost
+
+確認哪些服務已具備資料讀取、研究運算、快照保存及重播能力。
+
+優先擴充現有服務，不重複建立 ETL、研究治理、核准、資料集或公式引擎。
+
+維持 Domain / Application / API / Web 責任分離。
+
+記錄現有 API 對 Web persistence/provider 的過渡依賴，不得宣稱已完成全面解耦。
+
+### 3. Formula Integrity
+
+維持 V3EvidenceCandidate-v1。
+
+六構面權重：
+
+- Trend：25
+- Momentum：15
+- VolumePrice：15
+- Institutional：20
+- RelativeStrength：15
+- RiskQuality：10
+
+維持19項特徵、現有正規化、公式及 FormulaDigest。
+
+不得自行變更權重、評分門檻、參數或缺值處理。
+
+未定義參數必須保留 MODEL_DEFINITION_GAP。
+
+未完成校準的參數不得偽裝為正式參數。
+
+### 4. Track A — Data Engineering
+
+盤點 TWSE、TPEx、FinMind 及現有 Legacy 資料庫、快取、封存資料。
+
+產生資料重用資格報告。
+
+逐項檢查：
+
+- ACQUIRE
+- STORE
+- RESEARCH
+- REDISTRIBUTE
+- 原始資料與來源識別
+- 歷史交易日曆
+- 永久股票識別
+- 歷史股票池
+- 公司行動及價格基準
+- PublishedAt / ObservedAt / RetrievedAt
+- Revision
+- Quality
+- PIT Eligibility
+- Dataset Approval
+
+實作實際資料覆蓋率計算。
+
+區分資料覆蓋率、特徵完整率、PIT 合格率及模型可用權重。
+
+未知分母必須回傳 null。
+
+沿用既有 PilotScope、CapturePermission、PilotTrust、IsolatedEnvironmentReceipt、AcquisitionRunConsent。
+
+重新檢查候選 Pilot 執行窗口是否有效。
+
+未核准或已過期的 Pilot 不得執行真實取得，不得自動延長既有核准。
+
+取得獨立授權前，只執行本機合成測試、既有合法資料稽核及受控準備。
+
+### 5. Track B — Approved Dataset Adapter
+
+實作核准資料集至 CandidateDataset 的轉接流程。
+
+優先重用 PilotFeatureOutcomeFactory、HistoricalDatasetBuilder 及 ComponentDatasetStore。
+
+驗證：
+
+- DatasetApprovalId
+- DatasetSnapshotId
+- InstrumentId
+- TradeDate
+- DataCutoff
+- UniverseSnapshotId
+- BenchmarkSnapshotId
+- TradingCalendar
+- FormulaDigest
+- ParameterSetId
+- ParameterChecksum
+- SourcePermission
+- AvailabilityPolicy
+- PriceBasis
+- Revision
+
+禁止使用目前股票池代替歷史股票池。
+
+禁止將 RetrievedAt 視為 PublishedAt。
+
+禁止未經核准的資料直接進入正式研究。
+
+資料與權利失效時必須 fail closed。
+
+### 6. Candidate Scoring Execution
+
+擴充 UnifiedStockScoringService。
+
+建立合格資料讀取與 CandidateScoringExecutor 執行路徑。
+
+呼叫既有 V3CandidateCalculator 與 FullEvidenceScoreCalculator。
+
+產生：
+
+- VersionedScore
+- 六構面分數
+- 19項特徵追溯
+- AvailableWeight
+- ScoreStatus
+- DatasetSnapshotId
+- DataCutoff
+- FormulaDigest
+- ParameterSetId
+- BlockingReasons
+- ResearchStatus
+
+完整資料與合法參數的合成測試必須實際運算成功。
+
+不完整資料必須維持既有缺值與阻擋行為。
+
+不得以硬編碼評分、假資料或任意補值通過測試。
+
+合成資料與真實資料執行路徑必須隔離，合成結果不得產生真實研究核准或正式推薦。
+
+### 7. Shadow Comparison
+
+擴充既有 Compare()。
+
+維持 Legacy、Shadow、Preview、CandidatePrimary 四種模式。
+
+Legacy 為預設模式。
+
+Shadow 與 Preview 必須通過研究權限、功能設定及資料資格檢查。
+
+實作新舊模型同時運算及比較。
+
+比較必須綁定相同：
+
+- 股票永久識別
+- 決策日期
+- 資訊截止時間
+- 歷史股票池
+- 可比較資料範圍
+
+保存 Legacy/Candidate 模型版本、分數、分數差異、排名、排名差異、資料快照及研究狀態。
+
+不可比較時回傳明確原因，未知值維持 null。
+
+CandidatePrimary 仍必須拒絕啟用。
+
+### 8. Universe Ranking
+
+實作固定股票池排名引擎。
+
+以明確且可重播的排序規則處理同分。
+
+建立：
+
+- Legacy Ranking
+- Candidate Ranking
+- Comparable Universe
+- Rank Difference
+- Top10 Overlap
+- Spearman Correlation
+- Comparable Coverage
+- Missing Score Rate
+- Score Distribution
+
+不同有效股票池不得直接比較排名。
+
+記錄排除股票及原因。
+
+研究排名不得改變現行每日推薦結果。
+
+### 9. Recommendation Tracking
+
+擴充推薦追蹤頁面。
+
+呈現：
+
+- Legacy Score
+- Candidate Score
+- 六構面分數
+- 可用權重
+- 資料覆蓋率
+- 分數差異
+- 排名差異
+- 模型版本
+- 研究狀態
+- 資料不足原因
+
+保留 Legacy 70 分門檻、Top10、每日批次及 owner isolation。
+
+既有推薦快照不得回填或覆寫。
+
+新快照使用相容的版本化資料結構。
+
+### 10. Swing Analysis
+
+整合 Candidate Shadow / Preview。
+
+保留既有 SwingCalculator、SwingBacktester、75分門檻及七種波段策略。
+
+Score、Strategy Signal、Risk Management、Execution Policy 必須分離。
+
+Candidate 評分不得直接改變正式買進、賣出或虛擬成交條件。
+
+不得將 Legacy 75分門檻直接視為 Candidate 的最佳門檻。
+
+### 11. Research Execution
+
+沿用現有研究治理及 TrendSample-v1。
+
+建立 Feature/Outcome 分離、批次研究、樣本驗證、Train/Validation 分割、purge/embargo、研究結果保存與重播路徑。
+
+優先 Trend 構面。
+
+實作或重用：
+
+- IC
+- Rank IC
+- Quantile Analysis
+- Stability
+- Coverage
+- Correlation
+
+合成測試必須驗證研究流程能執行。
+
+只有真實核准資料、參數定義及研究協定符合條件後，才能執行真實 Baseline。
+
+獨立 OOS 必須在候選模型及參數選擇凍結後執行，不得使用 OOS 結果反向選擇模型。
+
+本階段不強制完成真實 Baseline 或 OOS。
+
+### 12. RESTful API
+
+優先擴充：
+
+GET /api/v1/scoring/readiness
+
+GET /api/v1/scoring/research
+
+視既有契約與需求，新增唯讀 comparisons、rankings、snapshots 查詢端點。
+
+必須沿用研究權限、Administrator Policy、Rate Limiting、no-store、分頁及安全錯誤回應。
+
+不得透過 GET 觸發下載、研究寫入、核准或模型啟用。
+
+不得公開 raw bytes、secret、private storage path 或其他使用者資料。
+
+重新產生並驗證 OpenAPI。
+
+### 13. Persistence
+
+優先重用既有研究儲存、評分快照及資料集儲存。
+
+評估 ScoringRun、ScoreSnapshot、ComponentScoreSnapshot、FeatureTrace、ShadowComparison、RankingSnapshot 的保存需求。
+
+所有研究快照應可追溯、不可任意覆寫、可重播。
+
+如需 EF Migration，先提交設計與相容性評估，不直接修改正式資料庫。
+
+### 14. Local Guest Mode
+
+交付版本統一為 3.3.3。
+
+建議本機啟動腳本：
+
+Start-WorkJournal3330.ps1
+
+建議本機網址：
+
+http://localhost:5215
+
+建議隔離資料庫：
+
+WorkJournal_LocalGuest_333
+
+建議 Cookie：
+
+WorkJournal.LocalGuest.333
+
+先檢查 Port、資料庫名稱及現有腳本是否衝突。
+
+沿用 Development、loopback、精確資料庫 allowlist、CSRF、owner isolation、outbound HTTP block。
+
+本機訪客模式只能使用明確標示的合成資料。
+
+不得自動搬移舊版訪客或正式資料。
+
+### 15. Regression Tests
+
+維持 Phase 4T 所有既有測試。
+
+新增驗證：
+
+1. 完整合成資料可產生真實公式運算結果。
+2. 缺少資料時正確阻擋。
+3. 未核准資料不得進入研究。
+4. 過期或撤銷權利不得使用。
+5. PIT 未來資料不得使用。
+6. 公式或參數版本不符時拒絕。
+7. 合成結果不得混入真實研究。
+8. 新舊模型比較使用相同決策時點。
+9. 不同股票池不得直接比較排名。
+10. 同分排序可重播。
+11. 歷史快照不可覆寫。
+12. Legacy 70/Top10 不變。
+13. Swing 75/七策略不變。
+14. Strategy/Paper 行為不變。
+15. CandidatePrimary 不得啟用。
+16. API 權限、分頁及錯誤處理。
+17. Local Guest 資料隔離。
+18. OpenAPI 相容性。
+19. 真實與合成研究證據隔離。
+20. 所有既有 Golden Master 測試通過。
+
+不得為通過測試而刪除原有驗收條件或降低安全限制。
+
+### 16. 交付文件
+
+建立 docs/phase4u/。
+
+至少包含：
+
+- Audit-Phase4U.md
+- GapMatrix-Phase4U.md
+- LegacyDataReuse-Phase4U.json
+- DataSourceReadiness-Phase4U.json
+- DataCoverage-Phase4U.json
+- ScoringExecution-Phase4U.md
+- ApprovedDatasetAdapter-Phase4U.md
+- CandidateExecutionReport-Phase4U.json
+- ShadowComparison-Phase4U.json
+- RankingValidation-Phase4U.json
+- ResearchExecution-Phase4U.md
+- TrendReadiness-Phase4U.json
+- RecommendationAcceptance-Phase4U.md
+- SwingAcceptance-Phase4U.md
+- APIContractChange-Phase4U.md
+- LocalGuestAcceptance-Phase4U.json
+- RegressionReport-Phase4U.json
+- RollbackPlan-Phase4U.md
+- implementation-Phase4U.md
+- engineering-Phase4U.json
+
+報告必須區分：
+
+- 實際執行
+- 合成測試
+- 設計準備
+- 真實研究
+- 外部阻擋
+
+記錄版本、Source SHA、生成時間、輸入版本、Digest、測試證據與阻擋原因。
+
+不得偽造測試結果、資料核准、研究績效或完成率。
+
+### 17. 禁止事項
+
+未取得獨立授權，不得：
+
+- 下載真實市場資料。
+- 購買或訂閱外部資料。
+- 建立或偽造資料使用核准。
+- 修改正式資料庫。
+- 啟用正式 ETL 排程。
+- 執行真實交易。
+- 調整 Candidate-v1 公式及權重。
+- 啟用 CandidatePrimary。
+- 解鎖 Phase 5。
+- 合併 PR、發布 Release 或部署網站。
+
+ML、DL、Bayes、LLM、RAG、Embedding 僅保留未來規劃。
+
+### 18. 最終驗收
+
+Phase 4U 的工程完成條件：
+
+- 合格資料 Adapter 具有實際執行路徑。
+- Candidate 可使用完整合成資料進行19項特徵運算。
+- Shadow 可實際比較新舊模型。
+- Ranking 可實際排序並重播。
+- Coverage 可依合法分母及資料資格計算。
+- 推薦追蹤與波段分析完成受控整合。
+- 研究執行器具有可測試的執行路徑。
+- 所有既有 Legacy 功能維持相容。
+- 完成新版本機隔離環境驗證。
+- 交付完整測試與工程證據。
+
+若外部資料核准尚未完成，真實研究必須維持 BLOCKED 或 NOT_RUN。
+
+不得以外部條件未完成為由，省略可先完成的運算與合成測試工程。
+
+完成後提供實際變更檔案、測試指令、測試結果、未完成事項、啟動方式、版本資訊及 Git 差異。
+
+Git 上傳、合併、Release 與部署依使用者另外授權執行。

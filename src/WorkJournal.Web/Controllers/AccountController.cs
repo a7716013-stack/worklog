@@ -17,6 +17,7 @@ public class AccountController(SignInManager<ApplicationUser> signIn, UserManage
         ViewData["ReturnUrl"] = SafeReturn(returnUrl);
         ViewData["Configured"] = !LocalGuestHost.Enabled(configuration) && GoogleAuthSettings.IsConfigured(configuration);
         ViewData["LocalGuest"] = LocalGuestHost.Enabled(configuration) && LocalGuestHost.IsLoopback(HttpContext);
+        ViewData["LocalResearchGuest"] = LocalGuestHost.ResearchPreview(configuration) && LocalGuestHost.IsLoopback(HttpContext);
         ViewData["Failed"] = failed;
         return View();
     }
@@ -75,6 +76,18 @@ public class AccountController(SignInManager<ApplicationUser> signIn, UserManage
         if (user is not null) await users.UpdateSecurityStampAsync(user);
         await signIn.SignOutAsync();
         return RedirectToAction(nameof(Login));
+    }
+    [AllowAnonymous, HttpPost]
+    public async Task<IActionResult> LocalResearchGuest()
+    {
+        if (!LocalGuestHost.ResearchPreview(configuration) || !LocalGuestHost.IsLoopback(HttpContext)) return NotFound();
+        var id=Guid.NewGuid().ToString("N");
+        var user=new ApplicationUser { UserName="research_guest_"+id, Email=id+"@guest.invalid", EmailConfirmed=true, DisplayName="本機合成研究訪客" };
+        if (!(await users.CreateAsync(user)).Succeeded) return StatusCode(503);
+        var result=await users.AddClaimsAsync(user,[new Claim("local_guest","synthetic"),new Claim(ClaimTypes.Role,"Administrator")]);
+        if(!result.Succeeded)return StatusCode(503);
+        await signIn.SignInAsync(user,false);
+        return LocalRedirect("/StockAnalysis/ScoringExecution");
     }
     [AllowAnonymous, HttpGet]
     public IActionResult AccessDenied() => StatusCode(403, "您沒有權限存取此頁面。");

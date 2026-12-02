@@ -1,0 +1,347 @@
+{
+  "version": "3.3.3",
+  "phase": "4U",
+  "generatedAt": "2026-11-30T09:51:59.058512+00:00",
+  "baseSourceSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+  "workingTreeDigest": "cc4ee4ff4f5c16fed56bc62c682b7324961135ed2e92aba12dc8fc8c815cfbca",
+  "sourceStatus": "LOCAL_UNCOMMITTED_NOT_UPLOADED",
+  "sourceIdentityNote": "baseSourceSha is the remote Phase4T baseline, not a commit containing these local changes. The workingTreeDigest and file manifest identify the tested local implementation.",
+  "formulaDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+  "inputVersions": [
+    "V3EvidenceCandidate-v1",
+    "HistoricalNormalized-v1",
+    "TrendSample-v1",
+    "PilotScope-v1",
+    "phase4u-synthetic-v1"
+  ],
+  "evidenceClass": "Local engineering verification; synthetic results are not real research validation",
+  "payload": {
+    "core": {
+      "Version": "3.3.3",
+      "SourceSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+      "WorkingTreeDigest": "cc4ee4ff4f5c16fed56bc62c682b7324961135ed2e92aba12dc8fc8c815cfbca",
+      "At": "2026-11-30T09:40:58.334413+00:00",
+      "Passed": 52,
+      "Checks": [
+        "scoped archival rights accepted independently of download capability",
+        "missing source rights rejected",
+        "revoked research permission rejected",
+        "expired acquisition/store/research permissions rejected",
+        "self-review cannot grant source rights",
+        "non-isolated research use rejected",
+        "source instrument scope cannot widen",
+        "untrusted source rights rejected",
+        "historical builder preserves synthetic provenance",
+        "complete fixture executes 19 features and six components",
+        "executor matches locked calculator and weighted sum",
+        "formula digest unchanged",
+        "coverage from explicit denominators",
+        "missing flows block full score without redistribution",
+        "price coverage cannot mask missing institutional data",
+        "unknown historical denominator stays null",
+        "unproven universe cannot count as PIT eligible rows",
+        "future benchmark mapping excluded from PIT coverage",
+        "future publication excluded",
+        "unresolved parameter remains definition gap",
+        "parameter mismatch rejected",
+        "formula mutation rejected",
+        "non-universe permanent identity rejected",
+        "CandidatePrimary remains denied",
+        "research role required",
+        "research feature flag required",
+        "both ranks use common comparable universe",
+        "actual score differences",
+        "scores vary with actual fixture inputs",
+        "ranking metrics computed",
+        "ranking replay independent of input order",
+        "tie break ordinal permanent ID and constant correlation null",
+        "different universe rankings rejected",
+        "different decision cutoff rejected",
+        "incomplete rows excluded from both rankings",
+        "recommendation LegacyRadar actual comparison from same PIT input",
+        "recommendation ranking replay includes supplement provenance",
+        "missing revenue/events never inferred for real recommendation score",
+        "immutable scoring replay recalculates",
+        "existing scoring run cannot be overwritten",
+        "synthetic cannot be stored as real",
+        "unapproved data rejected before execution",
+        "adapter formula mismatch rejected",
+        "TrendSample-v1 train and validation sufficient",
+        "actual research execution and replay completed",
+        "Trend IC RankIC quantiles computed",
+        "correlation and stability computed",
+        "synthetic development never real validation or promotion",
+        "future labels purged at partition boundary",
+        "real research requires authority authorization",
+        "OOS without frozen selection blocked",
+        "outcomes cannot affect feature computation"
+      ]
+    },
+    "apiChecks": 754,
+    "identityChecks": 127,
+    "legacyBrowserChecks": 35,
+    "actualPhase4UBrowserChecks": 27,
+    "formulaGoldenChecks": 107,
+    "receipts": {
+      "phase4u-api.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T09:45:42.321033+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-core.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T09:40:58.394944+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-FinMindChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:50:56.125937+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-identity.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:08.747981+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-LegacySwing75Checks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:50:56.859320+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-MarketDataChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:50:51.438375+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-MarketRadarChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:50:54.686916+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-MarketRadarTrackingChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:26.834658+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-PaperTradingChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:06.282552+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-publish.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T09:42:52.072501+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-StrategyCenterChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:14.125975+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-ApiContractChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T09:43:38.513988+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-AuthCalendarChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:45:58.074494+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-FinMindChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:18.947656+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-FinMindChecks-LegacySwing75Checks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:23.148054+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-MarketDataChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:02.481439+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-MarketRadarChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:11.781853+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-MarketRadarTrackingChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:58.511209+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-PaperTradingChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:33.324612+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-Phase4UChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T09:40:06.960117+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-StrategyCenterChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:46:47.932927+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V2EvidenceChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:47:19.470595+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V2FoundationChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:47:10.614895+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3AuthorityChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:48:01.970393+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3AuthorityResolutionChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:48:39.642308+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3ClosureChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:48:19.261073+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3ComponentDatasetChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:48:27.737792+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3ModelChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:47:28.605801+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3PitDatasetChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:47:50.049306+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3RealDataChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:48:10.505803+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-tests-V3ResearchChecks-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:47:39.597728+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V2EvidenceChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:43.090921+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V2FoundationChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:35.256918+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3AuthorityChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:52:28.637537+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3AuthorityResolutionChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:53:56.267802+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3ClosureChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:52:48.050309+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3ComponentDatasetChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:52:54.538855+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3ModelChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:44.828276+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3PitDatasetChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:52:16.763289+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3RealDataChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:52:42.385595+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-V3ResearchChecks.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T08:51:54.959621+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      },
+      "phase4u-WorkJournal.sln-build.exit": {
+        "exitCode": 0,
+        "at": "2026-11-30T03:45:33.797502+00:00",
+        "baseSha": "69eb9ae978282ba543b481bbeb704052011058a1",
+        "sourceManifest": "phase4u-source-manifest.json"
+      }
+    },
+    "limitations": [
+      "Identity OAuth uses synthetic Google responses; real OAuth not retested",
+      "Legacy browser suite retains its explicitly mocked historical workspace rendering; Phase4U browser suite has no mocked response",
+      "Real data activation/baseline/OOS not run",
+      "Existing LegacySwing75 CS0436 and StrategyCenter ASP0000 test warnings retained"
+    ]
+  },
+  "digest": "31E8F834A8CE699F1463C54349F56096C6D9890AAF38008F9C51F0EE6E6DEDB0"
+}

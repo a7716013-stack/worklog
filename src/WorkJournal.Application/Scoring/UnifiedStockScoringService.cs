@@ -12,6 +12,7 @@ public interface IUnifiedStockScoringService
     SwingAnalysis Swing(SwingHistory history);
     ScoreComparison Compare(VersionedScore legacy, string mode = "Legacy", bool authorizedResearchRole = false, bool researchEnabled = false);
     VersionedScore CandidateFixture(CandidateDataset dataset, Guid instrument, V3EvidenceCandidateV1ParameterSet parameters);
+    RankedComparison Compare(ScoringDataset dataset, Guid instrument, string mode, bool authorizedResearchRole, bool researchEnabled);
     BacktestComparison Backtest(SwingHistory history, DateOnly start, decimal fee = .001425m, decimal sellTax = .003m);
 }
 public sealed record BacktestComparison(string LegacyModelVersion, SwingBacktest Legacy, string CandidateModelVersion,
@@ -20,6 +21,8 @@ public sealed record BacktestComparison(string LegacyModelVersion, SwingBacktest
 // No provider, HTTP client, approval mutation, scheduler or live-data adapter is reachable here.
 public sealed class UnifiedStockScoringService : IUnifiedStockScoringService
 {
+    public RankedComparison Compare(ScoringDataset dataset, Guid instrument, string mode, bool authorizedResearchRole, bool researchEnabled)
+        => new CandidateScoringExecutor().Compare(dataset, instrument, mode, authorizedResearchRole, researchEnabled);
     public const string RadarVersion = "LegacyRadar-v1";
     public const string SwingVersion = "LegacySwing75-v1";
     public const string RadarDigest = "F5085CB268C89D1BE694E1A20355377607B1746390EE345E4C9808D17CDBDCC2";
