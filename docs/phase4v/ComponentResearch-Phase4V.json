@@ -1,0 +1,2140 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Synthetic engineering execution; not real market research",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "Components": [
+    "Trend",
+    "Momentum",
+    "VolumePrice",
+    "Institutional",
+    "RelativeStrength",
+    "RiskQuality"
+  ],
+  "Metrics": [
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "Trend",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": 0.668054022533684,
+        "MeanRankIc": 0.4875124875124875,
+        "MedianRankIc": 0.4755244755244755,
+        "StdDevRankIc": 0.06027765954969427,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004309741714460314,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0.07142857142857142
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 6.585455252586687e-05,
+            "MedianReturn": 8.82658512838261e-05,
+            "PositiveRate": 0.5238095238095238
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0008955390079266872,
+            "MedianReturn": 0.00012328110675203783,
+            "PositiveRate": 0.5238095238095238
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.001339267195578953,
+            "MedianReturn": 0.0016803201783380814,
+            "PositiveRate": 0.6349206349206349
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0006194051309640649,
+            "MedianReturn": 0.0004760677652217876,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.004929146845424379,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.028985507246376812,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.37975654857242114,
+          "P01": 0.3805235162249312,
+          "P05": 0.3928598770403061,
+          "P10": 0.42312887181627673,
+          "P25": 0.488785984722728,
+          "P50": 0.515380231481942,
+          "P75": 0.5400693079812953,
+          "P90": 0.578259158788969,
+          "P95": 0.5988663685253076,
+          "P99": 0.6256384371317941,
+          "Max": 0.6330430617095137,
+          "Mean": 0.5103426167292513,
+          "StdDev": 0.05427424251398559,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 6.934583180159055,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.021022365090099752,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "Momentum",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": 0.5340179472063377,
+        "MeanRankIc": 0.5461205461205462,
+        "MedianRankIc": 0.5454545454545454,
+        "StdDevRankIc": 0.05960798976833001,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004110249302080541,
+            "MedianReturn": -0.0049946103242605394,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 0.00021707509429882852,
+            "MedianReturn": 0.0002996063505470788,
+            "PositiveRate": 0.6031746031746031
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0003375375776208759,
+            "MedianReturn": 0.0001342862021508993,
+            "PositiveRate": 0.6190476190476191
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0010238087883478943,
+            "MedianReturn": 0.001151302367148553,
+            "PositiveRate": 0.6666666666666666
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0012242709470772488,
+            "MedianReturn": 0.0018829049955053465,
+            "PositiveRate": 0.6190476190476191
+          }
+        ],
+        "TopMinusBottomSpread": 0.00533452024915779,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.2028985507246377,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.2951106517152144,
+          "P01": 0.29589831115221205,
+          "P05": 0.30166169565986534,
+          "P10": 0.3159698277628274,
+          "P25": 0.3345364303597504,
+          "P50": 0.44393512891939013,
+          "P75": 0.5614504970545613,
+          "P90": 0.6571502212773901,
+          "P95": 0.6849018755175637,
+          "P99": 0.7181344879318032,
+          "Max": 0.7313105546806892,
+          "Mean": 0.4586333881963172,
+          "StdDev": 0.12781935522784144,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 5.5219252546454305,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.02110355798269588,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "VolumePrice",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": 0.8665857824708653,
+        "MeanRankIc": 0.7116217116217116,
+        "MedianRankIc": 0.7342657342657343,
+        "StdDevRankIc": 0.058623193032741626,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004495924116670838,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0004760377519431377,
+            "MedianReturn": -0.0004559545739943081,
+            "PositiveRate": 0.2698412698412698
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0006895014791732948,
+            "MedianReturn": 0.0008817858826759582,
+            "PositiveRate": 0.6666666666666666
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0021949243303995654,
+            "MedianReturn": 0.002619966981337353,
+            "PositiveRate": 0.8412698412698413
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0005409778164005695,
+            "MedianReturn": 0.0004563761061475909,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.005036901933071407,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.47335505861290406,
+          "P01": 0.47346828367071414,
+          "P05": 0.4754511418782299,
+          "P10": 0.4782962437278988,
+          "P25": 0.4868783769178115,
+          "P50": 0.4887503541044673,
+          "P75": 0.4896015020383912,
+          "P90": 0.49045873070028856,
+          "P95": 0.49087811889134764,
+          "P99": 0.4912994161373526,
+          "Max": 0.4914378529496209,
+          "Mean": 0.48703835968978937,
+          "StdDev": 0.004500335970740754,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 82.75576798570796,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.002285091731514805,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "Institutional",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": null,
+        "MeanRankIc": null,
+        "MedianRankIc": null,
+        "StdDevRankIc": null,
+        "PositiveRankIcRatio": null,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 2,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 3,
+            "Count": 252,
+            "MeanReturn": -0.00011451915890205532,
+            "MedianReturn": 7.856672223315802e-05,
+            "PositiveRate": 0.5238095238095238
+          },
+          {
+            "Quantile": 4,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 5,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          }
+        ],
+        "TopMinusBottomSpread": null,
+        "AdjacentMonotonicity": null,
+        "TurnoverProxy": null,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.6,
+          "P01": 0.6,
+          "P05": 0.6,
+          "P10": 0.6,
+          "P25": 0.6,
+          "P50": 0.6,
+          "P75": 0.6,
+          "P90": 0.6,
+          "P95": 0.6,
+          "P99": 0.6,
+          "Max": 0.6,
+          "Mean": 0.6,
+          "StdDev": 0,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": null,
+      "ValidIcDates": 0,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": null,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": [
+        "ICIR_ZERO_OR_UNKNOWN_STANDARD_DEVIATION"
+      ]
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "RelativeStrength",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": 0.8884983398778298,
+        "MeanRankIc": 0.9327339327339327,
+        "MedianRankIc": 0.9370629370629371,
+        "StdDevRankIc": 0.03297544099414487,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004453875037306073,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.000675566736615322,
+            "MedianReturn": -0.0005222273251775591,
+            "PositiveRate": 0.15873015873015872
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.00010417955624298789,
+            "MedianReturn": 1.3942831789600838e-06,
+            "PositiveRate": 0.5
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0012658620877066277,
+            "MedianReturn": 0.0012489629832343394,
+            "PositiveRate": 0.9365079365079365
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.002777137501013794,
+            "MedianReturn": 0.0029191919766763546,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.007231012538319866,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.08695652173913043,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.041666666666666664,
+          "P05": 0.041666666666666664,
+          "P10": 0.125,
+          "P25": 0.2708333333333333,
+          "P50": 0.5,
+          "P75": 0.7291666666666666,
+          "P90": 0.875,
+          "P95": 0.9583333333333334,
+          "P99": 0.9583333333333334,
+          "Max": 0.9583333333333334,
+          "Mean": 0.5,
+          "StdDev": 0.2876710441278886,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 36.894253886592765,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.005255187807898163,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 0,
+        "Variable": "RiskQuality",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -0.00011451915890205532,
+        "MedianFutureReturn": 7.856672223315802e-05,
+        "MeanIc": 0.6034791263818866,
+        "MeanRankIc": 0.33680459195243695,
+        "MedianRankIc": 0.3432579694857896,
+        "StdDevRankIc": 0.07051215324151004,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004340679978924854,
+            "MedianReturn": -0.004880890540969689,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 61,
+            "MeanReturn": 0.0007369187505766597,
+            "MedianReturn": 0.0007876041769222734,
+            "PositiveRate": 0.7049180327868853
+          },
+          {
+            "Quantile": 3,
+            "Count": 44,
+            "MeanReturn": 0.001271642006994009,
+            "MedianReturn": 0.0013871541323715814,
+            "PositiveRate": 0.7272727272727273
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.00047340270936173585,
+            "MedianReturn": -0.00038798217055433215,
+            "PositiveRate": 0.36507936507936506
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0005409778164005695,
+            "MedianReturn": 0.0004563761061475909,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.004881657795325423,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.041666666666666664,
+          "P05": 0.09458333333333334,
+          "P10": 0.15833333333333333,
+          "P25": 0.39479166666666665,
+          "P50": 0.525,
+          "P75": 0.6520833333333333,
+          "P90": 0.775,
+          "P95": 0.8,
+          "P99": 0.8599583333333334,
+          "Max": 0.8833333333333333,
+          "Mean": 0.5,
+          "StdDev": 0.21468528457264377,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 11.758238488007953,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.01119980190015908,
+      "Saturation": 0,
+      "MeanDownside": -0.0009604416108480109,
+      "MeanDrawdown": 0.0015550637269338325,
+      "MeanLiquidity": 12275546.146344312,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "Trend",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": 0.7986283823151095,
+        "MeanRankIc": 0.7842157842157842,
+        "MedianRankIc": 0.8251748251748252,
+        "StdDevRankIc": 0.09207444153182298,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0022959531011358977,
+            "MedianReturn": -0.0028596071472831715,
+            "PositiveRate": 0.2619047619047619
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0009526566972040137,
+            "MedianReturn": -0.0009599052486941579,
+            "PositiveRate": 0.3968253968253968
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0020469628580791453,
+            "MedianReturn": 0.0022034739127058537,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.002795692329311872,
+            "MedianReturn": 0.00327056457745613,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0034946252205553356,
+            "MedianReturn": 0.003839526938602215,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.005790578321691234,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.08695652173913043,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.3948915085474253,
+          "P01": 0.3952907585916779,
+          "P05": 0.4097571447073811,
+          "P10": 0.4163646875144888,
+          "P25": 0.4695259130016502,
+          "P50": 0.551257116742598,
+          "P75": 0.5684269882147073,
+          "P90": 0.5797345389642018,
+          "P95": 0.5874157015237618,
+          "P99": 0.5921517095036347,
+          "Max": 0.5964544149538143,
+          "Mean": 0.5216877538502896,
+          "StdDev": 0.06142804128588299,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 28.669460565589198,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.006078768042136168,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "Momentum",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": 0.6494037051798035,
+        "MeanRankIc": 0.6793206793206793,
+        "MedianRankIc": 0.6223776223776224,
+        "StdDevRankIc": 0.20216219566740426,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0037069821047031764,
+            "MedianReturn": -0.004075518473280043,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 0.0008707867759645899,
+            "MedianReturn": 0.0010577330168775512,
+            "PositiveRate": 0.8888888888888888
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0018932528687315838,
+            "MedianReturn": 0.0019143575305503322,
+            "PositiveRate": 0.8809523809523809
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.002997230927666189,
+            "MedianReturn": 0.003353687695009023,
+            "PositiveRate": 0.9365079365079365
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0020218911061857937,
+            "MedianReturn": 0.002776939353294409,
+            "PositiveRate": 0.7380952380952381
+          }
+        ],
+        "TopMinusBottomSpread": 0.00572887321088897,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.2608695652173913,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.2994757845877708,
+          "P01": 0.3006230353233175,
+          "P05": 0.3037364547214584,
+          "P10": 0.30850079960505156,
+          "P25": 0.37618517395071044,
+          "P50": 0.47216756767963025,
+          "P75": 0.4899569272757686,
+          "P90": 0.5440708044141681,
+          "P95": 0.6192287277201799,
+          "P99": 0.6795031358278906,
+          "Max": 0.6984596734438525,
+          "Mean": 0.4528758331811028,
+          "StdDev": 0.08934012484035465,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 3.4068078540324866,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.04159656562022879,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "VolumePrice",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": 0.896466623332561,
+        "MeanRankIc": 0.673992673992674,
+        "MedianRankIc": 0.6713286713286714,
+        "StdDevRankIc": 0.13006807152944777,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0037069821047031764,
+            "MedianReturn": -0.004075518473280043,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -3.394507987183377e-05,
+            "MedianReturn": 0.0003354447980542146,
+            "PositiveRate": 0.5714285714285714
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0028077498854422074,
+            "MedianReturn": 0.002995281964908728,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0031317449773671556,
+            "MedianReturn": 0.0031525596866065386,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0022627207986783563,
+            "MedianReturn": 0.0017273623233741106,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.005969702903381532,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.08695652173913043,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.47558826569537693,
+          "P01": 0.47653763830506696,
+          "P05": 0.47781699493041435,
+          "P10": 0.47942679440676317,
+          "P25": 0.4858878740755101,
+          "P50": 0.49017946596761347,
+          "P75": 0.4908701868445867,
+          "P90": 0.49133679742456665,
+          "P95": 0.4915394064327189,
+          "P99": 0.49170599054616526,
+          "Max": 0.4917593800856957,
+          "Mean": 0.4877083822612624,
+          "StdDev": 0.004491792563105438,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 46.23386193819286,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.004231207323154928,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "Institutional",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": null,
+        "MeanRankIc": null,
+        "MedianRankIc": null,
+        "StdDevRankIc": null,
+        "PositiveRankIcRatio": null,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 2,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 3,
+            "Count": 252,
+            "MeanReturn": 0.0010016980709433951,
+            "MedianReturn": 0.0015731745926854577,
+            "PositiveRate": 0.7261904761904762
+          },
+          {
+            "Quantile": 4,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 5,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          }
+        ],
+        "TopMinusBottomSpread": null,
+        "AdjacentMonotonicity": null,
+        "TurnoverProxy": null,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.6,
+          "P01": 0.6,
+          "P05": 0.6,
+          "P10": 0.6,
+          "P25": 0.6,
+          "P50": 0.6,
+          "P75": 0.6,
+          "P90": 0.6,
+          "P95": 0.6,
+          "P99": 0.6,
+          "Max": 0.6,
+          "Mean": 0.6,
+          "StdDev": 0,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": null,
+      "ValidIcDates": 0,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": null,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": [
+        "ICIR_ZERO_OR_UNKNOWN_STANDARD_DEVIATION"
+      ]
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "RelativeStrength",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": 0.9287192989958496,
+        "MeanRankIc": 0.957042957042957,
+        "MedianRankIc": 0.958041958041958,
+        "StdDevRankIc": 0.01957634160066476,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.003826563537491549,
+            "MedianReturn": -0.004075518473280043,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -5.339591520955507e-05,
+            "MedianReturn": 0.0003559041254862173,
+            "PositiveRate": 0.5714285714285714
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.00150780554758071,
+            "MedianReturn": 0.0015916862406476122,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.002878443799608709,
+            "MedianReturn": 0.002953197400119399,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.004091374588972478,
+            "MedianReturn": 0.004142790236940817,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.007917938126464026,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.057971014492753624,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.041666666666666664,
+          "P05": 0.041666666666666664,
+          "P10": 0.125,
+          "P25": 0.2708333333333333,
+          "P50": 0.5,
+          "P75": 0.7291666666666666,
+          "P90": 0.875,
+          "P95": 0.9583333333333334,
+          "P99": 0.9583333333333334,
+          "Max": 0.9583333333333334,
+          "Mean": 0.5,
+          "StdDev": 0.2876710441278886,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 66.63311794021374,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.0030414780564547903,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F1",
+        "Partition": 1,
+        "Variable": "RiskQuality",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010016980709433951,
+        "MedianFutureReturn": 0.0015731745926854577,
+        "MeanIc": 0.6952528232449651,
+        "MeanRankIc": 0.5659585815703793,
+        "MedianRankIc": 0.5944055944055944,
+        "StdDevRankIc": 0.1464556187616492,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 45,
+            "MeanReturn": -0.0017313214568462193,
+            "MedianReturn": -0.0022117725230109287,
+            "PositiveRate": 0.26666666666666666
+          },
+          {
+            "Quantile": 2,
+            "Count": 59,
+            "MeanReturn": -0.0013925708286563743,
+            "MedianReturn": -0.001092988208343014,
+            "PositiveRate": 0.3898305084745763
+          },
+          {
+            "Quantile": 3,
+            "Count": 45,
+            "MeanReturn": 0.0030197077716472274,
+            "MedianReturn": 0.00327056457745613,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 60,
+            "MeanReturn": 0.0033103747797600604,
+            "MedianReturn": 0.0037381325091480418,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 43,
+            "MeanReturn": 0.001813714460856108,
+            "MedianReturn": 0.0014465382253217316,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.0035450359177023275,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.11594202898550725,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.09166666666666666,
+          "P01": 0.09891666666666667,
+          "P05": 0.125,
+          "P10": 0.18333333333333332,
+          "P25": 0.2833333333333333,
+          "P50": 0.575,
+          "P75": 0.6875,
+          "P90": 0.7708333333333334,
+          "P95": 0.8083333333333333,
+          "P99": 0.8474583333333333,
+          "Max": 0.8708333333333333,
+          "Mean": 0.5,
+          "StdDev": 0.22436091078224174,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 9.967233463764266,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.015221536128424917,
+      "Saturation": 0,
+      "MeanDownside": -0.0007920414842733286,
+      "MeanDrawdown": 0.0013327871046643588,
+      "MeanLiquidity": 12703688.314255811,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "Trend",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": 0.6935446472885904,
+        "MeanRankIc": 0.5014985014985015,
+        "MedianRankIc": 0.48951048951048953,
+        "StdDevRankIc": 0.05807395966494974,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0044064160971241054,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0.07142857142857142
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 3.5905996146885556e-05,
+            "MedianReturn": 0.0001043595695765905,
+            "PositiveRate": 0.5396825396825397
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0010405850495494378,
+            "MedianReturn": 0.0010447382264188653,
+            "PositiveRate": 0.5952380952380952
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.001450680474046223,
+            "MedianReturn": 0.0016803201783380814,
+            "PositiveRate": 0.6984126984126984
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0006762665854730083,
+            "MedianReturn": 0.00044430973236162793,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.005082682682597114,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.028985507246376812,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.37975654857242114,
+          "P01": 0.3805235162249312,
+          "P05": 0.39133902940062104,
+          "P10": 0.41537574178468845,
+          "P25": 0.4908521056821661,
+          "P50": 0.518218919091759,
+          "P75": 0.5411754764597477,
+          "P90": 0.572881283630446,
+          "P95": 0.5930607729092509,
+          "P99": 0.6201857926042094,
+          "Max": 0.6279436690826471,
+          "Mean": 0.5101927557170054,
+          "StdDev": 0.05427061191971438,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 8.141921093619048,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.01858822358698517,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "Momentum",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": 0.5740780052582766,
+        "MeanRankIc": 0.5647685647685647,
+        "MedianRankIc": 0.5524475524475524,
+        "StdDevRankIc": 0.07717709283590152,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004248170355549293,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 0.0003087618086561774,
+            "MedianReturn": 0.00040874432115239705,
+            "PositiveRate": 0.6507936507936508
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.00018247295297602476,
+            "MedianReturn": 0.0001301800677650083,
+            "PositiveRate": 0.6428571428571429
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0010771139280427561,
+            "MedianReturn": 0.001151302367148553,
+            "PositiveRate": 0.6825396825396826
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0015271990407128716,
+            "MedianReturn": 0.0024565111834612885,
+            "PositiveRate": 0.6904761904761905
+          }
+        ],
+        "TopMinusBottomSpread": 0.005775369396262164,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.2028985507246377,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.2951106517152144,
+          "P01": 0.29589831115221205,
+          "P05": 0.300525937783927,
+          "P10": 0.3137902426621753,
+          "P25": 0.33624684267350774,
+          "P50": 0.4443966826089406,
+          "P75": 0.5584404575301405,
+          "P90": 0.6554642890355642,
+          "P95": 0.684746547945263,
+          "P99": 0.7181344879318032,
+          "Max": 0.7313105546806892,
+          "Mean": 0.4608061857532973,
+          "StdDev": 0.12611257888973465,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 5.89469147743973,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.02125201829778527,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "VolumePrice",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": 0.8665475340041771,
+        "MeanRankIc": 0.6863136863136863,
+        "MedianRankIc": 0.7132867132867133,
+        "StdDevRankIc": 0.07787937387002854,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004550208647646937,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.00042463108598278173,
+            "MedianReturn": -0.00039948624986712737,
+            "PositiveRate": 0.3333333333333333
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0008329574047297658,
+            "MedianReturn": 0.0008817858826759582,
+            "PositiveRate": 0.7142857142857143
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.002296066191904797,
+            "MedianReturn": 0.0027461974365329336,
+            "PositiveRate": 0.873015873015873
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.00045041382722215177,
+            "MedianReturn": 0.00040876970885479595,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.005000622474869089,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.47335505861290406,
+          "P01": 0.47346828367071414,
+          "P05": 0.47532521115215604,
+          "P10": 0.47769750758778884,
+          "P25": 0.48692636810398937,
+          "P50": 0.4888355265066152,
+          "P75": 0.48968302371860956,
+          "P90": 0.49038860914545523,
+          "P95": 0.49083437418342646,
+          "P99": 0.4912088898604264,
+          "Max": 0.4913403733818748,
+          "Mean": 0.48703227144627287,
+          "StdDev": 0.0046233237074842955,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 82.88731554678463,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.0022813644453578735,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "Institutional",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": null,
+        "MeanRankIc": null,
+        "MedianRankIc": null,
+        "StdDevRankIc": null,
+        "PositiveRankIcRatio": null,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 2,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 3,
+            "Count": 252,
+            "MeanReturn": -7.661412613533278e-05,
+            "MedianReturn": 0.0001873535681325786,
+            "PositiveRate": 0.5555555555555556
+          },
+          {
+            "Quantile": 4,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 5,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          }
+        ],
+        "TopMinusBottomSpread": null,
+        "AdjacentMonotonicity": null,
+        "TurnoverProxy": null,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.6,
+          "P01": 0.6,
+          "P05": 0.6,
+          "P10": 0.6,
+          "P25": 0.6,
+          "P50": 0.6,
+          "P75": 0.6,
+          "P90": 0.6,
+          "P95": 0.6,
+          "P99": 0.6,
+          "Max": 0.6,
+          "Mean": 0.6,
+          "StdDev": 0,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": null,
+      "ValidIcDates": 0,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": null,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": [
+        "ICIR_ZERO_OR_UNKNOWN_STANDARD_DEVIATION"
+      ]
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "RelativeStrength",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": 0.8932731781658401,
+        "MeanRankIc": 0.9370629370629371,
+        "MedianRankIc": 0.9440559440559441,
+        "StdDevRankIc": 0.032082296622069996,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004508159568282172,
+            "MedianReturn": -0.005111194622300789,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0006717936096960568,
+            "MedianReturn": -0.0004918719597630635,
+            "PositiveRate": 0.2222222222222222
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.00012274023029701017,
+            "MedianReturn": 3.975349762899597e-05,
+            "PositiveRate": 0.5476190476190477
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.0013517982932181652,
+            "MedianReturn": 0.0013855396825721506,
+            "PositiveRate": 0.9682539682539683
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0029057275558900023,
+            "MedianReturn": 0.003012409598760607,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.007413887124172174,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.057971014492753624,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.041666666666666664,
+          "P05": 0.041666666666666664,
+          "P10": 0.125,
+          "P25": 0.2708333333333333,
+          "P50": 0.5,
+          "P75": 0.7291666666666666,
+          "P90": 0.875,
+          "P95": 0.9583333333333334,
+          "P99": 0.9583333333333334,
+          "Max": 0.9583333333333334,
+          "Mean": 0.5,
+          "StdDev": 0.2876710441278886,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 35.99899710740786,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.005414822745260232,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 0,
+        "Variable": "RiskQuality",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": -7.661412613533278e-05,
+        "MedianFutureReturn": 0.0001873535681325786,
+        "MeanIc": 0.6057654830902611,
+        "MeanRankIc": 0.34446359961144457,
+        "MedianRankIc": 0.34965034965034963,
+        "StdDevRankIc": 0.0653051784470831,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.004319609869850729,
+            "MedianReturn": -0.004569883570035659,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 61,
+            "MeanReturn": 0.0005707392749371597,
+            "MedianReturn": 0.0007311614320363313,
+            "PositiveRate": 0.7049180327868853
+          },
+          {
+            "Quantile": 3,
+            "Count": 44,
+            "MeanReturn": 0.00146506779215768,
+            "MedianReturn": 0.0015840962863704878,
+            "PositiveRate": 0.7727272727272727
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.000697165006003043,
+            "MedianReturn": -0.00019954631358627773,
+            "PositiveRate": 0.4603174603174603
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.00045041382722215177,
+            "MedianReturn": 0.00040876970885479595,
+            "PositiveRate": 0.8095238095238095
+          }
+        ],
+        "TopMinusBottomSpread": 0.00477002369707288,
+        "AdjacentMonotonicity": 0.5,
+        "TurnoverProxy": 0,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.06666666666666667,
+          "P05": 0.09458333333333334,
+          "P10": 0.15833333333333333,
+          "P25": 0.39166666666666666,
+          "P50": 0.525,
+          "P75": 0.6520833333333333,
+          "P90": 0.775,
+          "P95": 0.8110416666666667,
+          "P99": 0.8599583333333334,
+          "Max": 0.8833333333333333,
+          "Mean": 0.5,
+          "StdDev": 0.21693359625743816,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 11.803221987582063,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.011199388254903348,
+      "Saturation": 0,
+      "MeanDownside": -0.0009652778173932133,
+      "MeanDrawdown": 0.001572343202700681,
+      "MeanLiquidity": 12303086.901003473,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "Trend",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": 0.8072280667029544,
+        "MeanRankIc": 0.7972027972027972,
+        "MedianRankIc": 0.8321678321678322,
+        "StdDevRankIc": 0.09058833240811827,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0023570649736337516,
+            "MedianReturn": -0.0028596071472831715,
+            "PositiveRate": 0.21428571428571427
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0009202507808010468,
+            "MedianReturn": -0.0009718692968953804,
+            "PositiveRate": 0.3968253968253968
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.002011075891855944,
+            "MedianReturn": 0.0022034739127058537,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.002971873920844452,
+            "MedianReturn": 0.003425986930771803,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0036480694655898244,
+            "MedianReturn": 0.0038949540246453933,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.006005134439223576,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.08695652173913043,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.3948915085474253,
+          "P01": 0.3952907585916779,
+          "P05": 0.41043505057235535,
+          "P10": 0.4198148551103184,
+          "P25": 0.4695259130016502,
+          "P50": 0.5541743941942924,
+          "P75": 0.5715291370079789,
+          "P90": 0.5838170371939454,
+          "P95": 0.5895230136592531,
+          "P99": 0.5962383284958658,
+          "Max": 0.5990852714451104,
+          "Mean": 0.522982162195618,
+          "StdDev": 0.06216952505964792,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 30.419732669742626,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.005790701962032989,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "Momentum",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": 0.633451227634869,
+        "MeanRankIc": 0.6656676656676657,
+        "MedianRankIc": 0.5734265734265734,
+        "StdDevRankIc": 0.2030969003669446,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0035401788152633834,
+            "MedianReturn": -0.003956991610347372,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": 0.000840930389660862,
+            "MedianReturn": 0.0011021296580811374,
+            "PositiveRate": 0.8571428571428571
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.001994354134494588,
+            "MedianReturn": 0.0020088494829104317,
+            "PositiveRate": 0.9047619047619048
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.003136146747215991,
+            "MedianReturn": 0.003425986930771803,
+            "PositiveRate": 0.9523809523809523
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0019597240693306397,
+            "MedianReturn": 0.003027653474675473,
+            "PositiveRate": 0.6904761904761905
+          }
+        ],
+        "TopMinusBottomSpread": 0.005499902884594023,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.2318840579710145,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.30041016396697207,
+          "P01": 0.3008361805532261,
+          "P05": 0.30392872043317526,
+          "P10": 0.30850079960505156,
+          "P25": 0.372929666930089,
+          "P50": 0.4717377926658291,
+          "P75": 0.48885855182108245,
+          "P90": 0.5046415781481249,
+          "P95": 0.5874899319366407,
+          "P99": 0.6729546033890668,
+          "Max": 0.6984596734438525,
+          "Mean": 0.4480947564372188,
+          "StdDev": 0.08361526890229593,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 3.2865446217958936,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.04205948994124599,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "VolumePrice",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": 0.9020602324566017,
+        "MeanRankIc": 0.698967698967699,
+        "MedianRankIc": 0.7482517482517482,
+        "StdDevRankIc": 0.13637817131781987,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.0035401788152633834,
+            "MedianReturn": -0.003956991610347372,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0001702872878425951,
+            "MedianReturn": 0.00021073164260083138,
+            "PositiveRate": 0.5396825396825397
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0027809732114523313,
+            "MedianReturn": 0.0030594432210716196,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.003241544323495685,
+            "MedianReturn": 0.003285693289428726,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.0025318351442085423,
+            "MedianReturn": 0.002217668492664373,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.006072013959471926,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.11594202898550725,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.47618416028167626,
+          "P01": 0.47719478567960055,
+          "P05": 0.47808935779195827,
+          "P10": 0.47942679440676317,
+          "P25": 0.4857235583782011,
+          "P50": 0.4902052940989128,
+          "P75": 0.49097721289042795,
+          "P90": 0.49143772826011894,
+          "P95": 0.4916571145787804,
+          "P99": 0.49182963848575173,
+          "Max": 0.4918871137753186,
+          "Mean": 0.4877483556855654,
+          "StdDev": 0.0044532644875233274,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 52.700884343510786,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.0037351494807829856,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "Institutional",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": null,
+        "MeanRankIc": null,
+        "MedianRankIc": null,
+        "StdDevRankIc": null,
+        "PositiveRankIcRatio": null,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 2,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 3,
+            "Count": 252,
+            "MeanReturn": 0.0010632525156461874,
+            "MedianReturn": 0.0016653435111692381,
+            "PositiveRate": 0.7182539682539683
+          },
+          {
+            "Quantile": 4,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          },
+          {
+            "Quantile": 5,
+            "Count": 0,
+            "MeanReturn": null,
+            "MedianReturn": null,
+            "PositiveRate": null
+          }
+        ],
+        "TopMinusBottomSpread": null,
+        "AdjacentMonotonicity": null,
+        "TurnoverProxy": null,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.6,
+          "P01": 0.6,
+          "P05": 0.6,
+          "P10": 0.6,
+          "P25": 0.6,
+          "P50": 0.6,
+          "P75": 0.6,
+          "P90": 0.6,
+          "P95": 0.6,
+          "P99": 0.6,
+          "Max": 0.6,
+          "Mean": 0.6,
+          "StdDev": 0,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": null,
+      "ValidIcDates": 0,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": null,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": [
+        "ICIR_ZERO_OR_UNKNOWN_STANDARD_DEVIATION"
+      ]
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "RelativeStrength",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": 0.9307072616677543,
+        "MeanRankIc": 0.9547119547119547,
+        "MedianRankIc": 0.958041958041958,
+        "StdDevRankIc": 0.018390544484161272,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 42,
+            "MeanReturn": -0.003659760248051756,
+            "MedianReturn": -0.003956991610347372,
+            "PositiveRate": 0
+          },
+          {
+            "Quantile": 2,
+            "Count": 63,
+            "MeanReturn": -0.0001612538917989242,
+            "MedianReturn": 0.00021073164260083138,
+            "PositiveRate": 0.5396825396825397
+          },
+          {
+            "Quantile": 3,
+            "Count": 42,
+            "MeanReturn": 0.0016232783227505064,
+            "MedianReturn": 0.001676246999333865,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 63,
+            "MeanReturn": 0.00299437018987735,
+            "MedianReturn": 0.0031193966921020362,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 42,
+            "MeanReturn": 0.004166322572060735,
+            "MedianReturn": 0.004200279910149764,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.007826082820112492,
+        "AdjacentMonotonicity": 1,
+        "TurnoverProxy": 0.057971014492753624,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.041666666666666664,
+          "P01": 0.041666666666666664,
+          "P05": 0.041666666666666664,
+          "P10": 0.125,
+          "P25": 0.2708333333333333,
+          "P50": 0.5,
+          "P75": 0.7291666666666666,
+          "P90": 0.875,
+          "P95": 0.9583333333333334,
+          "P99": 0.9583333333333334,
+          "Max": 0.9583333333333334,
+          "Mean": 0.5,
+          "StdDev": 0.2876710441278886,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 64.05942189418565,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.003170446580113286,
+      "Saturation": 0,
+      "MeanDownside": null,
+      "MeanDrawdown": null,
+      "MeanLiquidity": null,
+      "Reasons": []
+    },
+    {
+      "Metric": {
+        "Fold": "F2",
+        "Partition": 1,
+        "Variable": "RiskQuality",
+        "Horizon": 3,
+        "ObservationCount": 288,
+        "AvailableCount": 288,
+        "OutcomePairCount": 252,
+        "Coverage": 1,
+        "MissingRate": 0,
+        "PurgedCount": 36,
+        "MeanFutureReturn": 0.0010632525156461874,
+        "MedianFutureReturn": 0.0016653435111692381,
+        "MeanIc": 0.7178243633809599,
+        "MeanRankIc": 0.5960562956873839,
+        "MedianRankIc": 0.6713286713286714,
+        "StdDevRankIc": 0.153901515325059,
+        "PositiveRankIcRatio": 1,
+        "Quantiles": [
+          {
+            "Quantile": 1,
+            "Count": 45,
+            "MeanReturn": -0.0017048776800821107,
+            "MedianReturn": -0.0020528421079421275,
+            "PositiveRate": 0.2222222222222222
+          },
+          {
+            "Quantile": 2,
+            "Count": 60,
+            "MeanReturn": -0.0013782685628575102,
+            "MedianReturn": -0.0012955357276723694,
+            "PositiveRate": 0.4
+          },
+          {
+            "Quantile": 3,
+            "Count": 44,
+            "MeanReturn": 0.002900484141674088,
+            "MedianReturn": 0.003211853600167579,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 4,
+            "Count": 60,
+            "MeanReturn": 0.003496608690661199,
+            "MedianReturn": 0.0038195825864180107,
+            "PositiveRate": 1
+          },
+          {
+            "Quantile": 5,
+            "Count": 43,
+            "MeanReturn": 0.002091567898712861,
+            "MedianReturn": 0.0017042700397063692,
+            "PositiveRate": 1
+          }
+        ],
+        "TopMinusBottomSpread": 0.0037964455787949714,
+        "AdjacentMonotonicity": 0.75,
+        "TurnoverProxy": 0.14492753623188406,
+        "Distribution": {
+          "Count": 288,
+          "Min": 0.09166666666666666,
+          "P01": 0.1,
+          "P05": 0.125,
+          "P10": 0.18333333333333332,
+          "P25": 0.2833333333333333,
+          "P50": 0.575,
+          "P75": 0.6916666666666667,
+          "P90": 0.7470833333333333,
+          "P95": 0.7958333333333333,
+          "P99": 0.8349583333333334,
+          "Max": 0.8583333333333333,
+          "Mean": 0.5,
+          "StdDev": 0.22241961719037084,
+          "MissingRate": 0
+        }
+      },
+      "Status": "COMPLETED",
+      "IcIr": 10.729075061546705,
+      "ValidIcDates": 21,
+      "IcIrPolicy": "Population daily Pearson SD; unannualized; serial dependence not corrected",
+      "IcStandardError": 0.0145997783814932,
+      "Saturation": 0,
+      "MeanDownside": -0.0007935511506988358,
+      "MeanDrawdown": 0.0013271288188070247,
+      "MeanLiquidity": 12741570.520103242,
+      "Reasons": []
+    }
+  ],
+  "RealBaseline": "NOT_RUN"
+}

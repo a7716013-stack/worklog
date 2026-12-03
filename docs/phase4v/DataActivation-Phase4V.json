@@ -1,0 +1,96 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Current rights re-audit and capacity plan, not data activation",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "ObservedOn": "2026-12-03",
+  "Sources": [
+    {
+      "Provider": "TWSE",
+      "Url": "https://www.twse.com.tw/zh/terms/use.html",
+      "Observation": "Automated downloads require a permitted method/consent; general website terms are not a dataset-specific approval"
+    },
+    {
+      "Provider": "TWSE open data",
+      "Url": "https://data.gov.tw/dataset/11549",
+      "Observation": "Daily dataset metadata lists OGDL; does not establish the entire historical monthly endpoint scope"
+    },
+    {
+      "Provider": "TPEx",
+      "Url": "https://www.tpex.org.tw/zh-tw/gtsm_disclaimer.html?l=zh-tw",
+      "Observation": "Official search extract restricts unapproved automated downloads; direct page fetch failed; evidence is search extract only"
+    },
+    {
+      "Provider": "FinMind",
+      "Url": "https://finmind.github.io/Disclaimer/",
+      "SourceVersion": "2026-10-31",
+      "Observation": "Service usage rights do not imply raw redistribution/resale/mirroring; account and dataset scope require review"
+    },
+    {
+      "Provider": "FinMind",
+      "Url": "https://finmind.github.io/PrivacyPolicy/",
+      "Observation": "Service terms require compliance with dataset/provider rights; no new grant inferred"
+    }
+  ],
+  "Purposes": {
+    "ACQUIRE": "UNKNOWN_NO_CURRENT_INDEPENDENT_GRANT",
+    "STORE": "UNKNOWN_NO_CURRENT_INDEPENDENT_GRANT",
+    "RESEARCH": "UNKNOWN_NO_CURRENT_INDEPENDENT_GRANT",
+    "REDISTRIBUTE": "UNKNOWN_NO_CURRENT_INDEPENDENT_GRANT"
+  },
+  "PilotWindow": {
+    "Start": "2026-12-01T00:00:00Z",
+    "End": "2026-12-08T00:00:00Z",
+    "Extended": false,
+    "DownloadExecuted": false
+  },
+  "Components": [
+    {
+      "Component": "Trend",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    },
+    {
+      "Component": "Momentum",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    },
+    {
+      "Component": "VolumePrice",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    },
+    {
+      "Component": "Institutional",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    },
+    {
+      "Component": "RelativeStrength",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    },
+    {
+      "Component": "RiskQuality",
+      "Status": "BLOCKED_BY_AUTHORITY",
+      "ApprovalId": null
+    }
+  ],
+  "CapacityPlan": {
+    "Stocks": 100,
+    "Years": 3,
+    "EstimatedSessions": 756,
+    "EstimatedStockSessions": 75600,
+    "Status": "PLANNING_ONLY_NOT_DOWNLOADED_OR_BENCHMARKED"
+  },
+  "ExternalBlockers": [
+    "No independently reviewed provider/dataset/field/purpose grants",
+    "No approved real historical universe/benchmark/component archives",
+    "No approved real outcome labels"
+  ],
+  "RealBaseline": "NOT_RUN",
+  "RealOOS": "NOT_RUN"
+}

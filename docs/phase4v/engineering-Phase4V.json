@@ -1,0 +1,40 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Synthetic engineering execution; not real market research",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "Status": "IMPLEMENTED_AND_LOCAL_TESTED",
+  "ImplementationCommit": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "Architecture": [
+    "Domain numerical math",
+    "Application rights/store/replay",
+    "API administrator read projection",
+    "Web rendering only"
+  ],
+  "LocalTestCounts": {
+    "Core": 82,
+    "ApiSql": 783,
+    "Phase4U": 52,
+    "Golden": 107,
+    "Identity": 127,
+    "Browser": 82
+  },
+  "GitPullRequest": "https://github.com/a7716013-stack/worklog/pull/29",
+  "FinalCi": {
+    "Status": "PASS",
+    "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+    "WorkflowRunId": 47155533587,
+    "Url": "https://github.com/a7716013-stack/worklog/actions/runs/47155533587",
+    "Scope": "Implementation commit; final documentation commit must pass same-SHA gate before deployment"
+  },
+  "Deployment": "User-authorized release stage after final SHA gate; receipt artifacts/release334-verification.json",
+  "ExternalBlocked": [
+    "Real dataset grants and approvals",
+    "Real baseline and independent OOS",
+    "Model promotion"
+  ],
+  "ExactCommitReplay": "PASS; output 3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48"
+}

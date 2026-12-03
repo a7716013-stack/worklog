@@ -1,0 +1,156 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Synthetic engineering execution; not real market research",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "Count": 19,
+  "Definitions": [
+    {
+      "Code": "Trend.Alignment",
+      "Component": "Trend",
+      "RawFormula": "Mean((MA20-MA60)/MA60,(MA60-MA120)/MA120)",
+      "Window": "MA periods",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Trend.Position",
+      "Component": "Trend",
+      "RawFormula": ".6*(Close-MA20)/MA20+.4*(Close-MA60)/MA60",
+      "Window": "MA periods",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Trend.Slope",
+      "Component": "Trend",
+      "RawFormula": ".6*(MA20[t]/MA20[t-N]-1)+.4*(MA60[t]/MA60[t-N]-1)",
+      "Window": "SlopeHorizon",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Trend.Structure",
+      "Component": "Trend",
+      "RawFormula": "(Close-PriorLow)/(PriorHigh-PriorLow); Clamp01",
+      "Window": "StructureHorizon; excludes current bar",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Momentum.RSI",
+      "Component": "Momentum",
+      "RawFormula": "Repository RSI14 Wilder primitive",
+      "Window": "Complete snapshot history, 15+ bars",
+      "LockedV1Normalization": "Piecewise"
+    },
+    {
+      "Code": "Momentum.MACD",
+      "Component": "Momentum",
+      "RawFormula": "Repository EMA12/26/9 Histogram / Close",
+      "Window": "Complete snapshot history, 34+ bars",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Momentum.ROC",
+      "Component": "Momentum",
+      "RawFormula": "Close[t]/Close[t-N]-1",
+      "Window": "RocHorizon",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "VolumePrice.RVOLLog",
+      "Component": "VolumePrice",
+      "RawFormula": "ln(Volume/Mean(PriorVolume))",
+      "Window": "VolumeHorizon; excludes current bar",
+      "LockedV1Normalization": "LogBounded"
+    },
+    {
+      "Code": "VolumePrice.PVC",
+      "Component": "VolumePrice",
+      "RawFormula": "Return*ln(RVOL)",
+      "Window": "ReturnHorizon + VolumeHorizon",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "VolumePrice.Breakout",
+      "Component": "VolumePrice",
+      "RawFormula": "Close/PriorHigh-1",
+      "Window": "BreakoutHorizon; excludes current bar",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "Institutional.Foreign",
+      "Component": "Institutional",
+      "RawFormula": "Weighted Sum(ForeignShares)/Sum(VolumeShares)",
+      "Window": "InstitutionalHorizons includes current session",
+      "LockedV1Normalization": "Percentile"
+    },
+    {
+      "Code": "Institutional.Trust",
+      "Component": "Institutional",
+      "RawFormula": "Weighted Sum(TrustShares)/Sum(VolumeShares)",
+      "Window": "InstitutionalHorizons includes current session",
+      "LockedV1Normalization": "Percentile"
+    },
+    {
+      "Code": "Institutional.Dealer",
+      "Component": "Institutional",
+      "RawFormula": "Weighted Sum(DealerShares)/Sum(VolumeShares)",
+      "Window": "InstitutionalHorizons includes current session",
+      "LockedV1Normalization": "Percentile"
+    },
+    {
+      "Code": "Institutional.Persistence",
+      "Component": "Institutional",
+      "RawFormula": "PositiveDays/ValidDays; explicitly selected group; identity [0,1]",
+      "Window": "PersistenceHorizon; no missing sessions allowed",
+      "LockedV1Normalization": "LinearBounded"
+    },
+    {
+      "Code": "RelativeStrength.ExcessReturn",
+      "Component": "RelativeStrength",
+      "RawFormula": "Weighted(stock return - historical benchmark return)",
+      "Window": "RelativeStrengthHorizons",
+      "LockedV1Normalization": "Percentile"
+    },
+    {
+      "Code": "Risk.Volatility",
+      "Component": "RiskQuality",
+      "RawFormula": "StdDev(simple daily returns); explicit sample/population policy",
+      "Window": "VolatilityHorizon returns",
+      "LockedV1Normalization": "InversePercentile"
+    },
+    {
+      "Code": "Risk.Drawdown",
+      "Component": "RiskQuality",
+      "RawFormula": "(Peak-Close)/Peak",
+      "Window": "DrawdownHorizon+1 close observations, includes current",
+      "LockedV1Normalization": "InversePercentile"
+    },
+    {
+      "Code": "Risk.ATR",
+      "Component": "RiskQuality",
+      "RawFormula": "Explicit SimpleMean or WilderSeededMean ATR / Close",
+      "Window": "AtrPeriod; seed uses complete snapshot history for Wilder",
+      "LockedV1Normalization": "InversePercentile"
+    },
+    {
+      "Code": "Risk.Liquidity",
+      "Component": "RiskQuality",
+      "RawFormula": "Median(Close*VolumeShares)",
+      "Window": "LiquidityHorizon, includes current",
+      "LockedV1Normalization": "Percentile"
+    }
+  ],
+  "LockedV1Digest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+  "Weights": [
+    25,
+    15,
+    15,
+    20,
+    15,
+    10
+  ],
+  "RawUnits": "Ratios except RSI points and Risk.Liquidity price-times-shares; source volumes are shares",
+  "MissingPolicy": "null with blocking reason; no implicit zero or reweight"
+}

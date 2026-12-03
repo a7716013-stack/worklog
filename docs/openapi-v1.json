@@ -6,6 +6,1181 @@
     "description": "ExistingUserSession; read APIs and CSRF-protected bounded formula/job operations. FullEvidence100 is evidence strength, not probability, expected return, position size, allocation, or trade instruction. Research snapshot is an audited release snapshot, not a live approval store."
   },
   "paths": {
+    "/api/v1/research/component-runs/overview": {
+      "get": {
+        "operationId": "ComponentResearchController_Overview",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComponentWorkspaceSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/": {
+      "get": {
+        "operationId": "ComponentResearchController_Runs",
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfComponentRunSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/features": {
+      "get": {
+        "operationId": "ComponentResearchController_Features",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfFeatureResearchSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/components": {
+      "get": {
+        "operationId": "ComponentResearchController_Components",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfResearchDiagnostic"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/calibrations": {
+      "get": {
+        "operationId": "ComponentResearchController_Calibrations",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfCalibrationResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/calibrations/{calibrationId}": {
+      "get": {
+        "operationId": "ComponentResearchController_Calibration",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "calibrationId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CalibrationResult"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/sensitivity": {
+      "get": {
+        "operationId": "ComponentResearchController_Sensitivity",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfResearchAttempt"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/correlations": {
+      "get": {
+        "operationId": "ComponentResearchController_Correlations",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfCorrelationCell"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/component-runs/{id}/candidates": {
+      "get": {
+        "operationId": "ComponentResearchController_Candidates",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfCandidateComparison"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
     "/api/v1/etl/operations": {
       "get": {
         "operationId": "EtlApiController_Operations",
@@ -10185,6 +11360,1224 @@
   },
   "components": {
     "schemas": {
+      "ComponentWorkspaceSummary": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "runs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentRunSummary"
+            }
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "status",
+          "runs",
+          "blockingReasons"
+        ]
+      },
+      "ComponentRunSummary": {
+        "type": "object",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "codeCommitSha": {
+            "type": "string"
+          },
+          "outputDigest": {
+            "type": "string"
+          },
+          "features": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "components": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "attempts": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "selection": {
+            "type": "string"
+          },
+          "oos": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "runId",
+          "evidenceClass",
+          "codeCommitSha",
+          "outputDigest",
+          "features",
+          "components",
+          "attempts",
+          "selection",
+          "oos"
+        ]
+      },
+      "PageOfComponentRunSummary": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ComponentRunSummary"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "PageOfFeatureResearchSummary": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FeatureResearchSummary"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "FeatureResearchSummary": {
+        "type": "object",
+        "properties": {
+          "featureCode": {
+            "type": "string"
+          },
+          "component": {
+            "type": "string"
+          },
+          "rawDistribution": {
+            "$ref": "#/components/schemas/ResearchDistribution"
+          },
+          "normalizedDistribution": {
+            "$ref": "#/components/schemas/ResearchDistribution"
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResearchDiagnostic"
+            }
+          }
+        },
+        "required": [
+          "featureCode",
+          "component",
+          "rawDistribution",
+          "normalizedDistribution",
+          "metrics"
+        ]
+      },
+      "ResearchDistribution": {
+        "type": "object",
+        "properties": {
+          "count": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "min": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p01": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p05": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p10": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p25": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p50": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p75": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p90": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p95": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "p99": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "max": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "mean": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "stdDev": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "missingRate": {
+            "type": "number",
+            "format": "decimal"
+          }
+        },
+        "required": [
+          "count",
+          "min",
+          "p01",
+          "p05",
+          "p10",
+          "p25",
+          "p50",
+          "p75",
+          "p90",
+          "p95",
+          "p99",
+          "max",
+          "mean",
+          "stdDev",
+          "missingRate"
+        ]
+      },
+      "ResearchDiagnostic": {
+        "type": "object",
+        "properties": {
+          "metric": {
+            "$ref": "#/components/schemas/ResearchMetric"
+          },
+          "status": {
+            "type": "string"
+          },
+          "icIr": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "validIcDates": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "icIrPolicy": {
+            "type": "string"
+          },
+          "icStandardError": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "saturation": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "meanDownside": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "meanDrawdown": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "meanLiquidity": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "metric",
+          "status",
+          "icIr",
+          "validIcDates",
+          "icIrPolicy",
+          "icStandardError",
+          "saturation",
+          "meanDownside",
+          "meanDrawdown",
+          "meanLiquidity",
+          "reasons"
+        ]
+      },
+      "ResearchMetric": {
+        "type": "object",
+        "properties": {
+          "fold": {
+            "type": "string"
+          },
+          "partition": {
+            "type": "integer",
+            "enum": [
+              0,
+              1,
+              2
+            ]
+          },
+          "variable": {
+            "type": "string"
+          },
+          "horizon": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "observationCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "availableCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "outcomePairCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "coverage": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "missingRate": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "purgedCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "meanFutureReturn": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "medianFutureReturn": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "dailyIc": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DailyIc"
+            }
+          },
+          "meanIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "meanRankIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "medianRankIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "stdDevRankIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "positiveRankIcRatio": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "quantiles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/QuantileResult"
+            }
+          },
+          "topMinusBottomSpread": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "adjacentMonotonicity": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "turnoverProxy": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "distribution": {
+            "$ref": "#/components/schemas/ResearchDistribution"
+          }
+        },
+        "required": [
+          "fold",
+          "partition",
+          "variable",
+          "horizon",
+          "observationCount",
+          "availableCount",
+          "outcomePairCount",
+          "coverage",
+          "missingRate",
+          "purgedCount",
+          "meanFutureReturn",
+          "medianFutureReturn",
+          "dailyIc",
+          "meanIc",
+          "meanRankIc",
+          "medianRankIc",
+          "stdDevRankIc",
+          "positiveRankIcRatio",
+          "quantiles",
+          "topMinusBottomSpread",
+          "adjacentMonotonicity",
+          "turnoverProxy",
+          "distribution"
+        ]
+      },
+      "DailyIc": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "count": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pearsonIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "rankIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          }
+        },
+        "required": [
+          "date",
+          "count",
+          "pearsonIc",
+          "rankIc"
+        ]
+      },
+      "QuantileResult": {
+        "type": "object",
+        "properties": {
+          "quantile": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "count": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "meanReturn": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "medianReturn": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "positiveRate": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          }
+        },
+        "required": [
+          "quantile",
+          "count",
+          "meanReturn",
+          "medianReturn",
+          "positiveRate"
+        ]
+      },
+      "PageOfResearchDiagnostic": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResearchDiagnostic"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "PageOfCalibrationResult": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CalibrationResult"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "CalibrationResult": {
+        "type": "object",
+        "properties": {
+          "calibrationRunId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "featureCode": {
+            "type": "string"
+          },
+          "trainingWindow": {
+            "$ref": "#/components/schemas/ResearchPeriod"
+          },
+          "asOf": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "universeSnapshotId": {
+            "type": "string"
+          },
+          "datasetApprovalId": {
+            "type": "string"
+          },
+          "datasetSnapshotId": {
+            "type": "string"
+          },
+          "formulaDigest": {
+            "type": "string"
+          },
+          "codeCommitSha": {
+            "type": "string"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "sampleCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "excludedCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "inputDigest": {
+            "type": "string"
+          },
+          "outputDigest": {
+            "type": "string"
+          },
+          "parameters": {
+            "$ref": "#/components/schemas/FittedParameterSet"
+          },
+          "receipt": {
+            "$ref": "#/components/schemas/CalibrationReceipt"
+          }
+        },
+        "required": [
+          "calibrationRunId",
+          "featureCode",
+          "trainingWindow",
+          "asOf",
+          "universeSnapshotId",
+          "datasetApprovalId",
+          "datasetSnapshotId",
+          "formulaDigest",
+          "codeCommitSha",
+          "evidenceClass",
+          "sampleCount",
+          "excludedCount",
+          "inputDigest",
+          "outputDigest",
+          "parameters",
+          "receipt"
+        ]
+      },
+      "ResearchPeriod": {
+        "type": "object",
+        "properties": {
+          "start": {
+            "type": "string",
+            "format": "date"
+          },
+          "end": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "start",
+          "end"
+        ]
+      },
+      "FittedParameterSet": {
+        "type": "object",
+        "properties": {
+          "parameterSetId": {
+            "type": "string"
+          },
+          "checksum": {
+            "type": "string"
+          },
+          "methodVersion": {
+            "type": "string"
+          },
+          "featureCode": {
+            "type": "string"
+          },
+          "policy": {
+            "$ref": "#/components/schemas/CalibrationPolicy"
+          },
+          "lower": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "upper": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "mean": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "standardDeviation": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "population": {
+            "type": "array",
+            "items": {
+              "type": "number",
+              "format": "decimal"
+            }
+          },
+          "anchors": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Anchor"
+            }
+          },
+          "status": {
+            "type": "string"
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "parameterSetId",
+          "checksum",
+          "methodVersion",
+          "featureCode",
+          "policy",
+          "lower",
+          "upper",
+          "mean",
+          "standardDeviation",
+          "population",
+          "anchors",
+          "status",
+          "blockingReasons"
+        ]
+      },
+      "CalibrationPolicy": {
+        "type": "object",
+        "properties": {
+          "method": {
+            "type": "string"
+          },
+          "lowerQuantile": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "upperQuantile": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "minimumSamples": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "reverse": {
+            "type": "boolean"
+          },
+          "peakQuantile": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "version": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "method",
+          "lowerQuantile",
+          "upperQuantile",
+          "minimumSamples",
+          "reverse",
+          "peakQuantile",
+          "version"
+        ]
+      },
+      "Anchor": {
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "y": {
+            "type": "number",
+            "format": "decimal"
+          }
+        },
+        "required": [
+          "x",
+          "y"
+        ]
+      },
+      "CalibrationReceipt": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "parameterSet": {
+            "type": "string"
+          },
+          "parameterChecksum": {
+            "type": "string"
+          },
+          "trainingWindow": {
+            "$ref": "#/components/schemas/ResearchPeriod"
+          },
+          "asOf": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "method": {
+            "type": "string"
+          },
+          "universeSnapshotId": {
+            "type": "string"
+          },
+          "digest": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "parameterSet",
+          "parameterChecksum",
+          "trainingWindow",
+          "asOf",
+          "method",
+          "universeSnapshotId",
+          "digest"
+        ]
+      },
+      "PageOfResearchAttempt": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResearchAttempt"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "ResearchAttempt": {
+        "type": "object",
+        "properties": {
+          "fold": {
+            "type": "string"
+          },
+          "variantId": {
+            "type": "string"
+          },
+          "formulaVersion": {
+            "type": "string"
+          },
+          "formulaDigest": {
+            "type": "string"
+          },
+          "parameterChecksum": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "calibrations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CalibrationResult"
+            }
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ResearchDiagnostic"
+            }
+          }
+        },
+        "required": [
+          "fold",
+          "variantId",
+          "formulaVersion",
+          "formulaDigest",
+          "parameterChecksum",
+          "status",
+          "reasons",
+          "calibrations",
+          "metrics"
+        ]
+      },
+      "PageOfCorrelationCell": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CorrelationCell"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "CorrelationCell": {
+        "type": "object",
+        "properties": {
+          "fold": {
+            "type": "string"
+          },
+          "partition": {
+            "type": "string"
+          },
+          "matrix": {
+            "type": "string"
+          },
+          "left": {
+            "type": "string"
+          },
+          "right": {
+            "type": "string"
+          },
+          "commonSamples": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "excludedSamples": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "start": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "end": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "pearson": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "spearman": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "fold",
+          "partition",
+          "matrix",
+          "left",
+          "right",
+          "commonSamples",
+          "excludedSamples",
+          "start",
+          "end",
+          "pearson",
+          "spearman",
+          "reasons"
+        ]
+      },
+      "PageOfCandidateComparison": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CandidateComparison"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "CandidateComparison": {
+        "type": "object",
+        "properties": {
+          "comparisonId": {
+            "type": "string"
+          },
+          "hypothesisId": {
+            "type": "string"
+          },
+          "baseline": {
+            "type": "string"
+          },
+          "candidate": {
+            "type": "string"
+          },
+          "identity": {
+            "$ref": "#/components/schemas/ResearchIdentity"
+          },
+          "baselineEvidence": {
+            "$ref": "#/components/schemas/ComparisonEvidence"
+          },
+          "candidateEvidence": {
+            "$ref": "#/components/schemas/ComparisonEvidence"
+          },
+          "developmentScope": {
+            "type": "string"
+          },
+          "evaluatedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "decision": {
+            "type": "string"
+          },
+          "reviewRationale": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "comparisonId",
+          "hypothesisId",
+          "baseline",
+          "candidate",
+          "identity",
+          "baselineEvidence",
+          "candidateEvidence",
+          "developmentScope",
+          "evaluatedAt",
+          "decision",
+          "reviewRationale"
+        ]
+      },
+      "ResearchIdentity": {
+        "type": "object",
+        "properties": {
+          "modelVersion": {
+            "type": "string"
+          },
+          "formulaDigest": {
+            "type": "string"
+          },
+          "parameterSetId": {
+            "type": "string"
+          },
+          "parameterChecksum": {
+            "type": "string"
+          },
+          "datasetApprovalId": {
+            "type": "string"
+          },
+          "datasetSnapshotId": {
+            "type": "string"
+          },
+          "universeSnapshotId": {
+            "type": "string"
+          },
+          "benchmarkVersion": {
+            "type": "string"
+          },
+          "calendarVersion": {
+            "type": "string"
+          },
+          "availabilityPolicyVersion": {
+            "type": "string"
+          },
+          "protocolVersion": {
+            "type": "string"
+          },
+          "codeCommitSha": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "modelVersion",
+          "formulaDigest",
+          "parameterSetId",
+          "parameterChecksum",
+          "datasetApprovalId",
+          "datasetSnapshotId",
+          "universeSnapshotId",
+          "benchmarkVersion",
+          "calendarVersion",
+          "availabilityPolicyVersion",
+          "protocolVersion",
+          "codeCommitSha"
+        ]
+      },
+      "ComparisonEvidence": {
+        "type": "object",
+        "properties": {
+          "coverage": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "ic": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "rankIc": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "quantileMonotonicity": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "stability": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "saturation": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "correlation": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "complexity": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "coverage",
+          "ic",
+          "rankIc",
+          "quantileMonotonicity",
+          "stability",
+          "saturation",
+          "correlation",
+          "complexity"
+        ]
+      },
       "EtlOperationsReport": {
         "type": "object",
         "properties": {
@@ -11362,136 +13755,6 @@
           "crossSectionalDistribution"
         ]
       },
-      "ResearchDistribution": {
-        "type": "object",
-        "properties": {
-          "count": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "min": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p01": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p05": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p10": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p25": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p50": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p75": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p90": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p95": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "p99": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "max": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "mean": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "stdDev": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "missingRate": {
-            "type": "number",
-            "format": "decimal"
-          }
-        },
-        "required": [
-          "count",
-          "min",
-          "p01",
-          "p05",
-          "p10",
-          "p25",
-          "p50",
-          "p75",
-          "p90",
-          "p95",
-          "p99",
-          "max",
-          "mean",
-          "stdDev",
-          "missingRate"
-        ]
-      },
-      "QuantileResult": {
-        "type": "object",
-        "properties": {
-          "quantile": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "count": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "meanReturn": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "medianReturn": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "positiveRate": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          }
-        },
-        "required": [
-          "quantile",
-          "count",
-          "meanReturn",
-          "medianReturn",
-          "positiveRate"
-        ]
-      },
       "StabilityDiagnostic": {
         "type": "object",
         "properties": {
@@ -11517,35 +13780,6 @@
           "period",
           "observations",
           "ic",
-          "rankIc"
-        ]
-      },
-      "DailyIc": {
-        "type": "object",
-        "properties": {
-          "date": {
-            "type": "string",
-            "format": "date"
-          },
-          "count": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "pearsonIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "rankIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          }
-        },
-        "required": [
-          "date",
-          "count",
-          "pearsonIc",
           "rankIc"
         ]
       },
@@ -11731,167 +13965,6 @@
           "promotionStatus"
         ]
       },
-      "CandidateComparison": {
-        "type": "object",
-        "properties": {
-          "comparisonId": {
-            "type": "string"
-          },
-          "hypothesisId": {
-            "type": "string"
-          },
-          "baseline": {
-            "type": "string"
-          },
-          "candidate": {
-            "type": "string"
-          },
-          "identity": {
-            "$ref": "#/components/schemas/ResearchIdentity"
-          },
-          "baselineEvidence": {
-            "$ref": "#/components/schemas/ComparisonEvidence"
-          },
-          "candidateEvidence": {
-            "$ref": "#/components/schemas/ComparisonEvidence"
-          },
-          "developmentScope": {
-            "type": "string"
-          },
-          "evaluatedAt": {
-            "type": "string",
-            "format": "date-time"
-          },
-          "decision": {
-            "type": "string"
-          },
-          "reviewRationale": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "comparisonId",
-          "hypothesisId",
-          "baseline",
-          "candidate",
-          "identity",
-          "baselineEvidence",
-          "candidateEvidence",
-          "developmentScope",
-          "evaluatedAt",
-          "decision",
-          "reviewRationale"
-        ]
-      },
-      "ResearchIdentity": {
-        "type": "object",
-        "properties": {
-          "modelVersion": {
-            "type": "string"
-          },
-          "formulaDigest": {
-            "type": "string"
-          },
-          "parameterSetId": {
-            "type": "string"
-          },
-          "parameterChecksum": {
-            "type": "string"
-          },
-          "datasetApprovalId": {
-            "type": "string"
-          },
-          "datasetSnapshotId": {
-            "type": "string"
-          },
-          "universeSnapshotId": {
-            "type": "string"
-          },
-          "benchmarkVersion": {
-            "type": "string"
-          },
-          "calendarVersion": {
-            "type": "string"
-          },
-          "availabilityPolicyVersion": {
-            "type": "string"
-          },
-          "protocolVersion": {
-            "type": "string"
-          },
-          "codeCommitSha": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "modelVersion",
-          "formulaDigest",
-          "parameterSetId",
-          "parameterChecksum",
-          "datasetApprovalId",
-          "datasetSnapshotId",
-          "universeSnapshotId",
-          "benchmarkVersion",
-          "calendarVersion",
-          "availabilityPolicyVersion",
-          "protocolVersion",
-          "codeCommitSha"
-        ]
-      },
-      "ComparisonEvidence": {
-        "type": "object",
-        "properties": {
-          "coverage": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "ic": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "rankIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "quantileMonotonicity": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "stability": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "saturation": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "correlation": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "complexity": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "required": [
-          "coverage",
-          "ic",
-          "rankIc",
-          "quantileMonotonicity",
-          "stability",
-          "saturation",
-          "correlation",
-          "complexity"
-        ]
-      },
       "PageOfCandidateHypothesis": {
         "type": "object",
         "properties": {
@@ -11996,63 +14069,6 @@
           "page",
           "pageSize",
           "totalCount"
-        ]
-      },
-      "CalibrationReceipt": {
-        "type": "object",
-        "properties": {
-          "id": {
-            "type": "string"
-          },
-          "parameterSet": {
-            "type": "string"
-          },
-          "parameterChecksum": {
-            "type": "string"
-          },
-          "trainingWindow": {
-            "$ref": "#/components/schemas/ResearchPeriod"
-          },
-          "asOf": {
-            "type": "string",
-            "format": "date-time"
-          },
-          "method": {
-            "type": "string"
-          },
-          "universeSnapshotId": {
-            "type": "string"
-          },
-          "digest": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "id",
-          "parameterSet",
-          "parameterChecksum",
-          "trainingWindow",
-          "asOf",
-          "method",
-          "universeSnapshotId",
-          "digest"
-        ]
-      },
-      "ResearchPeriod": {
-        "type": "object",
-        "properties": {
-          "start": {
-            "type": "string",
-            "format": "date"
-          },
-          "end": {
-            "type": "string",
-            "format": "date"
-          }
-        },
-        "required": [
-          "start",
-          "end"
         ]
       },
       "ResearchResourceDtoOfPageDtoOfAblationDiagnostic": {
@@ -12542,23 +14558,6 @@
         "required": [
           "lower",
           "upper"
-        ]
-      },
-      "Anchor": {
-        "type": "object",
-        "properties": {
-          "x": {
-            "type": "number",
-            "format": "decimal"
-          },
-          "y": {
-            "type": "number",
-            "format": "decimal"
-          }
-        },
-        "required": [
-          "x",
-          "y"
         ]
       },
       "ResearchResourceDtoOfFullEvidenceValidationResult": {
@@ -13996,143 +15995,6 @@
           "requiredCrossSection",
           "sufficient",
           "reasons"
-        ]
-      },
-      "ResearchMetric": {
-        "type": "object",
-        "properties": {
-          "fold": {
-            "type": "string"
-          },
-          "partition": {
-            "type": "integer",
-            "enum": [
-              0,
-              1,
-              2
-            ]
-          },
-          "variable": {
-            "type": "string"
-          },
-          "horizon": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "observationCount": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "availableCount": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "outcomePairCount": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "coverage": {
-            "type": "number",
-            "format": "decimal"
-          },
-          "missingRate": {
-            "type": "number",
-            "format": "decimal"
-          },
-          "purgedCount": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "meanFutureReturn": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "medianFutureReturn": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "dailyIc": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/DailyIc"
-            }
-          },
-          "meanIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "meanRankIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "medianRankIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "stdDevRankIc": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "positiveRankIcRatio": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "quantiles": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/QuantileResult"
-            }
-          },
-          "topMinusBottomSpread": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "adjacentMonotonicity": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "turnoverProxy": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "distribution": {
-            "$ref": "#/components/schemas/ResearchDistribution"
-          }
-        },
-        "required": [
-          "fold",
-          "partition",
-          "variable",
-          "horizon",
-          "observationCount",
-          "availableCount",
-          "outcomePairCount",
-          "coverage",
-          "missingRate",
-          "purgedCount",
-          "meanFutureReturn",
-          "medianFutureReturn",
-          "dailyIc",
-          "meanIc",
-          "meanRankIc",
-          "medianRankIc",
-          "stdDevRankIc",
-          "positiveRankIcRatio",
-          "quantiles",
-          "topMinusBottomSpread",
-          "adjacentMonotonicity",
-          "turnoverProxy",
-          "distribution"
         ]
       },
       "BaselineIcSummary": {

@@ -1,0 +1,291 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Synthetic engineering execution; not real market research",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "Phase4V": {
+    "Version": "3.3.4",
+    "SourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+    "Passed": 82,
+    "Checks": [
+      "Linear fits numeric parameters",
+      "Linear transforms with frozen parameters",
+      "Linear deterministic fit replay",
+      "InverseLinear fits numeric parameters",
+      "InverseLinear transforms with frozen parameters",
+      "InverseLinear deterministic fit replay",
+      "HistoricalPercentile fits numeric parameters",
+      "HistoricalPercentile transforms with frozen parameters",
+      "HistoricalPercentile deterministic fit replay",
+      "WinsorizedPercentile fits numeric parameters",
+      "WinsorizedPercentile transforms with frozen parameters",
+      "WinsorizedPercentile deterministic fit replay",
+      "Piecewise fits numeric parameters",
+      "Piecewise transforms with frozen parameters",
+      "Piecewise deterministic fit replay",
+      "Peak/Hump fits numeric parameters",
+      "Peak/Hump transforms with frozen parameters",
+      "Peak/Hump deterministic fit replay",
+      "ZScoreToCDF fits numeric parameters",
+      "ZScoreToCDF transforms with frozen parameters",
+      "ZScoreToCDF deterministic fit replay",
+      "linear bounds learned from interpolated Train quantiles",
+      "extreme transform clamps at fitted bounds",
+      "missing transform stays null",
+      "unbounded decimal cannot overflow transform",
+      "minimum sample policy enforced",
+      "constant fit gives explicit reason",
+      "invalid bounds rejected",
+      "parameter checksum tampering rejected",
+      "Validation and OOS cannot alter fitted parameters or digest",
+      "Train date outside registered window rejected",
+      "future-known training rows excluded",
+      "ZScore CDF numerical golden values",
+      "IC and Rank IC numeric golden values",
+      "constant IC remains null",
+      "quantile ties remain together",
+      "nineteen canonical features persisted",
+      "all six components researched",
+      "feature traces preserve PIT identity and explicit synthetic horizon",
+      "full 19x19 feature matrices for two folds and partitions",
+      "full 6x6 component matrices",
+      "correlations retain paired and excluded counts",
+      "full matrices symmetric",
+      "each fold independently purges three label-boundary sessions",
+      "all 62 preregistered attempts retained",
+      "nineteen independent ablations in each fold",
+      "horizon sensitivity executed",
+      "seven calibration families used in actual pipeline",
+      "calibration training windows precede as-of cutoff",
+      "synthetic evidence cannot select a real candidate",
+      "risk includes downside drawdown and liquidity",
+      "ICIR computed with explicit sample policy",
+      "fold calibrations isolated",
+      "immutable run cannot be overwritten",
+      "full input parameter output replay matches",
+      "manifest detects modified report bytes",
+      "search budget includes all folds",
+      "hypothesis and plan must precede evaluation",
+      "unfrozen OOS cannot execute",
+      "purge and embargo protocol enforced",
+      "synthetic cannot become approved real evidence",
+      "synthetic cannot attach fabricated approval",
+      "OOS outcome perturbation cannot change candidate comparisons",
+      "ICIR numeric golden zero mean unit population SD",
+      "ICIR constant daily IC gives null with reason",
+      "outcome perturbation leaves feature traces unchanged",
+      "outcomes cannot affect unsupervised train fitting",
+      "Trend runs independently",
+      "Trend cannot masquerade as full100",
+      "Momentum runs independently",
+      "Momentum cannot masquerade as full100",
+      "VolumePrice runs independently",
+      "VolumePrice cannot masquerade as full100",
+      "Institutional runs independently",
+      "Institutional cannot masquerade as full100",
+      "RelativeStrength runs independently",
+      "RelativeStrength cannot masquerade as full100",
+      "RiskQuality runs independently",
+      "RiskQuality cannot masquerade as full100",
+      "failed candidates retained instead of winner-only report",
+      "locked Candidate-v1 formula digest unchanged",
+      "primary and Phase5 gates unchanged"
+    ],
+    "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+    "OutputDigest": "5D67FB28DA26C56170222EA3D7CAC44AE71DDC5D6D5326471383D9C847158439"
+  },
+  "ApiSql": {
+    "Passed": 783,
+    "LogSha256": "77024de82ec4a592d1bbfb372e65e95b94f718b37e356ac249c8607948274338"
+  },
+  "CandidateGolden": 107,
+  "Identity": 127,
+  "Phase4U": 52,
+  "LegacyBrowser": 62,
+  "Phase4VBrowser": 20,
+  "Suites": [
+    {
+      "Test": "phase4v-AuthCalendarChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:46:54.849474+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-FinMindChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:41:16.267764+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-LegacySwing75Checks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:41:25.070309+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-MarketDataChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:40:29.237444+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-MarketRadarChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:41:05.953745+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-MarketRadarTrackingChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:42:43.595165+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-PaperTradingChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:41:58.710062+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-Phase4UChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:50:00.682537+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-StrategyCenterChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:42:20.880350+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V2EvidenceChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:43:25.246680+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V2FoundationChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:43:09.639997+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3AuthorityChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:44:41.895948+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3AuthorityResolutionChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:46:34.183062+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3ClosureChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:45:16.227071+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3ComponentDatasetChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:45:29.699427+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3ModelChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:43:34.004324+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3PitDatasetChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:44:21.870403+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3RealDataChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:45:02.936502+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    },
+    {
+      "Test": "phase4v-V3ResearchChecks.exit.json",
+      "Result": {
+        "exitCode": 0,
+        "at": "2026-12-03T09:43:52.140840+00:00",
+        "compiledSourceSha": "39d31f3337c56294f8c8fed002185a7716caada5",
+        "dirtyTreeEvidence": "docs/phase4v/SourceManifest-Phase4V.json"
+      }
+    }
+  ],
+  "Ci": {
+    "Status": "PASS",
+    "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+    "WorkflowRunId": 47155533587,
+    "Url": "https://github.com/a7716013-stack/worklog/actions/runs/47155533587",
+    "Scope": "Implementation commit; final documentation commit must pass same-SHA gate before deployment"
+  },
+  "Live": "Release-stage verification recorded separately in artifacts/release334-verification.json",
+  "Scope": "Core tests use explicit synthetic fixtures; real OAuth not exercised"
+}

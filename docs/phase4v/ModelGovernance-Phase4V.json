@@ -1,0 +1,18 @@
+{
+  "Version": "3.3.4",
+  "EvidenceClass": "Synthetic engineering execution; not real market research",
+  "CodeCommitSha": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "RunId": "38a3f41e-efab-d934-650b-e9a588f37d32",
+  "InputDigest": "B1D7C1D6C4B674E9E652B31D2B2DB550AA4C90F72606381C70D5851F3F3954CE",
+  "OutputDigest": "3BB886ED5CF04E98D1FA0B51F4686E9768C8B31CA805C9BBE349595B3187BD48",
+  "ExportedAt": "2026-12-03T17:01:07.189197+00:00",
+  "RealBaseline": "NOT_RUN",
+  "RealOOS": "NOT_RUN",
+  "CandidateSelection": "INSUFFICIENT",
+  "CandidatePrimary": "DENIED_NOT_PROMOTED",
+  "Phase5": "LOCKED",
+  "FrozenV1Unchanged": true,
+  "RealApprovalCount": 0,
+  "NoProductionModelChange": true,
+  "DeploymentAuthorization": "User explicitly requested git upload and online deployment; does not authorize real research acquisition or promotion"
+}

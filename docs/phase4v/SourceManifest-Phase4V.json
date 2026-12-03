@@ -1,8 +1,8 @@
 {
   "version": "3.3.4",
   "baselineCommit": "39d31f3337c56294f8c8fed002185a7716caada5",
-  "implementationCommit": null,
-  "status": "UNCOMMITTED_LOCAL_SOURCE",
+  "implementationCommit": "22ff0954fa6c09f20e989eed0173befd57536f02",
+  "status": "COMMITTED_IMPLEMENTATION",
   "workingTreeDigest": "92736ff9bb77d18d40f2c4aba06d9f356289977ad52d31776752376d7dfea6f7",
   "algorithm": "SHA256 sorted JSON file records; exact bytes",
   "files": [
@@ -252,5 +252,6 @@
       "sha256": "23aca9ea63e959a4d9924e4b26cd23810e584f22781600e869fc7cf3fc998358",
       "chars": 11984
     }
-  ]
+  ],
+  "notes": "baselineCommit identifies prior release only; workingTreeDigest records precommit local bytes; implementationCommit is this implementation; final documentation/deployment commit is recorded by Git and release receipt"
 }
