@@ -99,7 +99,7 @@ public sealed class RealBaselineStore(string root)
                 c.Case.ClosureDigest!=ResearchMath.Digest(c.Case with{ClosureDigest=""})))
             throw new InvalidOperationException("Closure receipt does not bind the approved component input.");
     }
-    private static void ValidateLabels(RealDatasetSubmission s,ResearchRequest r)
+    public static void ValidateLabels(RealDatasetSubmission s,ResearchRequest r)
     {
         if(r.EvaluateOos||r.CandidateVersion!=V3CandidateCalculator.Version||r.CreatedAt<s.Review?.ReviewedAt||
             r.Outcomes.EvaluationCutoff>s.Source.EvaluatedAt||!r.Outcomes.Sessions.SequenceEqual(s.Source.Dataset.Calendar.Sessions))

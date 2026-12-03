@@ -69,6 +69,19 @@ public static class Phase4TChecks
             builder.Configuration["ConnectionStrings:JournalDatabase"]=@"Server=.\SQLEXPRESS;Database="+(env=="Production"?"WorkJournal_LocalGuest_332":"WorkJournal")+";Trusted_Connection=True;TrustServerCertificate=True;";
             try{LocalGuestHost.Configure(builder);throw new Exception("unsafe guest accepted");}catch(InvalidOperationException e) when(e.Message.StartsWith("Local guest requires")){check(true,"4T guest rejects "+env+" unsafe configuration");}
         }
+        foreach(var synthetic in new[]{false,true}) {
+            var builder=WebApplication.CreateBuilder(new WebApplicationOptions{EnvironmentName="Development"});
+            builder.Configuration["LocalGuest:Enabled"]="true";
+            builder.Configuration["LocalGuest:SyntheticMarketData"]=synthetic.ToString();
+            builder.Configuration["MarketData:Enabled"]="true";
+            builder.Configuration["ConnectionStrings:JournalDatabase"]=@"Server=.\SQLEXPRESS;Database=WorkJournal_LocalGuest_333;Trusted_Connection=True;TrustServerCertificate=True;";
+            LocalGuestHost.Configure(builder);LocalGuestHost.Register(builder);
+            check(bool.Parse(builder.Configuration["MarketData:Enabled"]!)==!synthetic,"guest market source requires explicit synthetic opt-in");
+            check(builder.Services.Any(s=>s.ImplementationType==typeof(GuestNetworkFilter))==synthetic,"normal guest retains provider transport");
+            check(builder.Services.Any(s=>s.ImplementationType==typeof(GuestRanking))==synthetic,"normal guest retains real ranking provider");
+            check(builder.Services.Any(s=>s.ImplementationType==typeof(GuestTracking))==synthetic,"normal guest retains real tracking provider");
+            check(builder.Configuration["RadarTracking:SchedulerEnabled"]=="false","guest retains disabled background scheduler");
+        }
         var services=new ServiceCollection();services.AddHttpClient("guest-test");services.AddSingleton<Microsoft.Extensions.Http.IHttpMessageHandlerBuilderFilter,GuestNetworkFilter>();
         using(var provider=services.BuildServiceProvider()){
             try{await provider.GetRequiredService<IHttpClientFactory>().CreateClient("guest-test").GetAsync("https://example.invalid/must-never-connect");throw new Exception("outbound allowed");}

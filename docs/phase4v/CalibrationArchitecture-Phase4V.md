@@ -1,0 +1,9 @@
+# Numeric calibration architecture
+
+NumericalCalibration.Fit learns empirical train quantiles, anchors, population mean/SD and historical population. Linear and inverse use fitted bounds; historical percentile uses the frozen training population; winsorization clips the training population and incoming values; piecewise and hump learn three distinct anchors; ZScoreToCDF uses population SD and a versioned normal CDF approximation. Historical percentiles are distinct from Candidate-v1 cross-sectional percentiles. Transform never refits. All families retain missing values as null, clamp supported extremes, reject implausible magnitude and give explicit insufficient/constant/degenerate reasons.
+
+Fit excludes Validation/OOS, validates the train window and point-in-time availability, and must freeze before first Validation. Parameters, receipt, train window, universe/dataset/approval identities, source SHA, input/output digests and checksum persist together. Public Transform rejects checksum tampering. The engine reuses freshly fitted in-scope parameters without repeatedly hashing the same distribution for each row.
+
+ComponentResearchEngine calculates raw values through locked V3CandidateCalculator via ResearchEngine. Changes to normalization and ablation use independent research formula identity `V3EvidenceCandidate-v2-research/TrainNormalized/SubtractNoRedistribution-v1`; v1 formula, fixed 25/15/15/20/15/10 weights and production behavior remain unchanged. A missing component never becomes a rescaled full-100 model.
+
+ComponentResearchStore atomically publishes immutable request/report/manifest folders. Manifests use SHA-256 of exact file bytes; semantic input/output digests additionally bind the model. Replay rechecks rights and reruns the same engine. Failed candidates persist in the attempt ledger; execution failures retain a pending failure record. Read-only HTTP projections do not execute the engine.

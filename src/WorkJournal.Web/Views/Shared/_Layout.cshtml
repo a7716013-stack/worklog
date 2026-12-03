@@ -1,3 +1,4 @@
+@inject Microsoft.Extensions.Configuration.IConfiguration GuestConfiguration
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
@@ -17,7 +18,7 @@
 <main class="page-width main-content" id="main-content">
 @if (TempData["Success"] is string message) { <div class="alert alert-success" role="status">@message</div> }
 @if (User.HasClaim("local_guest","synthetic")) {
-<aside class="alert alert-info">本機訪客 · 合成測試資料，所有結果均非真實研究績效。<form asp-controller="Account" asp-action="LocalGuest" method="post" class="d-inline"><button class="btn btn-sm btn-light">重設為新訪客</button></form></aside>
+<aside class="alert alert-info">@(WorkJournal.Web.Security.LocalGuestHost.SyntheticMarketData(GuestConfiguration) ? "本機訪客 · 合成測試資料，所有結果均非真實研究績效。" : "本機訪客 · 股票資訊使用正常行情來源，個人操作獨立儲存。")<form asp-controller="Account" asp-action="LocalGuest" method="post" class="d-inline"><button class="btn btn-sm btn-light">重設為新訪客</button></form></aside>
 }
 @RenderBody()
 @if (TempData["Warning"] is string warning) { <div class="alert alert-warning" role="status">@warning</div> }

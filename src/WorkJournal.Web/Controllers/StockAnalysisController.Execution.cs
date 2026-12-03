@@ -5,4 +5,6 @@ public partial class StockAnalysisController
 {
     [Authorize(Roles="Administrator"),HttpGet,ResponseCache(Duration=0,Location=ResponseCacheLocation.None,NoStore=true)]
     public IActionResult ScoringExecution()=>View();
+    [Authorize(Roles="Administrator"),HttpGet,ResponseCache(Duration=0,Location=ResponseCacheLocation.None,NoStore=true)]
+    public IActionResult ComponentResearch()=>View();
 }

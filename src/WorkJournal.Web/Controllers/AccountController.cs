@@ -17,6 +17,7 @@ public class AccountController(SignInManager<ApplicationUser> signIn, UserManage
         ViewData["ReturnUrl"] = SafeReturn(returnUrl);
         ViewData["Configured"] = !LocalGuestHost.Enabled(configuration) && GoogleAuthSettings.IsConfigured(configuration);
         ViewData["LocalGuest"] = LocalGuestHost.Enabled(configuration) && LocalGuestHost.IsLoopback(HttpContext);
+        ViewData["SyntheticMarketData"] = LocalGuestHost.SyntheticMarketData(configuration);
         ViewData["LocalResearchGuest"] = LocalGuestHost.ResearchPreview(configuration) && LocalGuestHost.IsLoopback(HttpContext);
         ViewData["Failed"] = failed;
         return View();
@@ -62,7 +63,7 @@ public class AccountController(SignInManager<ApplicationUser> signIn, UserManage
         if (!LocalGuestHost.Enabled(configuration) || !LocalGuestHost.IsLoopback(HttpContext)) return NotFound();
         // Each entry/reset receives a fresh owner. Never sign in as an existing member.
         var id = Guid.NewGuid().ToString("N");
-        var user = new ApplicationUser { UserName="guest_"+id, Email=id+"@guest.invalid", EmailConfirmed=true, DisplayName="本機訪客（測試資料）" };
+        var user = new ApplicationUser { UserName="guest_"+id, Email=id+"@guest.invalid", EmailConfirmed=true, DisplayName="本機訪客" };
         if (!(await users.CreateAsync(user)).Succeeded) return StatusCode(503);
         await users.AddClaimAsync(user,new Claim("local_guest","synthetic"));
         await signIn.SignInAsync(user,false);

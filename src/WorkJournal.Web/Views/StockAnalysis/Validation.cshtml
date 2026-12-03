@@ -16,6 +16,7 @@
 @if(User.IsInRole("Administrator")){<section id="phase4q-readiness" data-admin="true" class="panel mt-3" aria-live="polite">正在載入試行審查…</section>}
 @if(User.IsInRole("Administrator")){<section id="phase4r-review" data-admin="true" class="panel mt-3" aria-live="polite">正在載入 Phase 4R 審查…</section>}
 @if(User.IsInRole("Administrator")){<section id="model-research-workspace" class="panel mt-3" aria-live="polite">正在讀取六構面研究進度…</section>}
+<partial name="_ComponentResearch" />
 @section Scripts {<script src="~/js/model-research-workspace.js" asp-append-version="true"></script><script src="~/js/research-pilot-review.js" asp-append-version="true"></script>
 <script src="~/js/research-pilot-readiness.js" asp-append-version="true"></script><script src="~/js/research-pilot.js" asp-append-version="true"></script><script src="~/js/research-data-operations.js" asp-append-version="true"></script><script src="~/js/research-operations.js" asp-append-version="true"></script><script src="~/js/research-validation.js" asp-append-version="true"></script><script src="~/js/research-phase4i.js" asp-append-version="true"></script><script src="~/js/research-phase4j.js" asp-append-version="true"></script><section id="phase4m-readiness" class="panel mt-3" data-admin="@(User.IsInRole("Administrator") ? "true" : "false")" aria-live="polite">正在載入資料準備度…</section>
 <script src="~/js/research-readiness.js" asp-append-version="true"></script>

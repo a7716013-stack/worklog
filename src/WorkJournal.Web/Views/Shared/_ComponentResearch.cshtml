@@ -1,0 +1,11 @@
+@if(User.IsInRole("Administrator")) {
+<section class="panel mt-3" data-component-research>
+<h2>構面研究與參數校準 · Phase 4V</h2>
+<p>合成資料用於驗證研究引擎。結果不是實際績效、交易建議或模型升級核准。</p>
+<div class="d-flex flex-wrap gap-2" role="tablist" aria-label="研究工作台">
+@foreach(var tab in new[]{("overview","研究總覽"),("features","特徵研究"),("calibrations","參數校準"),("sensitivity","敏感度與冗餘分析"),("candidates","候選模型比較"),("governance","模型治理")}) {
+<button type="button" class="btn btn-light" role="tab" aria-selected="false" data-research-tab="@tab.Item1">@tab.Item2</button>
+}
+</div><p data-research-status aria-live="polite">請選擇研究分頁。</p><div data-research-content role="tabpanel" style="overflow-wrap:anywhere"></div>
+</section><script src="~/js/component-research.js" asp-append-version="true" defer></script>
+}

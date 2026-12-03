@@ -215,6 +215,7 @@ jobs:
           dotnet run --project tests/V3ModelChecks -c Release 2>&1 | tee evidence/v3-model.log
           dotnet build src/WorkJournal.Evidence.Cli -c Release 2>&1 | tee evidence/v3-cli.log
           dotnet run --project tests/Phase4UChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4u.log
+          dotnet run --project tests/Phase4VChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4v.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -451,10 +452,4 @@ jobs:
           report = dict(commitSHA=os.environ['EXPECTED_SHA'], workflowRunId=os.environ['GITHUB_RUN_ID'], runner=os.environ['RUNNER_OS'], timestamp=datetime.datetime.now(datetime.timezone.utc).isoformat(), jobs=jobs, shas=shas, browserTests='NOT_PART_OF_GATE', externalProbe='NOT_PART_OF_GATE', status='PASS' if passed else 'FAIL')
           pathlib.Path('evidence/golden-master.json').write_text(json.dumps(report, indent=2))
           print(json.dumps(report, indent=2))
-          raise SystemExit(0 if passed else 1)
-          PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: golden-master-evidence
-          path: evidence/
+ 

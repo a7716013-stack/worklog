@@ -41,6 +41,7 @@ public static class ApiHost
         builder.Services.AddSingleton<ModelAcceptanceReadAdapter>();
         builder.Services.AddSingleton<FormulaResearchService>();
         builder.Services.AddSingleton<ScoringExecutionReadService>();
+        builder.Services.AddSingleton<ComponentResearchReadService>();
         builder.Services.AddAuthorization(options => {
             foreach (var policy in new[] { "ApiAuthenticatedUser", "ApiResearchRead", "ApiPaperTrade", "ApiAuthorityRead" })
                 options.AddPolicy(policy, p => p.RequireAuthenticatedUser().RequireClaim(ClaimTypes.NameIdentifier));

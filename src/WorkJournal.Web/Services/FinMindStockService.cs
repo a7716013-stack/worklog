@@ -12,6 +12,7 @@ public partial class FinMindStockService(HttpClient client, IMemoryCache cache, 
     ILogger<FinMindStockService> logger, EtfOfficialService? etfs = null, WorkJournal.MarketData.MarketDataGateway? marketData = null)
 {
     private static readonly SemaphoreSlim Gate = new(1, 1);
+    private bool SyntheticMarketData => config.GetValue<bool>("LocalGuest:Validated") && config.GetValue<bool>("LocalGuest:SyntheticMarketData");
 
     public async Task<StockLookup> GetQuoteAsync(string symbol, CancellationToken cancellationToken)
     {
@@ -87,7 +88,7 @@ public partial class FinMindStockService(HttpClient client, IMemoryCache cache, 
     private async Task<JsonElement[]> ReadAsync(string dataset, string symbol, DateOnly? from, DateOnly? to,
         CancellationToken cancellationToken)
     {
-        if (config.GetValue<bool>("LocalGuest:Validated")) return WorkJournal.Domain.Scoring.LocalGuestFixtures.Read(dataset,symbol,from,to);
+        if (SyntheticMarketData) return WorkJournal.Domain.Scoring.LocalGuestFixtures.Read(dataset,symbol,from,to);
         if (marketData == null) return await ReadFinMindAsync(dataset,symbol,from,to,cancellationToken);
         try { return await marketData.ReadAsync(dataset,symbol,from,to,() => ReadFinMindAsync(dataset,symbol,from,to,cancellationToken),cancellationToken); }
         catch (Exception ex) when (ex is HttpRequestException or InvalidDataException or JsonException)

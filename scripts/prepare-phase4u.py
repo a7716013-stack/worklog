@@ -21,6 +21,9 @@ $allowedRoot=[IO.Path]::GetFullPath((Join-Path $PSScriptRoot 'artifacts'))+[IO.P
 if(-not $executionRoot.StartsWith($allowedRoot,[StringComparison]::OrdinalIgnoreCase)){throw 'Execution evidence must remain in local artifacts'}
 $env:Scoring__SnapshotRoot=Join-Path $executionRoot 'scoring'
 $env:Scoring__ResearchRoot=Join-Path $executionRoot 'research' ''')
+launcher='param([switch]$SyntheticMarketData)\n'+launcher
+launcher=launcher.replace('artifacts/preview333-phase4u','artifacts/preview333-guest-live')
+launcher=launcher.replace("$env:LocalGuest__Initialize='true'", "$env:LocalGuest__Initialize='true'\n$env:LocalGuest__SyntheticMarketData=$SyntheticMarketData.IsPresent.ToString()\n$env:MarketData__Enabled='true'")
 (r/'Start-WorkJournal3330.ps1').write_text(launcher,encoding='utf-8')
 edit('Start-WorkJournal.ps1','Start-WorkJournal3320.ps1','Start-WorkJournal3330.ps1')
 files={}

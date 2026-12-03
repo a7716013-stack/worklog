@@ -1,0 +1,256 @@
+{
+  "version": "3.3.4",
+  "baselineCommit": "39d31f3337c56294f8c8fed002185a7716caada5",
+  "implementationCommit": null,
+  "status": "UNCOMMITTED_LOCAL_SOURCE",
+  "workingTreeDigest": "92736ff9bb77d18d40f2c4aba06d9f356289977ad52d31776752376d7dfea6f7",
+  "algorithm": "SHA256 sorted JSON file records; exact bytes",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 18207,
+      "sha256": "b87c646b4b1258136935aca4486da676ec268c846ec23300cffe091d09a27a54",
+      "chars": 17746
+    },
+    {
+      "path": "scripts/prepare-phase4u.py",
+      "bytes": 4365,
+      "sha256": "178d28dc9225c1bd027eafd080635e17705c693de5eb9dac20dbf55d7ae9f86f",
+      "chars": 4365
+    },
+    {
+      "path": "scripts/verify-phase4u.py",
+      "bytes": 3333,
+      "sha256": "9a36cc970f0651c9ab4d92b424ab259cd1e2aee77de982dd5bb60d75b6983633",
+      "chars": 3333
+    },
+    {
+      "path": "scripts/verify-phase4v.py",
+      "bytes": 2530,
+      "sha256": "53d164b23b63104221239a61329bc41d47c8d5dc8ab51308636a0912af3bba50",
+      "chars": 2530
+    },
+    {
+      "path": "src/WorkJournal.Api/ApiHost.cs",
+      "bytes": 9470,
+      "sha256": "1e955f1ccce3db8844dd170c01344208ef6712b2fec3e207348d88bacc8b20fa",
+      "chars": 9337
+    },
+    {
+      "path": "src/WorkJournal.Api/Controllers/ComponentResearchController.cs",
+      "bytes": 2419,
+      "sha256": "b6715ab3ac591c2b61a1d541209616b0381f5c418b8b45ae78de9774ace7df23",
+      "chars": 2419
+    },
+    {
+      "path": "src/WorkJournal.Api/Services/ComponentResearchReadService.cs",
+      "bytes": 2783,
+      "sha256": "6792234b97bea65b0b32bbffcd55d1d9516c7ce20a8d45b74639c743908e4d81",
+      "chars": 2783
+    },
+    {
+      "path": "src/WorkJournal.Api/WorkJournal.Api.csproj",
+      "bytes": 2419,
+      "sha256": "c7bf7d180273a1d92a04dbe970161641d9e690f2605e5d145456c7a8b541e615",
+      "chars": 2402
+    },
+    {
+      "path": "src/WorkJournal.Application/Research/ComponentResearchStore.cs",
+      "bytes": 6285,
+      "sha256": "0171c675a6c68cd53dc7581ff9b523040c9a468dc5e5b1cf431cb94a74dce252",
+      "chars": 6285
+    },
+    {
+      "path": "src/WorkJournal.Application/Research/Phase4VFixture.cs",
+      "bytes": 2611,
+      "sha256": "371c2071cc4c333c6f2280d9ba4f63140953c06694dd629076a22539e6dbcdea",
+      "chars": 2611
+    },
+    {
+      "path": "src/WorkJournal.Application/Services/HistoricalResearch/RealBaselineStore.cs",
+      "bytes": 18578,
+      "sha256": "31f847983a6ce6ff2918beea559440464f21a18fb5a4c2e5e682378d4131613d",
+      "chars": 18578
+    },
+    {
+      "path": "src/WorkJournal.Application/WorkJournal.Application.csproj",
+      "bytes": 462,
+      "sha256": "7915342b65e9795e3c74206d6489ac1d5b40d4434c433645bdb0dd70bbe19b2d",
+      "chars": 458
+    },
+    {
+      "path": "src/WorkJournal.Domain/Research/ComponentResearchEngine.cs",
+      "bytes": 20798,
+      "sha256": "63d0d01920212c737ef021bd7db5058d9093748f7fe3981003093bc9e3fab527",
+      "chars": 20798
+    },
+    {
+      "path": "src/WorkJournal.Domain/Research/NumericalCalibration.cs",
+      "bytes": 7804,
+      "sha256": "c1490cb3513e0efc3250e6ed613a826a150184a2878b3f98d4fb601f38a69051",
+      "chars": 7804
+    },
+    {
+      "path": "src/WorkJournal.Domain/WorkJournal.Domain.csproj",
+      "bytes": 356,
+      "sha256": "c01c93963f6b389ab4fee0ed9d58577cb9d0ab55c5f3341a35c6b887b2d6801f",
+      "chars": 352
+    },
+    {
+      "path": "src/WorkJournal.Evidence.Cli/Phase4VCommands.cs",
+      "bytes": 1549,
+      "sha256": "570845f91f2eb81d1b96ee5cb558f74e536d88020915e9ed85d6f754e7ef7f03",
+      "chars": 1549
+    },
+    {
+      "path": "src/WorkJournal.Evidence.Cli/Program.cs",
+      "bytes": 6288,
+      "sha256": "e0143d84c858a663197f26e581b4dfff767485feee71f316a066d8f33f01ebc1",
+      "chars": 6207
+    },
+    {
+      "path": "src/WorkJournal.Evidence.Cli/WorkJournal.Evidence.Cli.csproj",
+      "bytes": 341,
+      "sha256": "88ff17444af6cd15ca33af1200626a211dd55293ab46a8ca6004a7d1fa6ea5c4",
+      "chars": 337
+    },
+    {
+      "path": "src/WorkJournal.Web/Controllers/AccountController.cs",
+      "bytes": 6560,
+      "sha256": "bfbc1a429093162ce193d6fc38f35ebaf955d5369e339ebe823bdcd526d03c14",
+      "chars": 6433
+    },
+    {
+      "path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Execution.cs",
+      "bytes": 513,
+      "sha256": "b12df9a38e05d093dee91e86edabe2bb3c34df696210b50dac618b9010dcb2fd",
+      "chars": 513
+    },
+    {
+      "path": "src/WorkJournal.Web/Security/LocalGuestHost.cs",
+      "bytes": 5696,
+      "sha256": "708b355ee344cb53386438a5070ef3b92e5687ca4d9a3f05a58b3147d5672183",
+      "chars": 5567
+    },
+    {
+      "path": "src/WorkJournal.Web/Services/FinMindStockService.cs",
+      "bytes": 8702,
+      "sha256": "60f9497ace77aa9b4176e89fe46117db9b12377cf553f1252e1fa334ec85e980",
+      "chars": 8342
+    },
+    {
+      "path": "src/WorkJournal.Web/Services/FinMindStockService.Swing.cs",
+      "bytes": 6239,
+      "sha256": "77e3dea166bb5ec9f07a30f114527035fb5742e37170ae3a1595fa7d99f096cb",
+      "chars": 5753
+    },
+    {
+      "path": "src/WorkJournal.Web/Views/Account/Login.cshtml",
+      "bytes": 1575,
+      "sha256": "f2880ebaeaf32b7bd2d59b5c3e27bb4b085ad76b1df691583edeab5f01e8e397",
+      "chars": 1195
+    },
+    {
+      "path": "src/WorkJournal.Web/Views/Shared/_ComponentResearch.cshtml",
+      "bytes": 941,
+      "sha256": "6c40114299900a6d9cfce54d1ba4c945a6e2009f0789f3cf79e24d371b78a8e2",
+      "chars": 768
+    },
+    {
+      "path": "src/WorkJournal.Web/Views/Shared/_Layout.cshtml",
+      "bytes": 2648,
+      "sha256": "6485f4d75df0fbbcd7c3d8b62190b6f756cf3c50f33f0e260198788c4c003072",
+      "chars": 2440
+    },
+    {
+      "path": "src/WorkJournal.Web/Views/StockAnalysis/ComponentResearch.cshtml",
+      "bytes": 92,
+      "sha256": "02a5063b42cb659517548c7259e1784546c677b409f78ff452c4320f155e6689",
+      "chars": 74
+    },
+    {
+      "path": "src/WorkJournal.Web/Views/StockAnalysis/Validation.cshtml",
+      "bytes": 6240,
+      "sha256": "ab16851efe5651b5ca67c24cb2407dabc96f897514a5b706086d5bae8123bcb2",
+      "chars": 5167
+    },
+    {
+      "path": "src/WorkJournal.Web/WorkJournal.Web.csproj",
+      "bytes": 1335,
+      "sha256": "719c341dc663b3ad0405309de6c119b16102c3209e542375095dd527d4ee35f7",
+      "chars": 1310
+    },
+    {
+      "path": "src/WorkJournal.Web/wwwroot/js/component-research.js",
+      "bytes": 7130,
+      "sha256": "428e9981421ef980c26090d9214d528d0ed8d5ca68b21fa31fd7fed4cfb8e19d",
+      "chars": 6577
+    },
+    {
+      "path": "Start-WorkJournal.ps1",
+      "bytes": 168,
+      "sha256": "5fdd03dfa1dc217a80de51e0104dd6a9379a9207e5b4c8544b94c79eaa3c2018",
+      "chars": 162
+    },
+    {
+      "path": "Start-WorkJournal3330.ps1",
+      "bytes": 1626,
+      "sha256": "1c7a19da687dc08d1539fbb3448e7cc5a1506d288d1936a33493214d3562eba1",
+      "chars": 1608
+    },
+    {
+      "path": "Start-WorkJournal3340.ps1",
+      "bytes": 1699,
+      "sha256": "ee13e0e9c6faa3e50c222ddfcbc74c5d8ba55cbe22f0c41c6de5d9b6fe66d672",
+      "chars": 1672
+    },
+    {
+      "path": "tests/ApiContractChecks/Phase4TChecks.cs",
+      "bytes": 11131,
+      "sha256": "f967532f25846d8f9e6c1381e5a1e8cd2b996678534f8d290edc6187f74ccbf0",
+      "chars": 11131
+    },
+    {
+      "path": "tests/ApiContractChecks/Phase4VChecks.cs",
+      "bytes": 4677,
+      "sha256": "550164d0fbe64f853c9106ee6824f70e3463443a9a3500eed6c11587a596fe12",
+      "chars": 4677
+    },
+    {
+      "path": "tests/ApiContractChecks/Program.cs",
+      "bytes": 9505,
+      "sha256": "5b49c7b4727067059cefbe8a44b67855c97dc733184793708f5e70aca1e0e3ab",
+      "chars": 9380
+    },
+    {
+      "path": "tests/FinMindChecks/Program.cs",
+      "bytes": 6890,
+      "sha256": "e028cc9765a181acac8849bdc45a3aa90ccb2408253eaad732126e94a3a30ea6",
+      "chars": 6801
+    },
+    {
+      "path": "tests/phase4v_browser_test.py",
+      "bytes": 3825,
+      "sha256": "b8c56a0fb38f627b7f07372723f0342f407356322e064509ff3a5ca2a949be2f",
+      "chars": 3780
+    },
+    {
+      "path": "tests/phase4v_legacy_browser_test.py",
+      "bytes": 546,
+      "sha256": "2b4eac49c102ee4b4fd3e502f3d128ac052c5ed3a0e974802d2fe6f0943d587d",
+      "chars": 546
+    },
+    {
+      "path": "tests/Phase4VChecks/Phase4VChecks.csproj",
+      "bytes": 329,
+      "sha256": "55431655d3df6b83ffe0abc27d65af787bbca5f6a6bd0ff83ad0c65e94bf6f10",
+      "chars": 329
+    },
+    {
+      "path": "tests/Phase4VChecks/Program.cs",
+      "bytes": 11984,
+      "sha256": "23aca9ea63e959a4d9924e4b26cd23810e584f22781600e869fc7cf3fc998358",
+      "chars": 11984
+    }
+  ]
+}

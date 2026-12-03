@@ -9,21 +9,27 @@ static void Check(bool condition, string message) { if (!condition) throw new Ex
 var date = DateTime.UtcNow.ToString("yyyy-MM-dd");
 var info = """{"status":200,"data":[{"stock_id":"2330","stock_name":"台積電","date":"2026-01-01","type":"twse"}]}""";
 var prices = $$"""{"status":200,"data":[{"stock_id":"2330","date":"{{date}}","close":110,"spread":10,"open":101,"max":112,"min":100,"Trading_Volume":123456},{"stock_id":"2330","date":"2000-01-01","close":1,"spread":0}]}""";
-async Task<StockLookup> Run(string price, HttpStatusCode status = HttpStatusCode.OK, bool failFundamentals = false)
+async Task<StockLookup> Run(string price, HttpStatusCode status = HttpStatusCode.OK, bool failFundamentals = false, bool guest = false, bool synthetic = false)
 {
     using var memory = new MemoryCache(new MemoryCacheOptions());
     var handler = new FakeHandler(info, price, status, failFundamentals);
-    var config = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string,string?> { ["FinMind:Token"]="test-token" }).Build();
+    var config = new ConfigurationBuilder().AddInMemoryCollection(new Dictionary<string,string?> { ["FinMind:Token"]="test-token", ["LocalGuest:Validated"]=guest.ToString(), ["LocalGuest:SyntheticMarketData"]=synthetic.ToString() }).Build();
     using var client = new HttpClient(handler) { BaseAddress = new Uri("https://example.test/") };
     var service = new FinMindStockService(client, memory, config, NullLogger<FinMindStockService>.Instance);
     var result = await service.GetQuoteAsync("2330", default);
     var countBeforeCache = handler.Count;
     await service.GetQuoteAsync("2330", default);
     Check(handler.Count == countBeforeCache, "Result should be cached");
-    Check(handler.Authorized, "Bearer token must be attached");
+    if (guest && synthetic) Check(handler.Count == 0, "Explicit synthetic guest must not request provider data");
+    else Check(handler.Authorized, "Normal and guest quotes must use provider transport");
     return result;
 }
 var quote = (await Run(prices)).Quote!;
+var guestQuote = (await Run(prices, guest: true)).Quote!;
+Check(guestQuote.Name == quote.Name && guestQuote.CurrentPrice == quote.CurrentPrice, "Guest login preserves normal provider stock name and quote");
+Check((await Run("{}", HttpStatusCode.TooManyRequests, guest: true)).Quote == null, "Guest provider failure must not silently fall back to synthetic data");
+await Run(prices, guest: true, synthetic: true);
+Check((await Run(prices, synthetic: true)).Quote!.Name == quote.Name, "Synthetic flag alone cannot replace normal data outside validated guest host");
 Check(quote.CurrentPrice == 110 && quote.ChangePercent == 10, "Use latest date and spread-derived previous close");
 Check(quote.Name == "台積電" && quote.Volume == 123456 && quote.OpenPrice == 101, "Map name, shares and prices");
 Check((await Run(prices.Replace("\"spread\":10", "\"spread\":110"))).Quote!.ChangePercent == null, "Avoid zero division");
