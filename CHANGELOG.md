@@ -1,3 +1,7 @@
+# 3.3.5 — Phase 4W（2026-12-07）
+
+新增模型權重搜尋、投資組合回測與成本會計、四折 Walk-forward、Train 參數擬合、多目標與 Pareto 評估、門檻及市場環境研究，以及凍結後單次 OOS 演練。管理員八頁籤工作台使用唯讀 API；運算位於 Domain/Application。保存 93 筆既有校準阻擋診斷，Candidate-v1 與正式 Legacy 規則維持原樣。本機固定 localhost:5214，335 資料庫與 Cookie 隔離，一般訪客正常顯示股票資訊。真實研究與 OOS 尚未執行、CandidatePrimary 未升級、Phase5 維持鎖定。實際證據與限制見 docs/phase4w。
+
 # 3.3.3 — Phase 4U（2026-12-03）
 
 新增共用 Candidate 計分、Swing/Radar 比較、排名與研究結果唯讀 API，以及管理員研究畫面。合成資料驗證涵蓋 19 特徵與六構面；正式網站保留既有登入及研究權限，本機合成資料與訪客入口不隨部署啟用。真實 Baseline/OOS 尚未執行，CandidatePrimary 未升級。部署改用 API 主程式並綁定同 SHA CI。實作及限制見 docs/phase4u。

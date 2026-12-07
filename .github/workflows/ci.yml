@@ -216,6 +216,7 @@ jobs:
           dotnet build src/WorkJournal.Evidence.Cli -c Release 2>&1 | tee evidence/v3-cli.log
           dotnet run --project tests/Phase4UChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4u.log
           dotnet run --project tests/Phase4VChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4v.log
+          dotnet run --project tests/Phase4WChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4w.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:

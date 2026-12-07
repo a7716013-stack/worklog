@@ -4,5 +4,6 @@
     <ProjectReference Include="../../src/WorkJournal.Api/WorkJournal.Api.csproj" />
     <PackageReference Include="Microsoft.AspNetCore.TestHost" Version="10.0.12" />
     <Compile Include="../PaperTradingChecks/TestDatabase.cs" Link="TestDatabase.cs" />
+    <Compile Include="../Phase4WChecks/Scenario.cs" Link="Phase4WScenario.cs" />
   </ItemGroup>
 </Project>

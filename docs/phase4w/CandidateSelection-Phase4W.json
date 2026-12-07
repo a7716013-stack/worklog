@@ -1,0 +1,24 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "RealDecision": "INSUFFICIENT",
+  "SyntheticRehearsal": {
+    "Id": "selection-4F4F73FD5C0A3D53243D2C55",
+    "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+    "EvidenceClass": "Synthetic",
+    "CandidateId": "F4/weight-F1260E810AA8F1ACA995FD1F",
+    "Decision": "SYNTHETIC_REHEARSAL",
+    "DevelopmentDigest": "4F4F73FD5C0A3D53243D2C55D266E3EDD8EFAC62B02CB7A98D3180250D80E49C",
+    "RegistryDigest": "2BD02D5BA33937A25F5ED466619EA3F30A78DBEB734053182FF5F86ABA757BC2",
+    "SelectedAt": "2021-03-11T00:00:00+00:00",
+    "Rationale": "Synthetic rehearsal only: highest preregistered development quality; no real selection eligibility",
+    "Digest": "798E58223D94D9094F6CF5F664C0C0C93FCA28308D94C85DDFCC46C95DDEEFD2"
+  },
+  "NoOosSelection": true
+}

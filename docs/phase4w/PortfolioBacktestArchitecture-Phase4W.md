@@ -1,0 +1,5 @@
+# Research portfolio execution
+
+Domain ResearchPortfolio owns an isolated in-memory ledger. Signals available at close schedule next-session-open orders. Sells precede buys; price tick/slippage, commissions, minimum fee, taxes, volume participation, lots, partial fills, available cash and order exposure caps apply. Suspensions, daily limits, zero volume, missing open and delisting remain unfilled; partial exits retry. Missing marks make equity null. Corporate actions require raw basis and prior-known evidence; splits and cash dividends are accounted once. No writes to production orders or user databases. See PortfolioAccountingVerification for exact limitations.
+
+SCORE_TOP_N, SCORE_THRESHOLD, SCORE_REBALANCE and externally verified SCORE_SWING_FILTER use shared execution. Rebalance supports session, weekly, biweekly and monthly membership schedules. Retained positions are held rather than resized, so this is membership rebalancing. Real-source metadata/action adapter remains externally gated.

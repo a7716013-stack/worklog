@@ -1,0 +1,1057 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "SourceBaseline": "39f7df71f77ff2818484c386245fc7046f157264",
+  "CalibrationCount": 1178,
+  "Fitted": 1085,
+  "Blocked": 93,
+  "BlockedRecords": [
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "5E9B48CD126F43EC30C2F94669B610167B60A1579756A17A4B8C64077C4B979C"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "InverseLinear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "240D98E54FBD54CEE528660FBCD0C80E50D62A26854E66022379BC9FB8A31820"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "HistoricalPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "81318F0CEB54E877A149C433C910DF7C4467D4A3248BDBA56C9402ACB0F76798"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "FAEACB644465DE24D810C8F02FCB141A1D68EDA3E089769F10CB36968D9430D2"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Piecewise",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "3261E60B14DFDB1B7E6AC479C982FC6FAFFF767EE9D4552592624BDAA5A6D881"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "5BE9C22D39C7416DDC1B7A800378D994CD087E5092567DA6AD21C41AA186330C"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "ZScoreToCDF",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "81EEB555D66F7BEACD4F765CD5A01D96D49E2123956B1262A7EA791C7BABE189"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "184C01AFDFD0976A6D894699E94C0DA4C8E0AAB142555BB97DC4DF3C2F54BC6F"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "2132795B65F17CCFBFEF485FA9B4E206C6D49DE00C4CA9287125E41DF674C84B"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "DFE653872345DD9CA3E435E4E938A6B4FDD7D04ADEBE94990102AA5D872706CF"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "1A465BC0DE49016BB92272CBA731314B07C69008A73B50B07EB8AD28F5E27CBF"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "D415E71BCFB5241FF5029FC6085B459E3D84F1ADB356DC1FB1AD408A57E78D65"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F1",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 149,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "162A94A36D895487304540CF64EDC371DC8E2D66484BFB6D425871C176DC3181"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "6D24591D023EE170CAF39FCE8188A9C0B3E0A999264C4C29BE62FFED1FF4855D"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "84D540C548A59C55E6120416E321E1EE3D2BA9068748D3D10967EFB8D6AA63AD"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "EDD4AA6B19C6872E5EA57E8636325FC9A149F670408B0FAB504DBB5F057F4C92"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "81A4078E86144F949705116377C2FB752BFFE7A60E0A9BB31D97D38EC4D0C82C"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "E2C13D01B98F174EE4096A5C1CBFE8464C7FA5C8BE6DB4F249C490A2C00EE89D"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "99C51140D84495E36B4B901E4C1D453CED443B99D05F80F5611B9E120000AE3D"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "DA4ED199C760C30B048E830CB4A86D968C52367345E4F1716C3427BF15EE7320"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "1CD5BF5BA59A829D58E3EF5843B366CAED12E07034565174C01AFD5E4DBA4EB7"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "62458D49F72523C545C8A9B28F4EA514A514B0A6D57484D0E3643335460C1B37"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "8898E1D1C31FC69A5DF5B5CBAD0866BB540B5852D23A6B80365A6593193136FF"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "B6A1AE24AC23D2710075E0C9D4223A3FF17D9FB53ABD1ECCC4D57BEAFF2DD7BB"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "64E2EF712BE5FFAB796E9AB20077A25B233DE2B7B6E8416B73AFEA47FEF28BCE"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "70B901D60281C352A911E310BA6688A442ECDE37ECF231F51FCDE9353B9453B6"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "3F8CD61AD6F117A15D5FA1D26D262994F551D4A0452A9B872318C96005A2B684"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "2171C1FBD161BED69A36DC9B611AE4CBC7066A49601EBF6DD45C348FA3AC5E55"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "FA384D6C3149E00553CFCC12C0901A25E367DD7601C42059F65A8C9F277FA654"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "4DC2F682AAE5A60D62B847625A7E0560DA9D03D49971971D5FBF1BFF1EDA959A"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "7AB376B4AABFD73CD12E49EAF451A7FC0EA69F5EC92CC78C0E2024F861B0FB1B"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F1",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "36578FF29EF7330FBD53FC6136119D30BC731FB205698B31A207F90CCE68729E"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "D0BDF1179DFAEB38435DD406E0087AF93D9DF363290B0FB18E1AB2BEA432E679"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "029DF55A56FCB1D62E9A13AF0642CA01155E5EC157632C72D2030036963A1220"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "InverseLinear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "4FC1B0DE115CA026546512018089578011D11466C4B4CF4948177934D68B3391"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "InverseLinear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "B0F38B618D8BBCF93120F4103FA0FD47580BA32F8091AC7F976F6039ED31C261"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "HistoricalPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "3D0B5C7CAE31A810D71D1CEC41DF2B27BC0AD8CC95DBF2AB41F34194992C46A2"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "HistoricalPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "979FA706C77EEA51B3E5CC9FEC18567471E36EDE1818015F0659D4E6E8CFE59E"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "1D883FB0546D33E0BC038D55BC86F3E6C0A524D3756654774D16336E6F3EB7DB"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 128,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "F78F3CF0E99B99003C7C590A31879E477532AA6C862701867407CF1B5673E7F4"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Piecewise",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "88A0231259C3F41D3191ACBFC04B4A82E41E29926799E3631981A96862FCCBFB"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Piecewise",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "3990BBEA16C765104AF92733E9190C6BB3DE2854EF68D99000CA9B1740C1F4F9"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "A5B599D423197E22339E322EC47BE6FDCCA600A92D4D4CCDF271B86416C1EDBE"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "2B47DBED0708E8377E96066EC22A6D051A7F19341BF5B3BDA54D45458D6BB5BA"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "ZScoreToCDF",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "6DCE6D432956FF902739D8643D00D82A96A7223D843AEE6BBDCEA1F774DA529E"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "ZScoreToCDF",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "0747E38956CD2D4DFA789FE66833A05AB14E3F6EB1E67A9FE7762FF92111B1F7"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "91B5888971314CD962C6DF8E3BA383E163AC185536117246377B950B67F61012"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "CC7911140EC6DB9F0D7E00F21DCAD4FD60F6719F3B36C7792CF94E82DA18614F"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "D689FF0FAD835726CC7BE30A3280F43642A3F819BDF062EC550F0575ED0797EE"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "BE54713F4F24EBC9B67A9799B473C9D46F77F99CE3C730ACF352747ADE2305E3"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "BA00F8CC49870ECCE0262CDE7D3E8E90103CFD805860746B056034D3BDE96B40"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "E72928DC6350D78FA726EE729E4ED3766DA63FD95D0CFB7123CDE429A5E13903"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "WinsorizedPercentile",
+      "SampleCount": 288,
+      "UniqueCount": 114,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "7E96958A67B21B64A5F5AEA6046AB2B541E666BF93F5C3A158D48E2FA31E438C"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "D7C173A1E3943E5FC53B20606BC78145AB360F6473847EA2D073AF97DE867094"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Peak/Hump",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "C0F81627B9415559CF7009A94F7A0871A02F760A136DCE7D6211203915A3D2C6"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "24C234190714EEC7DE0BCF56C3F6BF8975A899BDABF2576876182C8B770F2EBD"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "4900D8C99674202FB753496B9B3426AE7A5731498D8DFCA1027E19A8740AA4B1"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "44CF1003265D2386F16CAB9F273CF6F03CCE6C08CD8EF8708D41CFA1BEBACC17"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "0E83EB51AB8268C88606D6C83208D4F942A6FA1DA2572141ECEDF388C8FA7200"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "97B28446A28E7FBE18CBCDECAD2056B8F564FC3FA38A7BA7819000F6987A933A"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "6FFF9C6DD3B6838CE7ABA4C99B374DD762B82A82D43DBDF553ADC0EC7DF4FAB2"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "A74012A42F50CD736384E9D1400442D97C93F476457FC0567E7EC4464C67367A"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "4CC1A69B284077DB0060E225FE69D64F75A663EE41AF69E218CE5E928DCEC4A1"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "61AD74EEE40323663ED0B33816C56B1705FBB106848EB761B17A31C42EB09FE6"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "77E6791AFAA21EBD5CACB0D13D6559D42C24AF169467B2EDE093CC08DF5D7EB5"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "46DE29C1FB9618635A6A8DBDD5D66C8E05CA9B62054494B54ACD5E8100DF61DA"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "4D2BB7442DCB3F01C14CC07588DB36810EBEA2EEECFC39ACF6D815FBD2705631"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "F4527D06C68CFADE87D84355A914F7EB02514F1D79C9CD1CBF9E42E84A9D910D"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "D5C950E2919E0CA2154EBA0AC015D5B32205B5713859411187F3F9F1F2FDA1EB"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "4B4B2A40DAD8F512F5D762FFBDF870F3C8CE07F5912652ED838E98B5F92053B8"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "F394C80EAEBC9D47320A2D1E8D9D8BBA75ED8EDDBF369E8682D3AF8B85A64642"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "6D2D171BAB4AC8FFB1F69E6611127CCC4A9525E68DA8A027F258D12428A912FA"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "A3DACC2A7D77ABB75304EC7BD15D6FFAEEB262135B62BFA53CCEDA244E56D132"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "34A46855933C7E33A7B966CD8031DE8C2BD267DD5F571FEC0D88E2754DC97360"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "7088C13F91F101AE29AE9A1D677B888E7B1F63DA26DE578FF7EBDE1681EFA33D"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "04A1EBAFE6EB20486B5179CBBEE4BC21B9B736A3F3DE19F0A4D54EDF4E9F116D"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "89EFD7896FFC76B923B9C5A15D0697D042BC5746EF96F93E803689F84EC3A93E"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "F67108D4ED0F281ED2A787960FA7DAD3E0E5B420F6E39C6EC66376EEE6B29931"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "9A0414094F38A2B0C060204912BE2ECED2B51E88A65A6A6B3A8AB35BD7869F34"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "56F1A0B9504AF73EEBA9BB249C4A78B647474988D2AD7927D6A7DE7AD6A16711"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "96906F68E7CD4AFFC315C03367234D220F8EA808F4DBC9EFA38F6CE9910B1BE4"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "464C69E063EC2537108D6B8D2E0FAC99A641EE14F0761E9F93EA020C51FAAF36"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "47BD2F33B5D9532CBA3E171EA481B6C680110CC49AE648EFF4CF73AEA4544931"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "BB8E9A3D05AF12F2D842F165744BC76B12AA31A8C4107B6D4345A8C5ED4D2307"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "7D7134B686D9019A6F36C4B1AF9EC4E1E744264F7D5FC0DCB4610395D9F9AAA6"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "B1FDF5D83F5B0017E28847A47AB094A07BAD0AE0E5069ABC300BF8EA7A718DB6"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "6EDA2EA9B6B92F481DD1EC31493C5629C07D2676D2AC007AF4A8F9DE9E07D716"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "76DF928C596BF4D8E4150CDE5029B52F645A6380D6F15D1186AD71AB51B9A7D6"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "478FEE53343CBBE51935BDDB6C09A2E6C9C9B20EA7BDCF41C2F8CD79FE64E927"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "C43339EB60DEAE05EC70771F6CFC6926221389EF180A11BCBB6D4778F4E14429"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "B580FA98BA093220E4B57AF0D8E479F1D44F949C5E20124EA8890021EBF14A8D"
+    },
+    {
+      "FeatureCode": "Institutional.Persistence",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 1,
+      "BlockingReason": [
+        "CONSTANT_TRAIN_DISTRIBUTION"
+      ],
+      "InputDigest": "A264DF7C7285BE3CA668A3B9DBD7A4788AD1F7E94E88AC567447DB5934D2912C"
+    },
+    {
+      "FeatureCode": "Risk.Drawdown",
+      "FoldId": "F2",
+      "Method": "Linear",
+      "SampleCount": 288,
+      "UniqueCount": 142,
+      "BlockingReason": [
+        "DEGENERATE_FITTED_ANCHORS"
+      ],
+      "InputDigest": "5B8261323F3374EC28BC1F623F341047D1A9C2D1498BD2C18A30620EE065D08F"
+    }
+  ],
+  "ReasonCounts": {
+    "CONSTANT_TRAIN_DISTRIBUTION": 62,
+    "DEGENERATE_FITTED_ANCHORS": 31
+  },
+  "Classification": {
+    "ConstantDistribution": "CONSTANT_TRAIN_DISTRIBUTION",
+    "ZeroVariance": "CONSTANT_TRAIN_DISTRIBUTION",
+    "InsufficientSamples": "INSUFFICIENT_TRAIN_SAMPLES",
+    "InsufficientUniqueValues": "INSUFFICIENT_UNIQUE_VALUES",
+    "DegenerateQuantiles": "DEGENERATE_FITTED_BOUNDS",
+    "MissingFeature": "MISSING_FEATURE",
+    "InvalidRange": "INVALID_RANGE",
+    "PitViolation": "PIT_VIOLATION",
+    "UnapprovedDataset": "UNAPPROVED_DATASET",
+    "InvalidParameters": "INVALID_PARAMETERS"
+  },
+  "RootCause": "Institutional.Persistence and Risk.Drawdown have constant/degenerate training populations in the archived 4V synthetic fixture. Their blocked normalization parameters prevent strict full-component coverage. No missing values or weights were filled. The old archive remains immutable.",
+  "IndependentResearchChange": "ResearchComponentTrainQuantileLinear-v1 fits six original Candidate-v1 component outputs using separate Train 5/95 quantiles. New OHLCV/flow fixture has varying distributions; this is not a repair or real-world validation of the archived 4V result."
+}

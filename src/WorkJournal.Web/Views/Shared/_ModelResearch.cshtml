@@ -1,0 +1,12 @@
+@if(User.IsInRole("Administrator")) {
+<section class="panel mt-3" data-model-research>
+<h2>模型權重與獨立驗證研究 · Phase 4W</h2>
+<p>合成研究結果用於驗證程式與流程，不代表真實市場績效。正式模型與推薦規則維持原設定。</p>
+<label>研究紀錄 <select class="form-select" data-model-run aria-label="研究紀錄"></select></label>
+<div class="d-flex flex-wrap gap-2 mt-3" role="tablist" aria-label="模型研究工作台">
+@foreach(var tab in new[]{("overview","研究總覽"),("weights","權重最佳化"),("backtests","完整模型回測"),("folds","Walk-forward"),("regimes","市場環境分析"),("thresholds","推薦與波段門檻研究"),("comparison","模型比較"),("oos","Independent OOS")}) {
+<button type="button" class="btn btn-light" role="tab" aria-selected="false" data-model-tab="@tab.Item1">@tab.Item2</button>
+}
+</div><p data-model-status aria-live="polite">正在讀取研究紀錄。</p><div data-model-content role="tabpanel" style="overflow-wrap:anywhere"></div>
+</section><script src="~/js/model-research.js" asp-append-version="true" defer></script>
+}

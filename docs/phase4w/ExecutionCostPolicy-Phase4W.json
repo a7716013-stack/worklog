@@ -1,0 +1,42 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "Policy": {
+    "Version": "AssumedStockCosts-v1",
+    "From": "2018-01-01",
+    "To": "2021-09-03",
+    "InstrumentType": "Stock",
+    "BuyCommission": 0.001425,
+    "SellCommission": 0.001425,
+    "MinimumCommission": 20,
+    "SellTransactionTax": 0.003,
+    "Slippage": 0.001,
+    "ParticipationRate": 0.01,
+    "LotSize": 1000,
+    "PriceTick": 0.05,
+    "PartialFill": true,
+    "EvidenceClass": "ResearchAssumption",
+    "Digest": "603E84A9D3D172C596F5ED0DCD00FE45CF447D6A68D79BFFDF8D0FB1BE73EA60"
+  },
+  "Strategy": {
+    "Version": "EqualWeight-v1",
+    "Strategy": "SCORE_REBALANCE",
+    "TopN": 10,
+    "HoldingSessions": 20,
+    "RebalanceSessions": 5,
+    "Threshold": 70,
+    "TopPercentile": null,
+    "MinimumRiskQuality": null,
+    "InitialCapital": 1000000,
+    "MaxPositionWeight": 0.2,
+    "MaxGrossExposure": 1,
+    "RebalanceMode": "Sessions"
+  },
+  "Authority": "ResearchAssumption; not claimed as universal current brokerage or tax rule"
+}

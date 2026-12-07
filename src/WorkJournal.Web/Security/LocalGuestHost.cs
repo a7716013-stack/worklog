@@ -11,7 +11,7 @@ public static class LocalGuestHost
     public static bool Enabled(IConfiguration config) => config.GetValue<bool>("LocalGuest:Validated");
     public static bool SyntheticMarketData(IConfiguration config) => Enabled(config) && config.GetValue<bool>("LocalGuest:SyntheticMarketData");
     public static bool ResearchPreview(IConfiguration config) => Enabled(config) && config.GetValue<bool>("LocalGuest:ResearchPreview") &&
-        new SqlConnectionStringBuilder(config.GetConnectionString("JournalDatabase")).InitialCatalog is "WorkJournal_LocalGuest_333" or "WorkJournal_LocalGuest_334";
+        new SqlConnectionStringBuilder(config.GetConnectionString("JournalDatabase")).InitialCatalog is "WorkJournal_LocalGuest_333" or "WorkJournal_LocalGuest_334" or "WorkJournal_LocalGuest_335";
     public static bool IsLoopback(HttpContext context) =>
         context.Connection.RemoteIpAddress is {} remote && IPAddress.IsLoopback(remote) &&
         context.Connection.LocalIpAddress is {} local && IPAddress.IsLoopback(local) &&
@@ -21,7 +21,7 @@ public static class LocalGuestHost
         builder.Configuration["LocalGuest:Validated"]="false";
         if (!builder.Configuration.GetValue<bool>("LocalGuest:Enabled")) return;
         var sql = new SqlConnectionStringBuilder(builder.Configuration.GetConnectionString("JournalDatabase"));
-        if (!builder.Environment.IsDevelopment() || sql.InitialCatalog is not ("WorkJournal_LocalGuest_331" or "WorkJournal_LocalGuest_332" or "WorkJournal_LocalGuest_333" or "WorkJournal_LocalGuest_334") ||
+        if (!builder.Environment.IsDevelopment() || sql.InitialCatalog is not ("WorkJournal_LocalGuest_331" or "WorkJournal_LocalGuest_332" or "WorkJournal_LocalGuest_333" or "WorkJournal_LocalGuest_334" or "WorkJournal_LocalGuest_335") ||
             sql.DataSource is not (@".\SQLEXPRESS" or @"localhost\SQLEXPRESS") || !sql.IntegratedSecurity)
             throw new InvalidOperationException("Local guest requires Development and an explicitly allowed isolated local guest database.");
         builder.Configuration["LocalGuest:Validated"]="true";
@@ -34,7 +34,7 @@ public static class LocalGuestHost
     {
         if (!Enabled(builder.Configuration)) return;
         var database = new SqlConnectionStringBuilder(builder.Configuration.GetConnectionString("JournalDatabase")).InitialCatalog;
-        var cookie = database switch { "WorkJournal_LocalGuest_334" => "WorkJournal.LocalGuest.334", "WorkJournal_LocalGuest_333" => "WorkJournal.LocalGuest.333", "WorkJournal_LocalGuest_332" => "WorkJournal.LocalGuest.332", _ => "WorkJournal.LocalGuest.331" };
+        var cookie = database switch { "WorkJournal_LocalGuest_335" => "WorkJournal.LocalGuest.335", "WorkJournal_LocalGuest_334" => "WorkJournal.LocalGuest.334", "WorkJournal_LocalGuest_333" => "WorkJournal.LocalGuest.333", "WorkJournal_LocalGuest_332" => "WorkJournal.LocalGuest.332", _ => "WorkJournal.LocalGuest.331" };
         builder.Services.AddDataProtection().SetApplicationName(cookie);
         builder.Services.ConfigureApplicationCookie(o => { o.Cookie.Name=cookie; o.Cookie.SecurePolicy=CookieSecurePolicy.SameAsRequest; });
         if (SyntheticMarketData(builder.Configuration))

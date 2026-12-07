@@ -1,0 +1,986 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "Partitions": {
+    "Folds": [
+      {
+        "Id": "F1",
+        "Train": {
+          "Start": "2018-12-17",
+          "End": "2019-12-03"
+        },
+        "InnerFit": {
+          "Start": "2018-12-17",
+          "End": "2019-08-08"
+        },
+        "InnerValidation": {
+          "Start": "2019-09-06",
+          "End": "2019-12-03"
+        },
+        "Validation": {
+          "Start": "2020-01-01",
+          "End": "2020-03-27"
+        }
+      },
+      {
+        "Id": "F2",
+        "Train": {
+          "Start": "2019-03-14",
+          "End": "2020-02-28"
+        },
+        "InnerFit": {
+          "Start": "2019-03-14",
+          "End": "2019-11-05"
+        },
+        "InnerValidation": {
+          "Start": "2019-12-04",
+          "End": "2020-02-28"
+        },
+        "Validation": {
+          "Start": "2020-03-30",
+          "End": "2020-06-24"
+        }
+      },
+      {
+        "Id": "F3",
+        "Train": {
+          "Start": "2019-06-11",
+          "End": "2020-05-27"
+        },
+        "InnerFit": {
+          "Start": "2019-06-11",
+          "End": "2020-01-31"
+        },
+        "InnerValidation": {
+          "Start": "2020-03-02",
+          "End": "2020-05-27"
+        },
+        "Validation": {
+          "Start": "2020-06-25",
+          "End": "2020-09-21"
+        }
+      },
+      {
+        "Id": "F4",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "InnerFit": {
+          "Start": "2019-09-06",
+          "End": "2020-04-29"
+        },
+        "InnerValidation": {
+          "Start": "2020-05-28",
+          "End": "2020-08-24"
+        },
+        "Validation": {
+          "Start": "2020-09-22",
+          "End": "2020-12-17"
+        }
+      }
+    ],
+    "IndependentOos": {
+      "Start": "2021-03-12",
+      "End": "2021-09-03"
+    },
+    "Status": "READY",
+    "Reasons": []
+  },
+  "Folds": [
+    {
+      "Fold": {
+        "Id": "F1",
+        "Train": {
+          "Start": "2018-12-17",
+          "End": "2019-12-03"
+        },
+        "InnerFit": {
+          "Start": "2018-12-17",
+          "End": "2019-08-08"
+        },
+        "InnerValidation": {
+          "Start": "2019-09-06",
+          "End": "2019-12-03"
+        },
+        "Validation": {
+          "Start": "2020-01-01",
+          "End": "2020-03-27"
+        }
+      },
+      "TrainDigest": "CE13B53BEA72724DE7B7537D96D52CC93739ED168E4321C2E3705250A7A0639F",
+      "SelectedByInnerTrain": "weight-953EBCEAAC790DCE22735E0E",
+      "InnerParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.299029182011959,
+          "Upper": 0.7248600545747051,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "3A6EAC040E59EE14E8AFB5D3C8E127BEB63685A9E30D9088A5B39E64EB9AFE90"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.15270258998369912,
+          "Upper": 0.7905242174631983,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "259C8F939E3BA4074B6E5DE67CD8CA4E3F4B8AEB886784F454373D68A61A3FC7"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.4434241924772075,
+          "Upper": 0.49778463126769135,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "E7DFFE0F5B825FB5D5C535674D64F13AC01E1A743F397D89021825715C5E058E"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 345,
+          "Lower": 0.15,
+          "Upper": 0.8333333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "63A82115D0A1DAC40791C35CA93172EDCFD8268D4EA0E536F7CC442DE223B9CB"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "EE8ECF727AE477EA993B1613FF6D3387D20ED78A8BC9DC1BEDC80988133C91F3"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-08-08"
+          },
+          "AsOf": "2019-08-08T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 272,
+          "Lower": 0.14166666666666666,
+          "Upper": 0.7916666666666666,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "CE0E1024B5756E0FA5FE8A4B3F73A4DDA0658F5A4A66BAD2C9A4540869FD4BA0"
+        }
+      ],
+      "FinalParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.2989417332025274,
+          "Upper": 0.7231896374278933,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "8F295EB0D741FA2F4B124A10FC723B298B0AC1209E70C0CDE9A06919D5CAAAEF"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.15031834642347064,
+          "Upper": 0.7855634463000385,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "6B73EFFAA92661AE035F3BBC812BFAC36D493F7CADE3D857E7A6BCC54655546D"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.4415897438530231,
+          "Upper": 0.4974488286264749,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "E5CA736FA0145DC9DA9B47AAF893BA376EF48B1B9C65CA83BC647ACCEA5B8257"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 388,
+          "Lower": 0.16666666666666666,
+          "Upper": 0.8333333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "FF72EEE13F65F3492F9BDB30FBBF36C252015FBB8142F008781792AA66B98B9D"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "D43B1F5BC067DB5D59393E37616B9B2F7E212D92E12E29ECC00420931A3C9F4B"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2018-12-17",
+            "End": "2019-12-03"
+          },
+          "AsOf": "2019-12-03T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 276,
+          "Lower": 0.14166666666666666,
+          "Upper": 0.7833333333333333,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "0222010C39E03513FF48DA7CEC85CB1ADE22FCA20F0A41AF400D1A7985AE1A96"
+        }
+      ]
+    },
+    {
+      "Fold": {
+        "Id": "F2",
+        "Train": {
+          "Start": "2019-03-14",
+          "End": "2020-02-28"
+        },
+        "InnerFit": {
+          "Start": "2019-03-14",
+          "End": "2019-11-05"
+        },
+        "InnerValidation": {
+          "Start": "2019-12-04",
+          "End": "2020-02-28"
+        },
+        "Validation": {
+          "Start": "2020-03-30",
+          "End": "2020-06-24"
+        }
+      },
+      "TrainDigest": "810DE5C824B01B73416E8DD5A27F9D3655E22A2873EA1AF83EFD9EBD633A8EAA",
+      "SelectedByInnerTrain": "weight-5EE002F10E0FA1560B1886D3",
+      "InnerParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.2969104935768012,
+          "Upper": 0.7229386612853267,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "13CAABB3DFDDA85CD948AE71AD2CDE3109462347FFA0D7A2912DAF23BF0C6EF4"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.1503583643201723,
+          "Upper": 0.7802637049580492,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "662E8A412B1E0CA2C813E712FFB3B318C44A7E8C57F3DF18D998E38A29DCEAA0"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.4424119420550732,
+          "Upper": 0.4973220320117114,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "4AA8FCEDF890EBA5E537105454DC05B34A3867B8753728AB351E19630892688C"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 348,
+          "Lower": 0.16666666666666666,
+          "Upper": 0.825,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "3BB48D795B47C21E527DE18131959F4E61202FB74FC05D33F8A6AB37AEFFD451"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "DB4D2BFB810B338FA9C86003B1367CD03421DE0A26D4B89EBD75BED4475B10C3"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2019-11-05"
+          },
+          "AsOf": "2019-11-05T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 261,
+          "Lower": 0.15,
+          "Upper": 0.7833333333333333,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "EF3EC8D2CEB50D92831A6B1A940AD6CC9E0052ACE3CC9267DD8DBD4FC82D9C01"
+        }
+      ],
+      "FinalParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.2969404870918401,
+          "Upper": 0.7212811842147033,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "276595D06AA4651AAEECA54B5D24242FAF003F2EE737578E733087458871A88E"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.15459215048599576,
+          "Upper": 0.7919518329423677,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "8DDA13E5924412CB3A564F97406A727EC1FDF7363A52B21F9B814D167089DFAA"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.4430933028433817,
+          "Upper": 0.49755371482806016,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "5FBC9B088361A2CCA333FC0940C93DA028B386FE4D8100B8E82758EEAA342614"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 377,
+          "Lower": 0.16666666666666666,
+          "Upper": 0.8333333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "743F27634D410686BD78251C67EB1D8FD2C630CEF5EB2C8D46386CE978411BA7"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "68F85B9B55764C5B4EF96CC8BDEC7DE9AB1D3288B48CE895396BC03F72985678"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-03-14",
+            "End": "2020-02-28"
+          },
+          "AsOf": "2020-02-28T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 277,
+          "Lower": 0.15125,
+          "Upper": 0.7833333333333333,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "2877872A08417EA514FA13562EDFEA887C734DCB065666B9262B3284F33B08BE"
+        }
+      ]
+    },
+    {
+      "Fold": {
+        "Id": "F3",
+        "Train": {
+          "Start": "2019-06-11",
+          "End": "2020-05-27"
+        },
+        "InnerFit": {
+          "Start": "2019-06-11",
+          "End": "2020-01-31"
+        },
+        "InnerValidation": {
+          "Start": "2020-03-02",
+          "End": "2020-05-27"
+        },
+        "Validation": {
+          "Start": "2020-06-25",
+          "End": "2020-09-21"
+        }
+      },
+      "TrainDigest": "A9F1534A26D6B7FCE3417E28204B95C78ED93448E57AACEF2F6EF0ED5C8A58A9",
+      "SelectedByInnerTrain": "weight-953EBCEAAC790DCE22735E0E",
+      "InnerParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.2931068857014405,
+          "Upper": 0.7224198007623075,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "66FAAD71B3CCD599FB148208E9E83637B5C0C74172F6ABCA0C30EFE3764316FF"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.1435905182059674,
+          "Upper": 0.7853738910086903,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "DAA9A65F244CA502FE0C4ECD0D43198BBC3D456D43A5609595CE3E02EBBB21C5"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.4404483880705278,
+          "Upper": 0.4971591510254475,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "50D7D63C56C31EB20E5744E1F8331D39298883EC554469FD6B0CC92AAB9230A8"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 351,
+          "Lower": 0.175,
+          "Upper": 0.8416666666666667,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "11599D46876A65937F87247CC27F0F1987B7638A5CD9B94E1D65197B99808A4F"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "4361BE197EC760C4BD9F372329BBC2BE761038AEC2F4BAB29785F03973FBDFC0"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-01-31"
+          },
+          "AsOf": "2020-01-31T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 260,
+          "Lower": 0.15,
+          "Upper": 0.7958333333333333,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "251BA45C24EF2CAB1610415EE176B0535FD0F7FA830B3489DA233C61DC458CEC"
+        }
+      ],
+      "FinalParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.29783061844966396,
+          "Upper": 0.7212811842147033,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "8C06890E7950654425DF88CECBC1606B47471AD3AB76010FEB6D9D1930B7886F"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.15483526670702147,
+          "Upper": 0.7887522011030738,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "6C2A450C864C02929A2976031559808CF9AD801F520710D4B97822FC738E4B3D"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.4433864827421791,
+          "Upper": 0.4975213627380809,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "E32D7E595951947DD05D1ABCB2880C717D5BEF8D694404D32498A33FF970CF2A"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 389,
+          "Lower": 0.175,
+          "Upper": 0.8416666666666667,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "5DFF14B2232EDF8AD22319E44C67885CF5EE82FA856325C3AF29CD0B005F40FF"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "94B4163C7871A4532BFF36F68E218CDCEFCED053461815C1AB046D7B4511B6B6"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-06-11",
+            "End": "2020-05-27"
+          },
+          "AsOf": "2020-05-27T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 274,
+          "Lower": 0.15833333333333333,
+          "Upper": 0.7916666666666666,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "3267D473E4A0647DD3A585A0925353947055FD9CA7C9FA1F617AA7B6498DD61F"
+        }
+      ]
+    },
+    {
+      "Fold": {
+        "Id": "F4",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "InnerFit": {
+          "Start": "2019-09-06",
+          "End": "2020-04-29"
+        },
+        "InnerValidation": {
+          "Start": "2020-05-28",
+          "End": "2020-08-24"
+        },
+        "Validation": {
+          "Start": "2020-09-22",
+          "End": "2020-12-17"
+        }
+      },
+      "TrainDigest": "5E75B158273552EA14B65F3FAAF9C7669B5875A36FA80F66661533A5F6D674A1",
+      "SelectedByInnerTrain": "weight-1D871964E120370DA560F514",
+      "InnerParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.29681390443853656,
+          "Upper": 0.7184658104999313,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "FD7A3C5DFD28F8B3E9399F80CBA25A6843A57C1FCD23716EFD008F267BF04790"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.159862012158418,
+          "Upper": 0.7932530484972027,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "CAC6C3AC174004D33B7902E03E82402CDB2614CE5FFA5B3DDEE5723AB84862BB"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 2028,
+          "Lower": 0.44321039907525267,
+          "Upper": 0.49751420507513383,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "0C5EE48FB2673D6A3B6E39A6416DBD2E5A1CC3AAEAB1783D14DED6804182E178"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 337,
+          "Lower": 0.175,
+          "Upper": 0.8416666666666667,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "84F38437ABC70F655FC62E6864F97CAADE01F0C3625EE89BAFD9297BC3C2797B"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "8876EF882AAE5BEB7509951B1FF2F6CA155F31FF77912235DF4CE6738D8FFAB7"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-04-29"
+          },
+          "AsOf": "2020-04-29T23:59:59.9999999+00:00",
+          "Samples": 2028,
+          "UniqueValues": 257,
+          "Lower": 0.15,
+          "Upper": 0.7833333333333333,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "53A752964AF88D75F467863FCEB152B0F5261B594BACAA4278B6CC3213502578"
+        }
+      ],
+      "FinalParameters": [
+        {
+          "Component": "Trend",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.3022807089048757,
+          "Upper": 0.7198514751306806,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "6B2D8C22558290D203BA3A82399770937E2739AE0C522DAE92615EF7270BB03E"
+        },
+        {
+          "Component": "Momentum",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.1598370950276258,
+          "Upper": 0.7882613942033082,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "76D7CE2F1F2D7189CFE2414C32AE22BE7837E1065CB315FAA1D3BF7BC1B66CD0"
+        },
+        {
+          "Component": "VolumePrice",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 3024,
+          "Lower": 0.44397148291353444,
+          "Upper": 0.4975213627380809,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "6A27A9464E94B1E211BD30D45459FFEE9291FB4B4BCEA80531CABE3D67A4B661"
+        },
+        {
+          "Component": "Institutional",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 398,
+          "Lower": 0.16666666666666666,
+          "Upper": 0.8416666666666667,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "A337AA1A6463CCF4F2B0B550F16720B4B0FC9325E04B2FC6ED076E75127E174B"
+        },
+        {
+          "Component": "RelativeStrength",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 12,
+          "Lower": 0.041666666666666664,
+          "Upper": 0.9583333333333334,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "81E00179FDF5D08B5F10579C5CFC4179FD99D3EB90D1902E1BCF5F09C27CD4E4"
+        },
+        {
+          "Component": "RiskQuality",
+          "Train": {
+            "Start": "2019-09-06",
+            "End": "2020-08-24"
+          },
+          "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+          "Samples": 3024,
+          "UniqueValues": 279,
+          "Lower": 0.15833333333333333,
+          "Upper": 0.7916666666666666,
+          "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+          "Status": "FITTED",
+          "Reasons": [],
+          "Checksum": "1099A02D82090386074F64C3A3014D001C97093C4CF08B874CFF07D1B7E61F46"
+        }
+      ]
+    }
+  ],
+  "CandidateCounts": [
+    49,
+    49,
+    49,
+    49
+  ],
+  "ReplayReceipt": {
+    "exitCode": 0,
+    "at": "2026-12-07T14:01:08.759560+00:00",
+    "codeCommitSha": "0000000000000000000000000000000000000000",
+    "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+  }
+}

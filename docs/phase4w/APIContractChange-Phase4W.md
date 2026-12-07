@@ -1,0 +1,7 @@
+# Phase 4W API contract
+
+Administrator-only GET /api/v1/research/model-runs offers overview and paged runs; /{id}/diagnostics, weights, backtests, equity, trades, folds, regimes, thresholds, comparison use PageDto. /{id}/selection returns summary/Pareto/frozen selection/registry; /{id}/oos returns verified saved freeze/performance. Equity/trades accept optional candidateId. Page1..1000000, pageSize1..200. ReadPolicy and no-store apply. Existing ProblemDetails:400 VALIDATION_ERROR,401 AUTHENTICATION_REQUIRED,403 FORBIDDEN,404 RESOURCE_NOT_FOUND,429 RATE_LIMITED,503 DATA_NOT_READY. No raw local paths, source acquisition, approval or execution routes.
+
+Model identity binds source SHA, input/output digest, dataset/universe/benchmark, raw and independent formula versions, six fitted parameter checksums, weights, strategy, costs, selection and OOS reservation. Stored synthetic evidence only is exposed by this release. API reads verify byte hashes and never execute research. PerformanceReport.metrics uses NumericMetric additionalProperties; new ledger share quantities are int64. Prior DTOs are unchanged.
+
+/StockAnalysis/ModelResearch and Validation render eight tabs using this API; JavaScript only formats data and scales charts. CLI uses shared Application/Domain directly with cancellation and a30-minute timeout. No new Web numerical implementation. Existing Api->Web service dependency remains historical transitional architecture.

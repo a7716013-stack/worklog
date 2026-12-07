@@ -1,0 +1,260 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "CorePassed": 95,
+  "ApiSqlPassed": 816,
+  "ResearchBrowserPassed": 23,
+  "Suites": [
+    {
+      "Name": "phase4w-api.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T08:47:47.767230+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-AuthCalendarChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:09:22.223652+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-core.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T13:59:56.902074+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-FinMindChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:10.772386+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-fixture.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-06T14:50:38.128934+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-LegacySwing75Checks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:13.859107+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-MarketDataChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:04:50.484339+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-MarketRadarChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:06.580552+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-MarketRadarTrackingChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:58.211463+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-oos.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T14:01:12.585010+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-PaperTradingChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:28.490801+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-Phase4UChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:10:12.599154+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-Phase4VChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:14:22.155501+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-publish.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T08:46:31.805484+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-refresh.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T14:00:51.229820+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-replay.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T14:01:08.759560+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-StrategyCenterChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:05:41.189868+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V2EvidenceChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:06:24.784811+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V2FoundationChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:06:12.046464+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3AuthorityChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:07:30.793150+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3AuthorityResolutionChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:09:05.272075+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3ClosureChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:07:58.314166+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3ComponentDatasetChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:08:08.555638+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3ModelChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:06:30.826401+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3PitDatasetChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:07:14.169556+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3RealDataChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:07:48.441377+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    },
+    {
+      "Name": "phase4w-V3ResearchChecks.exit.json",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-07T07:06:46.605225+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      }
+    }
+  ],
+  "Ci": "FINAL_SAME_SHA_GATE_REQUIRED",
+  "RealMarketResearch": "NOT_RUN"
+}

@@ -73,9 +73,12 @@ public static class ApiDocument
         if(!schemas.ContainsKey(name)) {
             var properties=new JsonObject();var required=new JsonArray();schemas[name]=new JsonObject {["type"]="object",["properties"]=properties,["required"]=required};
             foreach(var p in type.GetProperties()) {
-                var key=JsonNamingPolicy.CamelCase.ConvertName(p.Name);var field=Schema(p.PropertyType,schemas);
+                var key=JsonNamingPolicy.CamelCase.ConvertName(p.Name);
+                var field=type==typeof(WorkJournal.Domain.Research.PerformanceReport)&&p.Name=="Metrics"
+                    ?new JsonObject {["type"]="object",["additionalProperties"]=Schema(typeof(WorkJournal.Domain.Research.NumericMetric),schemas)}:Schema(p.PropertyType,schemas);
                 // Correct numeric shape for the newly exposed scope without rewriting legacy published schemas.
                 if(type==typeof(WorkJournal.Application.Research.PilotScope)&&p.PropertyType==typeof(long))field=new JsonObject {["type"]="integer",["format"]="int64"};
+                if((type==typeof(WorkJournal.Domain.Research.ResearchPosition)||type==typeof(WorkJournal.Domain.Research.TradeLedgerEntry))&&p.PropertyType==typeof(long))field=new JsonObject {["type"]="integer",["format"]="int64"};
                 if(new NullabilityInfoContext().Create(p).ReadState==NullabilityState.Nullable)field["nullable"]=true;
                 var optional=p.GetCustomAttribute<WorkJournal.Api.Contracts.ApiOptionalAttribute>() is not null ||
                     p.GetCustomAttribute<System.Text.Json.Serialization.JsonIgnoreAttribute>()?.Condition == System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull;

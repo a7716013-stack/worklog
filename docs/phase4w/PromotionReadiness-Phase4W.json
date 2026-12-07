@@ -1,0 +1,17 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "RealBaseline": "NOT_RUN",
+  "CandidateSelection": "INSUFFICIENT",
+  "RealOOS": "NOT_RUN",
+  "Promotion": "NOT_ELIGIBLE",
+  "CandidatePrimary": "DENIED_NOT_PROMOTED",
+  "Phase5": "LOCKED",
+  "Phase4X": "Await independently approved historical PIT dataset, execution metadata and real development/OOS evidence; no automatic promotion."
+}

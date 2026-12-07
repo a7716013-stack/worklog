@@ -1,0 +1,654 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "Count": 49,
+  "Sets": [
+    {
+      "Id": "weight-7CA906E489B7035953DAF31C",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "7CA906E489B7035953DAF31CA44EB13AA2EA2432D781D4535033F563CC613EC1"
+    },
+    {
+      "Id": "weight-47A7024F78454EC4AC2AAB7B",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "Checksum": "47A7024F78454EC4AC2AAB7B5E901151C58787FC1283D7A45E21FF2B03583687"
+    },
+    {
+      "Id": "weight-1D871964E120370DA560F514",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        25,
+        20,
+        15,
+        15,
+        5
+      ],
+      "Checksum": "1D871964E120370DA560F514329AAAB4A0B63D3C7E5795B61D7EE3C03A7D9F6A"
+    },
+    {
+      "Id": "weight-0E407BCD13B2612EB965605E",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        10,
+        15,
+        30,
+        15,
+        10
+      ],
+      "Checksum": "0E407BCD13B2612EB965605E44EFE0C210A74F4B34DA7B4AE63F504F5AC454F2"
+    },
+    {
+      "Id": "weight-B23499E4CD98B57CE631ADB6",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        10,
+        10,
+        15,
+        15,
+        30
+      ],
+      "Checksum": "B23499E4CD98B57CE631ADB65C1D13202F3C0035B2A3C001C617DB0F690E42F7"
+    },
+    {
+      "Id": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "Checksum": "A6A8C0D1FD83F8090FD17F06538F68044BFC1F83F792B1E8CC4683EDB306B64A"
+    },
+    {
+      "Id": "weight-1AA0E9E92DA64B54256CABBE",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        15,
+        35,
+        35
+      ],
+      "Checksum": "1AA0E9E92DA64B54256CABBEDD251F15BF880248349E83982907A7130CDD380D"
+    },
+    {
+      "Id": "weight-DC47937C8585686BAA26109D",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        20,
+        30,
+        35
+      ],
+      "Checksum": "DC47937C8585686BAA26109D51844D9CBA00272B4363F21CA058088C209C72AE"
+    },
+    {
+      "Id": "weight-8A84902127F7C131F12D20AC",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        20,
+        35,
+        30
+      ],
+      "Checksum": "8A84902127F7C131F12D20AC69455CD0AAAB3AD24667FC5CEA4BB15FF03E40AA"
+    },
+    {
+      "Id": "weight-7253E6FEE4FA0F17B21B30EF",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        25,
+        25,
+        35
+      ],
+      "Checksum": "7253E6FEE4FA0F17B21B30EF72DD21DBC6BB8D6DD7FFB537DC5D904B887BA26E"
+    },
+    {
+      "Id": "weight-CA9488B009C3486DC19BBAD8",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        25,
+        30,
+        30
+      ],
+      "Checksum": "CA9488B009C3486DC19BBAD8297DAC2D6C1F46D573B2575F61293C287487F3AE"
+    },
+    {
+      "Id": "weight-953EBCEAAC790DCE22735E0E",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        25,
+        35,
+        25
+      ],
+      "Checksum": "953EBCEAAC790DCE22735E0EBAF8C44F11A773711326B22530F262414961294D"
+    },
+    {
+      "Id": "weight-F02776862FFA4B0608FE2D86",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        30,
+        20,
+        35
+      ],
+      "Checksum": "F02776862FFA4B0608FE2D86C00BA773B3CBAD741D09501A507D8A9B06B52609"
+    },
+    {
+      "Id": "weight-FD8A3EF218E194C173DD0E00",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        30,
+        25,
+        30
+      ],
+      "Checksum": "FD8A3EF218E194C173DD0E001CD33B9A30C6976309C110B976F899ED92848D86"
+    },
+    {
+      "Id": "weight-6FCCFB9D97660D1B8F8BEFDD",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        30,
+        30,
+        25
+      ],
+      "Checksum": "6FCCFB9D97660D1B8F8BEFDD3E289E8A53840F0C2A9EB149BB54923648EBD73B"
+    },
+    {
+      "Id": "weight-5EE002F10E0FA1560B1886D3",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "Checksum": "5EE002F10E0FA1560B1886D3ACAD176DD06F2375AB8511D46D25D7B6C8FF92E2"
+    },
+    {
+      "Id": "weight-B25F80A467340B02F5EA4F73",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        15,
+        35
+      ],
+      "Checksum": "B25F80A467340B02F5EA4F73A3202AF0374C16E916073D91D9760A4E071B1D47"
+    },
+    {
+      "Id": "weight-797A620176B62C70C82885AF",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        20,
+        30
+      ],
+      "Checksum": "797A620176B62C70C82885AFB155CE94B2BC2B8C0B12AEEA1089204544764981"
+    },
+    {
+      "Id": "weight-67A0F1A33638E511322FC8E0",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        25,
+        25
+      ],
+      "Checksum": "67A0F1A33638E511322FC8E0919F964BA0A1672B3147600441CD5E4D2C081C09"
+    },
+    {
+      "Id": "weight-E356149CD17E2E0700E23C62",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "Checksum": "E356149CD17E2E0700E23C62AC8F4C9C375E5C3D972646303B8444727C0B6CEB"
+    },
+    {
+      "Id": "weight-F1260E810AA8F1ACA995FD1F",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "Checksum": "F1260E810AA8F1ACA995FD1FD778115FC01670B6C745D6C53899F93F1834D8E1"
+    },
+    {
+      "Id": "weight-79FA8C09A5B22656BBF609E9",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "79FA8C09A5B22656BBF609E9A2A7F6CE59F7FB2802F589C5C3222178FC0E317E"
+    },
+    {
+      "Id": "weight-72A95E91B12204CD9A96E8FC",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "72A95E91B12204CD9A96E8FC1298154243F35BD4669CA96CB45CE10DBE90E465"
+    },
+    {
+      "Id": "weight-8399EE28EA3DB28359DE456A",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "Checksum": "8399EE28EA3DB28359DE456AA4203B8BA44FAB433FBB5F449818B6B2069041AC"
+    },
+    {
+      "Id": "weight-7412F0241419BD557EA1C0B4",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "Checksum": "7412F0241419BD557EA1C0B43C11C4291307A857C28A069DE343F2622F39FCDC"
+    },
+    {
+      "Id": "weight-BD94C2E0C32934CB4C06C614",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "BD94C2E0C32934CB4C06C614668A2ED902F6E6B71FFE68F6B526333D07AA56F6"
+    },
+    {
+      "Id": "weight-2BE5AC830B0015BD67C7EB62",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "2BE5AC830B0015BD67C7EB62DED190D092A488E02311D4CC6968125183F8CDC2"
+    },
+    {
+      "Id": "weight-4515C2A4713528CA40A18099",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "Checksum": "4515C2A4713528CA40A18099C4E16289DAC5264A8B397DBE073C31B1B1A59F8D"
+    },
+    {
+      "Id": "weight-494A189D15CE9F3283BF04E9",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "Checksum": "494A189D15CE9F3283BF04E9708C1CBEBB26EC872A7FED2E5553BB8FB895FFAD"
+    },
+    {
+      "Id": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "Checksum": "F8564FC2CCBD7EF7D25ACC8731C475551C59CF474ADA7F0E89A80D6D3ACF4791"
+    },
+    {
+      "Id": "weight-70B4311045DB00C239F9981F",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "70B4311045DB00C239F9981FFEA3FCEFCEEB65C77C6B3719AB283BB11EC86397"
+    },
+    {
+      "Id": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "Checksum": "7AA42EC3E1F285C0D0963DE3C080E640AF38EB12701A0214CC4857DD0B5F811E"
+    },
+    {
+      "Id": "weight-35944DEBA2FAC3EE6484F210",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "Checksum": "35944DEBA2FAC3EE6484F21063A701E890A4D7D04A2318675BADD065D84E629B"
+    },
+    {
+      "Id": "weight-920A377CD68713F08486BDBC",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "Checksum": "920A377CD68713F08486BDBC61ABFBD29D2176C2E9A5375828B27B2F30BD3483"
+    },
+    {
+      "Id": "weight-99FD28D6E2963B615FC39D5B",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "Checksum": "99FD28D6E2963B615FC39D5B3EE19080C71E56AE654B6FD1D2BBECAAC0E6D6A6"
+    },
+    {
+      "Id": "weight-A50B025E0E176432423A6E72",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "Checksum": "A50B025E0E176432423A6E72A81C73C706A2574BA6DD31666834A25E166D6B9A"
+    },
+    {
+      "Id": "weight-A80608B528846CA068A1DC55",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "Checksum": "A80608B528846CA068A1DC55B4514D51CF4A3E58AE4E28C0411AAC5004A235EB"
+    },
+    {
+      "Id": "weight-64F79F2FA5876F99F687E8D1",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        20,
+        10,
+        25,
+        15,
+        5
+      ],
+      "Checksum": "64F79F2FA5876F99F687E8D14F0E9DD545255F6087715CA76DD1025A18971B13"
+    },
+    {
+      "Id": "weight-8714A484B58D03A20438AAB6",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        10,
+        25,
+        20,
+        5
+      ],
+      "Checksum": "8714A484B58D03A20438AAB6C7707F2EC6E83548E88B6B693BAB539834DCA060"
+    },
+    {
+      "Id": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "Checksum": "9E9B6BA580A65FFDE04FBB1D0ED278460F5CE9C11ADFFB79BE19895A8911918F"
+    },
+    {
+      "Id": "weight-99F997847FEB2B4BFCAF6A78",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        15,
+        10,
+        25,
+        15,
+        15
+      ],
+      "Checksum": "99F997847FEB2B4BFCAF6A78A6439D371919FB558D6B49091CB2276A64301E4E"
+    },
+    {
+      "Id": "weight-83A351CBF495CC4406EAFEAC",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        15,
+        5,
+        30,
+        15,
+        15
+      ],
+      "Checksum": "83A351CBF495CC4406EAFEAC2366CBAE7B5F0613B0E55714D097161CD0E7AA4B"
+    },
+    {
+      "Id": "weight-9787566EF7F314639E677EF5",
+      "Version": "WeightSet-v1",
+      "Values": [
+        20,
+        15,
+        10,
+        30,
+        15,
+        10
+      ],
+      "Checksum": "9787566EF7F314639E677EF5587EE2D010DB18BBBCAEDC647C5CE62970FFE755"
+    },
+    {
+      "Id": "weight-78AB55D3EFC8A0FF038951D9",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        10,
+        15,
+        30,
+        10,
+        10
+      ],
+      "Checksum": "78AB55D3EFC8A0FF038951D9E413199D1E8520A12600E67CFC83746342B0AFA0"
+    },
+    {
+      "Id": "weight-9B613B210F6649EED0556613",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        10,
+        10,
+        30,
+        10,
+        15
+      ],
+      "Checksum": "9B613B210F6649EED0556613312D58B57C23245024AE688205410A5D630906B7"
+    },
+    {
+      "Id": "weight-3078F79AD4B393F4320360A2",
+      "Version": "WeightSet-v1",
+      "Values": [
+        25,
+        10,
+        10,
+        35,
+        10,
+        10
+      ],
+      "Checksum": "3078F79AD4B393F4320360A2BDB83F1904010E9069E5875F5E9FFE0FEB99A51D"
+    },
+    {
+      "Id": "weight-9006832E1B9593AE377F5166",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        5,
+        10,
+        35,
+        10,
+        10
+      ],
+      "Checksum": "9006832E1B9593AE377F5166ED2F4A54386CC6275D138A2A0FBA9CC6DF5E0BB8"
+    },
+    {
+      "Id": "weight-8913B9C6AF221A62FF8C36ED",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        10,
+        5,
+        35,
+        10,
+        10
+      ],
+      "Checksum": "8913B9C6AF221A62FF8C36EDEFC04B901E5A55D4681B0607B746A1478CA65121"
+    },
+    {
+      "Id": "weight-FA849163F7808B2A5ED1C69C",
+      "Version": "WeightSet-v1",
+      "Values": [
+        30,
+        10,
+        10,
+        30,
+        10,
+        10
+      ],
+      "Checksum": "FA849163F7808B2A5ED1C69C56FD7EFAD96919D0C9309D0297F4DE4A3B846380"
+    }
+  ],
+  "ArchiveManifest": {
+    "request.json": "8B9FCD94F5201CFE45A408CEEA1D9FFDC771A447706DC79B2D03A208B67499D9",
+    "report.json": "1F89432C60CEE704A805335453FC037495A8C1B7DE316925D4DB86E1B2DFEE2D"
+  }
+}

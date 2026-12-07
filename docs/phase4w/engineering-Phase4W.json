@@ -1,0 +1,22 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "Status": "IMPLEMENTED_LOCAL_VERIFIED_EXTERNAL_GATES_BLOCKED",
+  "LocalCore": 95,
+  "ApiSql": 816,
+  "ResearchBrowser": 23,
+  "Git": "Release-stage receipt",
+  "Deployment": "Release-stage same-SHA CI and live verification required",
+  "RealResearch": "NOT_RUN",
+  "KnownLimitations": [
+    "Membership rather than exact retained-position weight rebalancing",
+    "Order-time exposure caps, not guaranteed daily mark-to-market caps",
+    "Real corporate-action archive adapter remains blocked pending independently approved metadata"
+  ]
+}

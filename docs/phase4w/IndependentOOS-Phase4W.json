@@ -1,0 +1,111 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "RealOOS": "NOT_RUN",
+  "SyntheticResult": {
+    "EvidenceClass": "Synthetic",
+    "FreezeDigest": "70DB3827A09BE40B02F180190499D927367A83EC7F1937F6998E4777540FF407",
+    "InputDigest": "3643C7298219DEFED0DEF2B89B18D83AD6598E8C7EB58A1FBA9E647957B5CDE2",
+    "Performance": {
+      "Metrics": {
+        "TotalReturn": {
+          "Value": 0,
+          "Reason": null
+        },
+        "GrossReturn": {
+          "Value": 0,
+          "Reason": null
+        },
+        "CAGR": {
+          "Value": 0,
+          "Reason": null
+        },
+        "MaximumDrawdown": {
+          "Value": 0,
+          "Reason": null
+        },
+        "SharpeRatio": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "SortinoRatio": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "CalmarRatio": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "WinRate": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "ProfitFactor": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "Expectancy": {
+          "Value": null,
+          "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+        },
+        "Turnover": {
+          "Value": 0,
+          "Reason": null
+        },
+        "TotalCommission": {
+          "Value": 0,
+          "Reason": null
+        },
+        "TotalTax": {
+          "Value": 0,
+          "Reason": null
+        },
+        "TotalSlippage": {
+          "Value": 0,
+          "Reason": null
+        },
+        "Beta": {
+          "Value": 0,
+          "Reason": null
+        },
+        "Alpha": {
+          "Value": 0,
+          "Reason": null
+        },
+        "InformationRatio": {
+          "Value": -4.195549579530159,
+          "Reason": null
+        }
+      },
+      "Observations": 126,
+      "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+    },
+    "Status": "SYNTHETIC_OOS_COMPLETED_NOT_REAL",
+    "CandidatePrimary": "DENIED_NOT_PROMOTED",
+    "Digest": "356AAB72C727588D22CBC96C84937715CA53D40C56AED1334D5F7399FD750E73"
+  },
+  "SyntheticBacktest": {
+    "PolicyDigest": "EB7C71EC3B2CA211B23F3CDADB23B62C50374E90D76AF44AD601E4957F12DAC5",
+    "CostDigest": "603E84A9D3D172C596F5ED0DCD00FE45CF447D6A68D79BFFDF8D0FB1BE73EA60",
+    "Commission": 0,
+    "Tax": 0,
+    "Slippage": 0,
+    "Turnover": 0,
+    "NetReturn": 0,
+    "GrossReturn": 0,
+    "OpenPositions": 0,
+    "Digest": "B4B2BE18B5EBE6E9387D0A7A258AD865CCC20229E33B612C698EBA8BB3CA584D"
+  },
+  "Manifest": {
+    "reservation.json": "E5BC71DCA3035789BA4079B72B0C898ECB6D3C5300D953E8FFD51366449BCEF0",
+    "result.json": "43D58A4145BF839D6B6BD5872A06B4151B5B2DA7D3A4EACFDC51DB0E6AD81075",
+    "freeze.json": "0A975FBE02E7C578D7A3263E586701D2DFAB5B8C7BEB4FC8FF14F89E1FB3326E"
+  },
+  "SingleUse": "Atomic reservation keyed evidence class, dataset snapshot and holdout period. Changing the model does not reopen the holdout."
+}

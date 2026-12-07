@@ -1,0 +1,167 @@
+{
+  "Version": "3.3.5",
+  "EvidenceClass": "Synthetic engineering execution; not real market performance",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+  "InputDigest": "5043EDAAA76C2CE697AB5550CD4FCA66597BB2135976E7B33B6419AAB50F3819",
+  "OutputDigest": "C0538E1D9D447122D70E846E36F9EFAE35B456A7F5CF0B2730FA65CA1B249D06",
+  "ExportedAt": "2026-12-07T14:02:05.424554+00:00",
+  "SyntheticFreeze": {
+    "Registry": {
+      "ModelVersion": "TrainCalibratedComponents-ResearchWeights-v1",
+      "FormulaDigest": "3AD8DEBF8B52A410CD31485ECB795D383C7DCF26B601434398F0E088872AED93",
+      "ParameterSetId": "parameter-54C41A96DFF2439D62DB8904",
+      "ParameterChecksum": "54C41A96DFF2439D62DB8904A867FC53BFEDFF45FF81F82A715A3DFA55B21BFF",
+      "WeightSetId": "weight-F1260E810AA8F1ACA995FD1F",
+      "WeightSetChecksum": "F1260E810AA8F1ACA995FD1FD778115FC01670B6C745D6C53899F93F1834D8E1",
+      "DatasetSnapshotId": "F5137C23266597C3E78C4C19BB980D4A3064328AA11D998FA8C51F332BF1AC28",
+      "DatasetApprovalIds": [],
+      "UniverseSnapshotId": "D4924F6262C7CEA800F16700990FA7BA339092005F1BF4249314984679B2CC16",
+      "BenchmarkSnapshotId": "C85CCFAF9D53ECBFEF8B2921DD0D47050620B37E3C790425C47C9F9F3C9DAFE9",
+      "ResearchProtocolDigest": "1AC33DA0710529B038003413376A177B7C96C798F0B2DBF9E322BDBAA6FF3046",
+      "StrategyPolicyDigest": "EB7C71EC3B2CA211B23F3CDADB23B62C50374E90D76AF44AD601E4957F12DAC5",
+      "ExecutionCostPolicyDigest": "603E84A9D3D172C596F5ED0DCD00FE45CF447D6A68D79BFFDF8D0FB1BE73EA60",
+      "CodeCommitSha": "0000000000000000000000000000000000000000",
+      "Digest": "2BD02D5BA33937A25F5ED466619EA3F30A78DBEB734053182FF5F86ABA757BC2"
+    },
+    "Weights": {
+      "Id": "weight-F1260E810AA8F1ACA995FD1F",
+      "Version": "WeightSet-v1",
+      "Values": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "Checksum": "F1260E810AA8F1ACA995FD1FD778115FC01670B6C745D6C53899F93F1834D8E1"
+    },
+    "Selection": {
+      "Id": "selection-4F4F73FD5C0A3D53243D2C55",
+      "RunId": "68895c01-aa85-4fee-ab2c-86dd7e9c3a5f",
+      "EvidenceClass": "Synthetic",
+      "CandidateId": "F4/weight-F1260E810AA8F1ACA995FD1F",
+      "Decision": "SYNTHETIC_REHEARSAL",
+      "DevelopmentDigest": "4F4F73FD5C0A3D53243D2C55D266E3EDD8EFAC62B02CB7A98D3180250D80E49C",
+      "RegistryDigest": "2BD02D5BA33937A25F5ED466619EA3F30A78DBEB734053182FF5F86ABA757BC2",
+      "SelectedAt": "2021-03-11T00:00:00+00:00",
+      "Rationale": "Synthetic rehearsal only: highest preregistered development quality; no real selection eligibility",
+      "Digest": "798E58223D94D9094F6CF5F664C0C0C93FCA28308D94C85DDFCC46C95DDEEFD2"
+    },
+    "GovernanceReceipt": {
+      "CandidateVersion": "TrainCalibratedComponents-ResearchWeights-v1",
+      "ParameterSet": "parameter-54C41A96DFF2439D62DB8904",
+      "ParameterChecksum": "54C41A96DFF2439D62DB8904A867FC53BFEDFF45FF81F82A715A3DFA55B21BFF",
+      "FormulaDigest": "3AD8DEBF8B52A410CD31485ECB795D383C7DCF26B601434398F0E088872AED93",
+      "CodeCommitSha": "0000000000000000000000000000000000000000",
+      "DatasetDevelopmentScope": "Four development folds; independent OOS excluded",
+      "ProtocolVersion": "WalkForward-252-63-20-v1",
+      "FreezeTimestamp": "2021-03-11T00:00:00+00:00",
+      "ComparisonId": "F4/weight-F1260E810AA8F1ACA995FD1F",
+      "ReceiptDigest": "D4CC2343484A733F148E97D6B149305B6E2B8FA25B25123711D298B28FE96920"
+    },
+    "EvidenceClass": "Synthetic",
+    "Digest": "70DB3827A09BE40B02F180190499D927367A83EC7F1937F6998E4777540FF407",
+    "Parameters": [
+      {
+        "Component": "Trend",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 3024,
+        "Lower": 0.3022807089048757,
+        "Upper": 0.7198514751306806,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "6B2D8C22558290D203BA3A82399770937E2739AE0C522DAE92615EF7270BB03E"
+      },
+      {
+        "Component": "Momentum",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 3024,
+        "Lower": 0.1598370950276258,
+        "Upper": 0.7882613942033082,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "76D7CE2F1F2D7189CFE2414C32AE22BE7837E1065CB315FAA1D3BF7BC1B66CD0"
+      },
+      {
+        "Component": "VolumePrice",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 3024,
+        "Lower": 0.44397148291353444,
+        "Upper": 0.4975213627380809,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "6A27A9464E94B1E211BD30D45459FFEE9291FB4B4BCEA80531CABE3D67A4B661"
+      },
+      {
+        "Component": "Institutional",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 398,
+        "Lower": 0.16666666666666666,
+        "Upper": 0.8416666666666667,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "A337AA1A6463CCF4F2B0B550F16720B4B0FC9325E04B2FC6ED076E75127E174B"
+      },
+      {
+        "Component": "RelativeStrength",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 12,
+        "Lower": 0.041666666666666664,
+        "Upper": 0.9583333333333334,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "81E00179FDF5D08B5F10579C5CFC4179FD99D3EB90D1902E1BCF5F09C27CD4E4"
+      },
+      {
+        "Component": "RiskQuality",
+        "Train": {
+          "Start": "2019-09-06",
+          "End": "2020-08-24"
+        },
+        "AsOf": "2020-08-24T23:59:59.9999999+00:00",
+        "Samples": 3024,
+        "UniqueValues": 279,
+        "Lower": 0.15833333333333333,
+        "Upper": 0.7916666666666666,
+        "MethodVersion": "ResearchComponentTrainQuantileLinear-v1",
+        "Status": "FITTED",
+        "Reasons": [],
+        "Checksum": "1099A02D82090386074F64C3A3014D001C97093C4CF08B874CFF07D1B7E61F46"
+      }
+    ]
+  },
+  "RealFreeze": null
+}
