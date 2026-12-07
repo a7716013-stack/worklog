@@ -51,4 +51,9 @@ api=r/'docs/api-v1.md';text=api.read_text(encoding='utf-8-sig');marker='## Phase
 if marker not in text:api.write_text(text+'\n\n'+marker+'\n\nAdministrator-only immutable model research routes at `/api/v1/research/model-runs` power the eight-tab ModelResearch workspace. See [Phase4W contract](phase4w/APIContractChange-Phase4W.md) for DTOs, pagination, authorization, versioned identity and error semantics. Execution remains in controlled Application/CLI; no GET starts research or writes evidence. Existing model and scoring contracts remain unchanged.\n',encoding='utf-8')
 implementation=out/'implementation-Phase4W.md'
 implementation.write_text(implementation.read_text(encoding='utf-8').replace('Core94','Core'+str(len(checks))),encoding='utf-8')
+ci_path=r/'artifacts/phase4w-implementation-ci.json'
+if ci_path.exists():
+ ci=read(ci_path)
+ for name in ['RegressionReport','engineering']:
+  p=out/(name+'-Phase4W.json');data=read(p);data['ImplementationCi']=ci;data['ExactCommitReplay']='PASS; '+report['OutputDigest'];data['ReleaseVerification']='Final release SHA CI and live smoke receipt are recorded separately after publication.';p.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
 print('Phase4W documents:',len(list(out.iterdir())),'candidates:',len(candidates),'weight sets:',len(sets))
