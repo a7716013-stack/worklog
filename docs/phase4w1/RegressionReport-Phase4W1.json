@@ -1,13 +1,13 @@
 {
   "Version": "3.3.6",
-  "CodeCommitSha": "0000000000000000000000000000000000000000",
-  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "CodeCommitSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+  "SourceStatus": "COMMIT",
   "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
   "EvidenceClass": "Synthetic engineering; no real market validation",
-  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OutputDigest": "7AA7DB227D58ADE6193B82A6D8EE43D57A45EDDB5BC29F933BC106AA08B49426",
   "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
   "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
-  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "ExportedAt": "2026-12-09T17:56:05.200473+00:00",
   "Status": "IMPLEMENTED_LOCAL_VERIFIED_EXTERNAL_GATES_BLOCKED",
   "CorePassed": 77,
   "ApiSqlPassed": 883,
@@ -86,19 +86,19 @@
     },
     "research": {
       "exitCode": 0,
-      "at": "2026-12-08T16:25:50.380807+00:00",
-      "seconds": 15.024993799859658,
-      "codeCommitSha": "0000000000000000000000000000000000000000",
-      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
-      "logSha256": "921eab3e8a9d6043102d517a1fc65746a51d8bae731969c881c148ed4fcfb027"
+      "at": "2026-12-09T17:49:29.196204+00:00",
+      "seconds": 13.184816899942234,
+      "codeCommitSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+      "sourceStatus": "COMMIT",
+      "logSha256": "a6ae701b91bfd6d5e7846e70e71278bed98173a6ccca42e03f3a36a1cebd84e6"
     },
     "replay": {
       "exitCode": 0,
-      "at": "2026-12-08T16:26:02.820153+00:00",
-      "seconds": 12.358960499987006,
-      "codeCommitSha": "0000000000000000000000000000000000000000",
-      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
-      "logSha256": "4d0ff9ef6eb5a1254784af8fc21e27d1aeb6e3b01706816d5384692b94af00e0"
+      "at": "2026-12-09T17:49:38.301741+00:00",
+      "seconds": 9.002997300121933,
+      "codeCommitSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+      "sourceStatus": "COMMIT",
+      "logSha256": "20587c37a974f295996eb4f6a802a1ffa67abe410bdffbd4ee8d067eb59a64ff"
     },
     "publish": {
       "exitCode": 0,
@@ -546,5 +546,14 @@
   },
   "ProjectCoverage": "25 test projects: 20 established regression projects + Phase4W + Phase4W1 + API/SQL + HomeDashboard + InvestmentInsights",
   "Failures": "Final required runs exited 0; no tests skipped. Earlier harness encoding and collapsed-browser-detail failures were corrected and rerun.",
-  "SourceSha": "0000000000000000000000000000000000000000"
+  "SourceSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+  "ImplementationCi": {
+    "head_sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+    "conclusion": "success",
+    "id": 48366069654,
+    "html_url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654",
+    "jobs": 15
+  },
+  "ExactCommitReplay": "PASS; 7AA7DB227D58ADE6193B82A6D8EE43D57A45EDDB5BC29F933BC106AA08B49426",
+  "ReleaseVerification": "Final release SHA CI, exact-source packaging, local browser and live smoke receipts are recorded separately after publication."
 }

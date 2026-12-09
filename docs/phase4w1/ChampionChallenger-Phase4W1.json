@@ -1,13 +1,13 @@
 {
   "Version": "3.3.6",
-  "CodeCommitSha": "0000000000000000000000000000000000000000",
-  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "CodeCommitSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+  "SourceStatus": "COMMIT",
   "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
   "EvidenceClass": "Synthetic engineering; no real market validation",
-  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OutputDigest": "7AA7DB227D58ADE6193B82A6D8EE43D57A45EDDB5BC29F933BC106AA08B49426",
   "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
   "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
-  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "ExportedAt": "2026-12-09T17:56:05.200473+00:00",
   "Comparison": [
     {
       "Model": "Candidate-v1",
@@ -101,7 +101,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 2,
       "Fills": 6,
-      "ExecutionDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+      "ExecutionDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
     },
     {
       "Model": "Candidate-v1",
@@ -195,7 +195,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 2,
       "Fills": 6,
-      "ExecutionDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+      "ExecutionDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
     },
     {
       "Model": "ResearchCandidate",
@@ -289,7 +289,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 11,
       "Fills": 84,
-      "ExecutionDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+      "ExecutionDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
     },
     {
       "Model": "ResearchCandidate",
@@ -383,7 +383,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 11,
       "Fills": 84,
-      "ExecutionDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+      "ExecutionDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
     },
     {
       "Model": "LegacyRadar",
@@ -477,7 +477,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+      "ExecutionDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
     },
     {
       "Model": "LegacyRadar",
@@ -571,7 +571,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+      "ExecutionDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
     },
     {
       "Model": "LegacySwing",
@@ -665,7 +665,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwing",
@@ -759,7 +759,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+      "ExecutionDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
     },
     {
       "Model": "LegacySwingStrategy1",
@@ -853,7 +853,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy1",
@@ -947,7 +947,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+      "ExecutionDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
     },
     {
       "Model": "LegacySwingStrategy2",
@@ -1041,7 +1041,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy2",
@@ -1135,7 +1135,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+      "ExecutionDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
     },
     {
       "Model": "LegacySwingStrategy3",
@@ -1229,7 +1229,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy3",
@@ -1323,7 +1323,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+      "ExecutionDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
     },
     {
       "Model": "LegacySwingStrategy4",
@@ -1417,7 +1417,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy4",
@@ -1511,7 +1511,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+      "ExecutionDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
     },
     {
       "Model": "LegacySwingStrategy5",
@@ -1605,7 +1605,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy5",
@@ -1699,7 +1699,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+      "ExecutionDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
     },
     {
       "Model": "LegacySwingStrategy6",
@@ -1793,7 +1793,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy6",
@@ -1887,7 +1887,7 @@
       "Status": "COMPLETED_NO_TRADES",
       "ClosedCycles": 0,
       "Fills": 0,
-      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+      "ExecutionDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
     },
     {
       "Model": "LegacySwingStrategy7",
@@ -1981,7 +1981,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+      "ExecutionDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
     },
     {
       "Model": "LegacySwingStrategy7",
@@ -2075,7 +2075,7 @@
       "Status": "INSUFFICIENT_TRADES",
       "ClosedCycles": 1,
       "Fills": 4,
-      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+      "ExecutionDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
     }
   ],
   "Protocol": "Same saved development fold selected by date, common eligible instrument/date intersection, initial capital, costs, fill/risk policy and benchmark. Native completeness and common sample counts disclosed. Score-only uses common threshold70; end-to-end keeps Radar70/Top10 and Swing75/seven actual predicates.",

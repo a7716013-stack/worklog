@@ -1,13 +1,13 @@
 {
   "Version": "3.3.6",
-  "CodeCommitSha": "0000000000000000000000000000000000000000",
-  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "CodeCommitSha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+  "SourceStatus": "COMMIT",
   "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
   "EvidenceClass": "Synthetic engineering; no real market validation",
-  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OutputDigest": "7AA7DB227D58ADE6193B82A6D8EE43D57A45EDDB5BC29F933BC106AA08B49426",
   "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
   "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
-  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "ExportedAt": "2026-12-09T17:56:05.200473+00:00",
   "Status": "READ_ONLY_HISTORICAL_PLUS_SYNTHETIC_DEVELOPMENT",
   "DailyStageRecords": 13608,
   "Conservation": true,
@@ -14757,7 +14757,7 @@
   ],
   "Development": [
     {
-      "Digest": "FA2DE3D1D7BE6B3F704927B01495D303CFADEC36337B75E5D56BE50D7067A6DA",
+      "Digest": "4941527416A66101AC89F467984A918133A858B974F01979303E7EC4AFB1A551",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "Candidate-v1/ScoreOnlyCommonThreshold70",
@@ -14773,7 +14773,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14786,7 +14786,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14799,7 +14799,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14812,7 +14812,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14825,7 +14825,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14838,7 +14838,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14851,7 +14851,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14864,7 +14864,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         },
         {
           "Date": "2020-09-22",
@@ -14877,12 +14877,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+          "EvidenceDigest": "7BD1C3DF94C1FE3CB2FB88A07C929BACEC6595414F2FA9DF44A5ABD2C4C871BC"
         }
       ]
     },
     {
-      "Digest": "97113CAD367994F3D8692EE637C4C3B1535B65CDBA1121448E21D124DF7A9ABD",
+      "Digest": "7C2AAB56886503000F23705D610C05281EDCE2B7DAF315775EC460D23A15F784",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "Candidate-v1/EndToEnd",
@@ -14898,7 +14898,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14911,7 +14911,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14924,7 +14924,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14937,7 +14937,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14950,7 +14950,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14963,7 +14963,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14976,7 +14976,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -14989,7 +14989,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         },
         {
           "Date": "2020-09-22",
@@ -15002,12 +15002,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+          "EvidenceDigest": "04645E8FF85129BB008A6771A39F2B9A4E934B2A63C2BEF484636B48F32E4980"
         }
       ]
     },
     {
-      "Digest": "86F0C41A677A382286EB8FD76D42A9EFD71DD30522B14CFCB7CC7183FB880EBD",
+      "Digest": "F442BE7CA818376474BDCF35C2768F46A3FFAFFB1B7374CB26C5DC5821FE6920",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "ResearchCandidate/ScoreOnlyCommonThreshold70",
@@ -15023,7 +15023,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15036,7 +15036,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15049,7 +15049,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15062,7 +15062,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15075,7 +15075,7 @@
           "RejectedCount": 10,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15088,7 +15088,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15101,7 +15101,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15114,7 +15114,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         },
         {
           "Date": "2020-09-22",
@@ -15127,12 +15127,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+          "EvidenceDigest": "F6FF3849965402CF936334134191491EFFE334DA9259133FB88A42D249C298DB"
         }
       ]
     },
     {
-      "Digest": "C50EA6E6E56CFCEEF6A1AF30758D3A623D0FD923CAE2997BD63745A1844CF522",
+      "Digest": "B9E9DE3D3E8A48647C9F434E7CAA726953784D04BB3530008E89BB36FE983C76",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "ResearchCandidate/EndToEnd",
@@ -15148,7 +15148,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15161,7 +15161,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15174,7 +15174,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15187,7 +15187,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15200,7 +15200,7 @@
           "RejectedCount": 10,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15213,7 +15213,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15226,7 +15226,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15239,7 +15239,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         },
         {
           "Date": "2020-09-22",
@@ -15252,12 +15252,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+          "EvidenceDigest": "A634694855E761E5A9D07336412CB17CA46552E6F46F58DA3D152BE038A4E99C"
         }
       ]
     },
     {
-      "Digest": "9173EB6E9DEC13A9843433D5E5B39AAD4E005398A3A7A75D26019D279CB24BCE",
+      "Digest": "15D8495FFA50B92581BF026E6BDFFA720AA07FFD6CBB8557F142CE2AED61222B",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacyRadar/ScoreOnlyCommonThreshold70",
@@ -15273,7 +15273,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15286,7 +15286,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15299,7 +15299,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15312,7 +15312,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15325,7 +15325,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15338,7 +15338,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15351,7 +15351,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15364,7 +15364,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         },
         {
           "Date": "2020-09-22",
@@ -15377,12 +15377,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+          "EvidenceDigest": "3B51C131CC0BFE9859EED5BDF19C5449DF9ED5426E38D15FC550DB01F5A23F4A"
         }
       ]
     },
     {
-      "Digest": "4C48CD61A4D642248AB81FD1AF63F6452EE6A6EC694679CC0EAB7E760E0B642E",
+      "Digest": "3EEDE9EE63F222344BD70D8CB2DB6E4A649A75E06CE28065B87106A6E7A59D49",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacyRadar/EndToEnd",
@@ -15398,7 +15398,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15411,7 +15411,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15424,7 +15424,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15437,7 +15437,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15450,7 +15450,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15463,7 +15463,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15476,7 +15476,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15489,7 +15489,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         },
         {
           "Date": "2020-09-22",
@@ -15502,12 +15502,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+          "EvidenceDigest": "7A6EC681AB39389EA2BC2F001AE15DB3811CA6EECEA7B2032353D11E8B696604"
         }
       ]
     },
     {
-      "Digest": "96BF0B1939698EF2E67146DADB352A5201FCAF73F703241ABD1EC9BFD5F6687B",
+      "Digest": "55F28AB342721AF3F897F7D7487D0DD2AB326581321EEAFF39B08EC1FF2745F4",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwing/ScoreOnlyCommonThreshold70",
@@ -15523,7 +15523,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15536,7 +15536,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15549,7 +15549,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15562,7 +15562,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15575,7 +15575,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15588,7 +15588,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15601,7 +15601,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15614,7 +15614,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15627,12 +15627,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "44BE1C73922FDA0A06115BE07367C4881C1AC8BBB885A7E90A4DFAE5E5709FC6",
+      "Digest": "7CBC1FF75559B82E93D95EA5B1A180DC2F6CF90AA54E20C25B1AE5B8BB8DABDF",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwing/EndToEnd",
@@ -15648,7 +15648,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15661,7 +15661,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15674,7 +15674,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15687,7 +15687,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15700,7 +15700,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15713,7 +15713,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15726,7 +15726,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15739,7 +15739,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         },
         {
           "Date": "2020-09-22",
@@ -15752,12 +15752,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+          "EvidenceDigest": "324F126E65783C43A8E9E07B3426D9675088FAF61613C986F9746CB734399066"
         }
       ]
     },
     {
-      "Digest": "B6CA6F20C86FBA2DD9B50A6CB124C9594178693D155947B37C091E56154F7109",
+      "Digest": "6C5CEBDC989CF1631DD58AAA54B84EC4E2785CD99E308430A6B38D65309B1277",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy1/ScoreOnlyCommonThreshold70",
@@ -15773,7 +15773,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15786,7 +15786,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15799,7 +15799,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15812,7 +15812,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15825,7 +15825,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15838,7 +15838,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15851,7 +15851,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15864,7 +15864,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -15877,12 +15877,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "D6059AAAB4C227B3607E87DB052C7EA711042C5FD4974D8EA5E51F0A6DD2E1A6",
+      "Digest": "567DD06A7D096CA7C17B503C4353C493550C4C56BF80A9B1A695F14F347C7030",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy1/EndToEnd",
@@ -15898,7 +15898,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15911,7 +15911,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15924,7 +15924,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15937,7 +15937,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15950,7 +15950,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15963,7 +15963,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15976,7 +15976,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -15989,7 +15989,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16002,12 +16002,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         }
       ]
     },
     {
-      "Digest": "ACBCBBDB08CFB38F0FC9967BDE49141E2CA5AA31FDD8E48C9090FDD4A0F940D5",
+      "Digest": "EF138FDEB0E265EB16CC8425CBB39E8B0C44D55997B87411E2251051F71F3721",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy2/ScoreOnlyCommonThreshold70",
@@ -16023,7 +16023,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16036,7 +16036,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16049,7 +16049,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16062,7 +16062,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16075,7 +16075,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16088,7 +16088,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16101,7 +16101,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16114,7 +16114,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16127,12 +16127,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "878A93D50A3F0E0FD83906555C1B23BF984B89BCD127E8A2B2148125E6323221",
+      "Digest": "22149B5F867629E22D86A1CA6B4F312EB3E39440EA61322B0F7DBA8C51E1FF47",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy2/EndToEnd",
@@ -16148,7 +16148,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16161,7 +16161,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16174,7 +16174,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16187,7 +16187,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16200,7 +16200,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16213,7 +16213,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16226,7 +16226,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16239,7 +16239,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16252,12 +16252,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         }
       ]
     },
     {
-      "Digest": "F31AB1AF906612B6537A213B722F758F055888B48D1A9608FFF9072FA0925C14",
+      "Digest": "856FB09E904C15CF7E368863A24F067604FC22F7D383F34C6EEB05CB8D3A8EB1",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy3/ScoreOnlyCommonThreshold70",
@@ -16273,7 +16273,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16286,7 +16286,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16299,7 +16299,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16312,7 +16312,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16325,7 +16325,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16338,7 +16338,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16351,7 +16351,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16364,7 +16364,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16377,12 +16377,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "DDB60330416F497B7102BF8E6BF306E609CE70AFC0B4FA402A9BDDEA6AA398F1",
+      "Digest": "E4DF9F05E1A8F78D7AD852BA55DAA8A86C22244EB08E57AEFC6BD7DB1FF65F5C",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy3/EndToEnd",
@@ -16398,7 +16398,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16411,7 +16411,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16424,7 +16424,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16437,7 +16437,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16450,7 +16450,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16463,7 +16463,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16476,7 +16476,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16489,7 +16489,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16502,12 +16502,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         }
       ]
     },
     {
-      "Digest": "B27309FBAB82B0459BD3FB843928651D284D53E71286F986E66A98497A76A6D5",
+      "Digest": "37310EDDDFC438A792C8770096F5D9CA2E853C1E54EE630159C7E90B3D426362",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy4/ScoreOnlyCommonThreshold70",
@@ -16523,7 +16523,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16536,7 +16536,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16549,7 +16549,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16562,7 +16562,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16575,7 +16575,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16588,7 +16588,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16601,7 +16601,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16614,7 +16614,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16627,12 +16627,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "F9F40930F9803B3BB1716D9EE73F88AECAA280B02BB68EC026D7F8D83C79C861",
+      "Digest": "22A1EE96EDA8691D5C804A597FEBE22B2B2E48412CBA873B26C2614B38A975D7",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy4/EndToEnd",
@@ -16648,7 +16648,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16661,7 +16661,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16674,7 +16674,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16687,7 +16687,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16700,7 +16700,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16713,7 +16713,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16726,7 +16726,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16739,7 +16739,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -16752,12 +16752,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         }
       ]
     },
     {
-      "Digest": "548A25E9B6CD7073CCC7D2D04675DEF8AF293DA42ECEF22334F7891D0E22554A",
+      "Digest": "F5CCC4EF364D1599F211407D15B3300569B99350BF0D1545EDFD8D62132473F1",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy5/ScoreOnlyCommonThreshold70",
@@ -16773,7 +16773,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16786,7 +16786,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16799,7 +16799,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16812,7 +16812,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16825,7 +16825,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16838,7 +16838,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16851,7 +16851,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16864,7 +16864,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -16877,12 +16877,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "00F5AB922E319B93095D99BEC9AD9EA0C5C8420ED6BEB4A0C58C6B578ACD6682",
+      "Digest": "061969D91E5B3E3F2F93C3E7CB3DC0ED3D210643FC6EDCF4805744651610E748",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy5/EndToEnd",
@@ -16898,7 +16898,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16911,7 +16911,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16924,7 +16924,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16937,7 +16937,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16950,7 +16950,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16963,7 +16963,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16976,7 +16976,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -16989,7 +16989,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17002,12 +17002,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         }
       ]
     },
     {
-      "Digest": "FD589649F34406574648A394658D39A8F0527282107B4E19E4D621FBC8034827",
+      "Digest": "E0F49F7ED281A9DACB5EC3EC9638AE1EB7A0FF22B0A641A9A974CE062667A9E5",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy6/ScoreOnlyCommonThreshold70",
@@ -17023,7 +17023,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17036,7 +17036,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17049,7 +17049,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17062,7 +17062,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17075,7 +17075,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17088,7 +17088,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17101,7 +17101,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17114,7 +17114,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17127,12 +17127,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "2D96BA18990F85C0A353745DFCE813B7FCD5440FD3B8149F828D7E8179D6BD35",
+      "Digest": "3EA15E37CEAD675B2692503F920FAE316DB0783BE8C0F2FB60FFF3EC0D2935CF",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy6/EndToEnd",
@@ -17148,7 +17148,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17161,7 +17161,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17174,7 +17174,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17187,7 +17187,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17200,7 +17200,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17213,7 +17213,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17226,7 +17226,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17239,7 +17239,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         },
         {
           "Date": "2020-09-22",
@@ -17252,12 +17252,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+          "EvidenceDigest": "6DA11BF1F0EC7A498AA6781B00F98134F6FC390B515477B42F6B2ABDCB120349"
         }
       ]
     },
     {
-      "Digest": "D35C1653ACB7D4DFF191199C55C4C037D1DC6E49B606947A74E493C5B729E2BA",
+      "Digest": "FB846C0C1F587CB3064AA8AAB0209E16D1B1A4B00731B47848056BAB9CA22FC3",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy7/ScoreOnlyCommonThreshold70",
@@ -17273,7 +17273,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17286,7 +17286,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17299,7 +17299,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17312,7 +17312,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17325,7 +17325,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17338,7 +17338,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17351,7 +17351,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17364,7 +17364,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         },
         {
           "Date": "2020-09-22",
@@ -17377,12 +17377,12 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+          "EvidenceDigest": "1A244E1D3F6727FD339D0EBBF5C5D11FDD7DE8583B76AB89F6124DC94E245D36"
         }
       ]
     },
     {
-      "Digest": "D62934B1071729D938A4A9D9CB16383AE5D187CA2E0BF7C8F744D509861B112B",
+      "Digest": "5101FBCB6DF3AB2217207AC700CC7113224534BB1EC1FC02DECAACA34B932084",
       "Interpretation": "Synthetic development v2. Instrument, order, and fill-attempt counts are separate units. Orders are grouped by decision date and final outcome; fills by execution date. Existing-position exits need no new candidate signal.",
       "Records": 567,
       "Model": "LegacySwingStrategy7/EndToEnd",
@@ -17398,7 +17398,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17411,7 +17411,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17424,7 +17424,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17437,7 +17437,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17450,7 +17450,7 @@
           "RejectedCount": 12,
           "PrimaryRejectionReason": "THRESHOLD_OR_SWING_FILTER",
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17463,7 +17463,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17476,7 +17476,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17489,7 +17489,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         },
         {
           "Date": "2020-09-22",
@@ -17502,7 +17502,7 @@
           "RejectedCount": 0,
           "PrimaryRejectionReason": null,
           "AdditionalRejectionReasons": [],
-          "EvidenceDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+          "EvidenceDigest": "9726F06E536C8BC7533344702D127BBBC0B73469167B4812DA79156779364E01"
         }
       ]
     }
