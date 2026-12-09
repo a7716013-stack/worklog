@@ -1,0 +1,3988 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "References": [
+    [
+      25,
+      15,
+      15,
+      20,
+      15,
+      10
+    ],
+    [
+      5,
+      5,
+      5,
+      35,
+      35,
+      15
+    ]
+  ],
+  "Perturbations": [
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7CA906E489B7035953DAF31C",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2065376483981135,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-79FA8C09A5B22656BBF609E9",
+      "Weights": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9926739926739927,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18116766953976257,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-72A95E91B12204CD9A96E8FC",
+      "Weights": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9920079920079921,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.17254838185070742,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-47A7024F78454EC4AC2AAB7B",
+      "Weights": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9839049839049839,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18181818181818182,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8399EE28EA3DB28359DE456A",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9902319902319903,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16783216783216784,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7412F0241419BD557EA1C0B4",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9904539904539904,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1888111888111888,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-BD94C2E0C32934CB4C06C614",
+      "Weights": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9936729936729937,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22914295007318264,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-2BE5AC830B0015BD67C7EB62",
+      "Weights": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9942279942279942,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19612945194340542,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-4515C2A4713528CA40A18099",
+      "Weights": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9855699855699855,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20230931858838835,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-494A189D15CE9F3283BF04E9",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9925629925629925,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19629208001301024,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9894549894549894,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21385591153033012,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-70B4311045DB00C239F9981F",
+      "Weights": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9935619935619936,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2346723044397463,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Weights": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9952269952269952,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20816392909416165,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-35944DEBA2FAC3EE6484F210",
+      "Weights": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9862359862359862,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20913969751179054,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-920A377CD68713F08486BDBC",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.996003996003996,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1971052203610343,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-99FD28D6E2963B615FC39D5B",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9912309912309912,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21531956415677345,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-09E1E737EE6178062470A396",
+      "Weights": [
+        20,
+        15,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9861249861249861,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23516018864856075,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A0479BAA8875F7DE0D8A77AD",
+      "Weights": [
+        25,
+        10,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9887889887889888,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20361034314522686,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9872349872349873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1967799642218247,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37C439AFB8A1F0CB0B8F2F7C",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9849039849039849,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19385265896893805,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A80608B528846CA068A1DC55",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9862359862359862,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21125386241665312,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8A24465C5FA0CFFAF34FEB08",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9916749916749916,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23987640266710034,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-27720688B84D0F483815D66C",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9941169941169942,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21141649048625794,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37FCC4D232C47F74CBF41459",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9966699966699967,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20913969751179054,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-779F0EFA57A8EDCD559F8515",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9862359862359862,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2169458448528216,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-3ACC8230D9922E8B86A52E4A",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        20,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9882339882339882,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2158074483655879,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9917859917859918,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22019840624491788,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-83696C46088C7AB4AFBC36A9",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9892329892329892,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18799804846316473,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A50B025E0E176432423A6E72",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9912309912309912,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18702228004553587,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-1C907A2372D3E41E56E58449",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19889412912668727,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-59540BDFA621595AEFC089E3",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        10,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9879009879009879,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1780777362172711,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7CA906E489B7035953DAF31C",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.148479427549195,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-79FA8C09A5B22656BBF609E9",
+      "Weights": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9901209901209901,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.10684664173036267,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-72A95E91B12204CD9A96E8FC",
+      "Weights": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.993006993006993,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11188811188811189,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-47A7024F78454EC4AC2AAB7B",
+      "Weights": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9872349872349873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12880143112701253,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8399EE28EA3DB28359DE456A",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9897879897879898,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.10066677508537973,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7412F0241419BD557EA1C0B4",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9877899877899878,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12815091884859325,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-BD94C2E0C32934CB4C06C614",
+      "Weights": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9931179931179931,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1688079362497967,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-2BE5AC830B0015BD67C7EB62",
+      "Weights": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9951159951159951,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1393722556513254,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-4515C2A4713528CA40A18099",
+      "Weights": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9851259851259851,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16783216783216784,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-494A189D15CE9F3283BF04E9",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9958929958929958,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12652463815254514,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9864579864579864,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15465929419417793,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-70B4311045DB00C239F9981F",
+      "Weights": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9952269952269952,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16783216783216784,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Weights": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9946719946719946,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.14652789071393724,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-35944DEBA2FAC3EE6484F210",
+      "Weights": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9876789876789877,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16344120995283787,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-920A377CD68713F08486BDBC",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9963369963369964,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13465604163278583,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-99FD28D6E2963B615FC39D5B",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.99000999000999,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15612294682062125,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-09E1E737EE6178062470A396",
+      "Weights": [
+        20,
+        15,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9856809856809857,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15189461701089607,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A0479BAA8875F7DE0D8A77AD",
+      "Weights": [
+        25,
+        10,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9831279831279831,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12457310131728737,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9846819846819846,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11953163115953813,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37C439AFB8A1F0CB0B8F2F7C",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9814629814629815,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11253862416653114,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A80608B528846CA068A1DC55",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.981018981018981,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13823385916409173,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8A24465C5FA0CFFAF34FEB08",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9918969918969919,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.17954138884371443,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-27720688B84D0F483815D66C",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9948939948939949,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16181492925678972,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37FCC4D232C47F74CBF41459",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9954489954489955,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1531956415677346,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-779F0EFA57A8EDCD559F8515",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9851259851259851,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.17775248007806146,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-3ACC8230D9922E8B86A52E4A",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        20,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9877899877899878,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16604325906651488,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.987012987012987,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16181492925678972,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-83696C46088C7AB4AFBC36A9",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9846819846819846,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13189136444950397,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A50B025E0E176432423A6E72",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9873459873459873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12424784517807774,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-1C907A2372D3E41E56E58449",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9844599844599845,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15628557489022604,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-59540BDFA621595AEFC089E3",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        10,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11790535046349,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7CA906E489B7035953DAF31C",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13059033989266547,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-79FA8C09A5B22656BBF609E9",
+      "Weights": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9921189921189921,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11562855748902261,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-72A95E91B12204CD9A96E8FC",
+      "Weights": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9928959928959928,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.10912343470483005,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-47A7024F78454EC4AC2AAB7B",
+      "Weights": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9814629814629815,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12701252236135957,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8399EE28EA3DB28359DE456A",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9911199911199912,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.09481216457960644,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7412F0241419BD557EA1C0B4",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9877899877899878,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12506098552610181,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-BD94C2E0C32934CB4C06C614",
+      "Weights": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.98989898989899,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15140673280208164,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-2BE5AC830B0015BD67C7EB62",
+      "Weights": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9917859917859918,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12538624166531143,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-4515C2A4713528CA40A18099",
+      "Weights": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9814629814629815,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.14669051878354203,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-494A189D15CE9F3283BF04E9",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9920079920079921,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11823060660269963,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9855699855699855,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13237924865831843,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-70B4311045DB00C239F9981F",
+      "Weights": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9916749916749916,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15742397137745975,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Weights": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9942279942279942,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1450642380874939,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-35944DEBA2FAC3EE6484F210",
+      "Weights": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9832389832389833,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15693608716864532,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-920A377CD68713F08486BDBC",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9953379953379954,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11758009432428038,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-99FD28D6E2963B615FC39D5B",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.988011988011988,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13660757846804358,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-09E1E737EE6178062470A396",
+      "Weights": [
+        20,
+        15,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9821289821289821,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12945194340543179,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A0479BAA8875F7DE0D8A77AD",
+      "Weights": [
+        25,
+        10,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9844599844599845,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11205073995771671,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9842379842379843,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.09481216457960644,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37C439AFB8A1F0CB0B8F2F7C",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.981018981018981,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.08472922426410799,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A80608B528846CA068A1DC55",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9841269841269841,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11936900308993333,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8A24465C5FA0CFFAF34FEB08",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9911199911199912,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16832005204098227,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-27720688B84D0F483815D66C",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9934509934509934,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15644820295983086,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37FCC4D232C47F74CBF41459",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.994005994005994,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15026833631484796,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-779F0EFA57A8EDCD559F8515",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9794649794649795,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16457960644007155,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-3ACC8230D9922E8B86A52E4A",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        20,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9857919857919858,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.14604000650512278,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.14538949422670353,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-83696C46088C7AB4AFBC36A9",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9844599844599845,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.12294682062123923,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A50B025E0E176432423A6E72",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9873459873459873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.11774272239388518,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-1C907A2372D3E41E56E58449",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9772449772449773,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.13823385916409173,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-59540BDFA621595AEFC089E3",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        10,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9805749805749806,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.10180517157261343,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7CA906E489B7035953DAF31C",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19482842738656692,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-79FA8C09A5B22656BBF609E9",
+      "Weights": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9923409923409924,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1707594730850545,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-72A95E91B12204CD9A96E8FC",
+      "Weights": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9933399933399933,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16685639941453895,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-47A7024F78454EC4AC2AAB7B",
+      "Weights": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9862359862359862,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19125060985526102,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8399EE28EA3DB28359DE456A",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9902319902319903,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.15156936087168646,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7412F0241419BD557EA1C0B4",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9903429903429903,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16929582045861116,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-BD94C2E0C32934CB4C06C614",
+      "Weights": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.989010989010989,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22898032200357782,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-2BE5AC830B0015BD67C7EB62",
+      "Weights": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9937839937839937,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1922263782728899,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-4515C2A4713528CA40A18099",
+      "Weights": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.985014985014985,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22832980972515857,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-494A189D15CE9F3283BF04E9",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9945609945609946,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18149292567897218,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9855699855699855,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19141323792486584,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-70B4311045DB00C239F9981F",
+      "Weights": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9926739926739927,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22572776061148153,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Weights": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9943389943389943,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19173849406407545,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-35944DEBA2FAC3EE6484F210",
+      "Weights": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9887889887889888,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22767929744673931,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-920A377CD68713F08486BDBC",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9955599955599955,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1780777362172711,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-99FD28D6E2963B615FC39D5B",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.9904539904539904,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20556187998048464,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-09E1E737EE6178062470A396",
+      "Weights": [
+        20,
+        15,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19434054317775248,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A0479BAA8875F7DE0D8A77AD",
+      "Weights": [
+        25,
+        10,
+        15,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9857919857919858,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.17157261343307856,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9877899877899878,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.16766953976256302,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37C439AFB8A1F0CB0B8F2F7C",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        10,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9825729825729825,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.14880468368840463,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A80608B528846CA068A1DC55",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.984015984015984,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.17742722393885185,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-8A24465C5FA0CFFAF34FEB08",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9901209901209901,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23890063424947147,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-27720688B84D0F483815D66C",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9962259962259963,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2110912343470483,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-37FCC4D232C47F74CBF41459",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9954489954489955,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.212229630834282,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-779F0EFA57A8EDCD559F8515",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        20,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9842379842379843,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23255813953488372,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-3ACC8230D9922E8B86A52E4A",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        20,
+        5
+      ],
+      "RankCorrelation": {
+        "Value": 0.988011988011988,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20962758172060497,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9893439893439894,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21385591153033012,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-83696C46088C7AB4AFBC36A9",
+      "Weights": [
+        25,
+        10,
+        15,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9854589854589855,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1922263782728899,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-A50B025E0E176432423A6E72",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9902319902319903,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1852333712798829,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-1C907A2372D3E41E56E58449",
+      "Weights": [
+        25,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22149943080175638,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-7CA906E489B7035953DAF31C",
+      "PerturbedWeightId": "weight-59540BDFA621595AEFC089E3",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        10,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9872349872349873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18149292567897218,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.32346723044397463,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-C7948611D4D5E07A20B5F659",
+      "Weights": [
+        10,
+        5,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9760239760239761,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3062286550658644,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-24D741A89069294D1BB05466",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9905649905649906,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.28947796389656855,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-D024FDD3DB24B21D18748013",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9872349872349873,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.318751016425435,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-3EB9B49765EE665288E13747",
+      "Weights": [
+        5,
+        10,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9790209790209791,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.32818344446251424,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-50C0A6C0808CBC432728B544",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9948939948939949,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.31061961294519436,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-CCF2750C497B09AAB82E6FA8",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.989010989010989,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3291592128801431,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-B8D28926F98D67C411D22B2A",
+      "Weights": [
+        5,
+        5,
+        10,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9814629814629815,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3278581883233046,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-6B05D06673F9A8521BB38240",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9967809967809967,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.31696210765978206,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-EDE762547BB1401971E6470D",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9903429903429903,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3338754268986827,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-5EE002F10E0FA1560B1886D3",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.9829059829059829,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3107822410147992,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F1",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-E356149CD17E2E0700E23C62",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.986013986013986,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.29891039193364777,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.21499430801756383,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-C7948611D4D5E07A20B5F659",
+      "Weights": [
+        10,
+        5,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9857919857919858,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2146690518783542,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-24D741A89069294D1BB05466",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9923409923409924,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1806797853309481,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-D024FDD3DB24B21D18748013",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9886779886779887,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19775573263945356,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-3EB9B49765EE665288E13747",
+      "Weights": [
+        5,
+        10,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9822399822399822,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2346723044397463,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-50C0A6C0808CBC432728B544",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9952269952269952,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20377297121483168,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-CCF2750C497B09AAB82E6FA8",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9885669885669885,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.22784192551634413,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-B8D28926F98D67C411D22B2A",
+      "Weights": [
+        5,
+        5,
+        10,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9847929847929848,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.24508050089445438,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-6B05D06673F9A8521BB38240",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9962259962259963,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.212229630834282,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-EDE762547BB1401971E6470D",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9907869907869908,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2348349325093511,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-5EE002F10E0FA1560B1886D3",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.983016983016983,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23792486583184258,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F2",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-E356149CD17E2E0700E23C62",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.98989898989899,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2049113677020654,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20588713611969425,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-C7948611D4D5E07A20B5F659",
+      "Weights": [
+        10,
+        5,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9822399822399822,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20507399577167018,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-24D741A89069294D1BB05466",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9941169941169942,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.1790535046349,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-D024FDD3DB24B21D18748013",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9893439893439894,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19824361684826802,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-3EB9B49765EE665288E13747",
+      "Weights": [
+        5,
+        10,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9825729825729825,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2203610343145227,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-50C0A6C0808CBC432728B544",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9961149961149961,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.19190112213368027,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-CCF2750C497B09AAB82E6FA8",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9895659895659895,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2156448202959831,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-B8D28926F98D67C411D22B2A",
+      "Weights": [
+        5,
+        5,
+        10,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9831279831279831,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.23207025532606929,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-6B05D06673F9A8521BB38240",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9958929958929958,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.20084566596194503,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-EDE762547BB1401971E6470D",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9914529914529915,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2301187184908115,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-5EE002F10E0FA1560B1886D3",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.9846819846819846,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2099528378598146,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F3",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-E356149CD17E2E0700E23C62",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.9881229881229882,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.18084241340055293,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 1,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.29094161652301187,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-C7948611D4D5E07A20B5F659",
+      "Weights": [
+        10,
+        5,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.97990897990898,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2772808586762075,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-24D741A89069294D1BB05466",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9887889887889888,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.252398764026671,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-D024FDD3DB24B21D18748013",
+      "Weights": [
+        10,
+        5,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9894549894549894,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2650837534558465,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-3EB9B49765EE665288E13747",
+      "Weights": [
+        5,
+        10,
+        5,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9813519813519813,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.302162953325744,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-50C0A6C0808CBC432728B544",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9936729936729937,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.27906976744186046,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-CCF2750C497B09AAB82E6FA8",
+      "Weights": [
+        5,
+        10,
+        5,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9854589854589855,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.28476174987802894,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-B8D28926F98D67C411D22B2A",
+      "Weights": [
+        5,
+        5,
+        10,
+        30,
+        35,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9845709845709846,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.3122458936412425,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-6B05D06673F9A8521BB38240",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        30,
+        15
+      ],
+      "RankCorrelation": {
+        "Value": 0.9957819957819958,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2828102130427712,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-EDE762547BB1401971E6470D",
+      "Weights": [
+        5,
+        5,
+        10,
+        35,
+        35,
+        10
+      ],
+      "RankCorrelation": {
+        "Value": 0.9892329892329892,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2911042445926167,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-5EE002F10E0FA1560B1886D3",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.9805749805749806,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.29289315335826965,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    },
+    {
+      "Fold": "F4",
+      "ReferenceWeightId": "weight-F1260E810AA8F1ACA995FD1F",
+      "PerturbedWeightId": "weight-E356149CD17E2E0700E23C62",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "RankCorrelation": {
+        "Value": 0.9834609834609834,
+        "Reason": null
+      },
+      "RankIc": {
+        "Value": 0.2681736867783379,
+        "Reason": null
+      },
+      "Coverage": 1,
+      "Status": "EVALUATED"
+    }
+  ],
+  "Constraints": "Each weight 5..35, step 5, sum 100; transfer 5 between two components; no OOS-selected reference"
+}

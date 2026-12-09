@@ -1,0 +1,47 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Tiers": [
+    {
+      "Name": "TechnicalPilot",
+      "Instruments": 2,
+      "Years": 0,
+      "Status": "PLANNING_ONLY",
+      "Requirement": "One month, two exact requests; parser/retention test only"
+    },
+    {
+      "Name": "SmallResearchDataset",
+      "Instruments": 20,
+      "Years": 2,
+      "Status": "PLANNING_ONLY",
+      "Requirement": "Independent rights, PIT membership, benchmark, actions and sufficient registered fold history required"
+    },
+    {
+      "Name": "StandardResearchDataset",
+      "Instruments": 100,
+      "Years": 4,
+      "Status": "PLANNING_ONLY",
+      "Requirement": "Not an acquisition authorization"
+    },
+    {
+      "Name": "ExtendedResearchDataset",
+      "Instruments": 300,
+      "Years": 5,
+      "Status": "PLANNING_ONLY",
+      "Requirement": "Not an acquisition authorization"
+    }
+  ],
+  "LegacyCacheStatus": "INELIGIBLE_AS_PIT_WITHOUT_RAW_PUBLICATION_REVISION_UNIVERSE_AND_RIGHTS_EVIDENCE",
+  "CorporateActions": "BLOCKED_INDEPENDENT_ARCHIVE_REQUIRED",
+  "RealBaseline": "NOT_RUN",
+  "RealOOS": "NOT_RUN",
+  "ProductionETL": "NOT_ENABLED",
+  "Phase4X": "Engineering planning only; no real acquisition/execution eligibility without independent rights, scope, environment, dataset and consent"
+}

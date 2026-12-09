@@ -1,0 +1,45 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Archive": {
+    "Version": "CorporateActionArchive-v1",
+    "EvidenceClass": "Synthetic",
+    "Actions": [],
+    "Digest": "C89A93E7818BA18F95762B796674DE37DAF425847734CC085BF8FF8621575355"
+  },
+  "Adapter": "BLOCKED_INDEPENDENT_CORPORATE_ACTION_ACQUIRE_STORE_RESEARCH_APPROVAL_REQUIRED",
+  "CoreReceipt": {
+    "exitCode": 0,
+    "at": "2026-12-08T16:07:17.180835+00:00",
+    "seconds": 0.9431537999771535,
+    "codeCommitSha": "0000000000000000000000000000000000000000",
+    "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+    "logSha256": "cf30d8dab59a25fb9e2c514d0ddfcffc09720d20c75223e4b8769f367dc10d4c"
+  },
+  "Checks": [
+    "inline dividend double count blocked",
+    "dividend entitlement before payment",
+    "dividend actual payment and income once",
+    "cash dividend no duplicate payment",
+    "stock dividend receivable valuation",
+    "stock dividend basis conservation",
+    "sell before stock dividend payment preserves receivable basis",
+    "split quantity and basis",
+    "capital reduction receivable paid",
+    "corporate archive tamper",
+    "late corporate knowledge blocked",
+    "mark-to-market breach creates reduction signal",
+    "stock entitlement basis ledger",
+    "corporate trading block Suspension",
+    "corporate trading block Delisting",
+    "identity mapping preserves quantity cost and equity",
+    "fractional entitlement requires independent cash-in-lieu evidence"
+  ]
+}

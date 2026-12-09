@@ -1,0 +1,26 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Policy": {
+    "Version": "RobustDevelopmentObjective-v1",
+    "Seed": 336,
+    "BlockLength": 20,
+    "Replications": 100,
+    "PerturbationStep": 5,
+    "FoldPenalty": 20,
+    "ConcentrationPenalty": 10,
+    "TurnoverPenalty": 0.1
+  },
+  "RegisteredAt": "2026-12-08T16:25:38.3381884+00:00",
+  "Formula": "mean(saved development quality) - 20*populationSD(fold quality) - 10*sum((weight/100)^2) - 0.1*mean(turnover); null unless all folds meet new trade minima",
+  "Bootstrap": "Seeded circular blocks of 20 trading dates, 100 replications, separately within each fold; aggregate fold mean RankIC; no cross-fold/OOS sampling",
+  "Calibration": "Saved corresponding Train-fitted parameters only; no new fit from Validation/OOS",
+  "Interpretation": "Post-hoc hardening of known synthetic evidence, not preregistered independent market validation"
+}

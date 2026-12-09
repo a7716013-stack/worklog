@@ -7,6 +7,13 @@
 @foreach(var tab in new[]{("overview","研究總覽"),("weights","權重最佳化"),("backtests","完整模型回測"),("folds","Walk-forward"),("regimes","市場環境分析"),("thresholds","推薦與波段門檻研究"),("comparison","模型比較"),("oos","Independent OOS")}) {
 <button type="button" class="btn btn-light" role="tab" aria-selected="false" data-model-tab="@tab.Item1">@tab.Item2</button>
 }
+</div>
+<h3 class="mt-4">研究強化 · v3.3.6 Phase 4W.1</h3>
+<p>歷史零交易診斷與開發研究分開保存。公司行動與市場資料未取得獨立核准，真實研究維持 BLOCKED。</p>
+<div class="d-flex flex-wrap gap-2" role="tablist" aria-label="研究強化">
+@foreach(var tab in new[]{("execution-funnel","交易診斷"),("score-distribution","分數分布"),("weight-stability","權重穩定性"),("rebalance","資金配置及再平衡"),("risk-exposure","每日風險監控"),("cost-stress","成本壓力測試"),("corporate-actions","公司行動及資料就緒"),("champion-challenger","Champion–Challenger"),("promotion-readiness","Promotion Readiness")}) {
+<button type="button" class="btn btn-light" role="tab" aria-selected="false" data-model-tab="@tab.Item1">@tab.Item2</button>
+}
 </div><p data-model-status aria-live="polite">正在讀取研究紀錄。</p><div data-model-content role="tabpanel" style="overflow-wrap:anywhere"></div>
 </section><script src="~/js/model-research.js" asp-append-version="true" defer></script>
 }

@@ -1,0 +1,2726 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Historical": [
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-12",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-19",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-03-26",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-04-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-07",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-14",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-21",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-05-28",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-04",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-11",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-18",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-06-25",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-02",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-09",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-16",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-23",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-07-30",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-06",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-13",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-20",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-08-27",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    },
+    {
+      "Date": "2021-09-03",
+      "ModelIdentity": "885E90E8D335E88116F03E5067569E27667910D10273DBD9FAA2354D620F586F",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Stage": "Allocation",
+      "Unit": "Instrument",
+      "PrimaryReason": "BELOW_MINIMUM_TRADING_UNIT",
+      "AdditionalReasons": [],
+      "OrderId": null
+    }
+  ],
+  "Development": [
+    {
+      "Model": "Candidate-v1/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "FA2DE3D1D7BE6B3F704927B01495D303CFADEC36337B75E5D56BE50D7067A6DA"
+    },
+    {
+      "Model": "Candidate-v1/EndToEnd",
+      "Reasons": {},
+      "Digest": "97113CAD367994F3D8692EE637C4C3B1535B65CDBA1121448E21D124DF7A9ABD"
+    },
+    {
+      "Model": "ResearchCandidate/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "86F0C41A677A382286EB8FD76D42A9EFD71DD30522B14CFCB7CC7183FB880EBD"
+    },
+    {
+      "Model": "ResearchCandidate/EndToEnd",
+      "Reasons": {},
+      "Digest": "C50EA6E6E56CFCEEF6A1AF30758D3A623D0FD923CAE2997BD63745A1844CF522"
+    },
+    {
+      "Model": "LegacyRadar/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "9173EB6E9DEC13A9843433D5E5B39AAD4E005398A3A7A75D26019D279CB24BCE"
+    },
+    {
+      "Model": "LegacyRadar/EndToEnd",
+      "Reasons": {},
+      "Digest": "4C48CD61A4D642248AB81FD1AF63F6452EE6A6EC694679CC0EAB7E760E0B642E"
+    },
+    {
+      "Model": "LegacySwing/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "96BF0B1939698EF2E67146DADB352A5201FCAF73F703241ABD1EC9BFD5F6687B"
+    },
+    {
+      "Model": "LegacySwing/EndToEnd",
+      "Reasons": {},
+      "Digest": "44BE1C73922FDA0A06115BE07367C4881C1AC8BBB885A7E90A4DFAE5E5709FC6"
+    },
+    {
+      "Model": "LegacySwingStrategy1/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "B6CA6F20C86FBA2DD9B50A6CB124C9594178693D155947B37C091E56154F7109"
+    },
+    {
+      "Model": "LegacySwingStrategy1/EndToEnd",
+      "Reasons": {},
+      "Digest": "D6059AAAB4C227B3607E87DB052C7EA711042C5FD4974D8EA5E51F0A6DD2E1A6"
+    },
+    {
+      "Model": "LegacySwingStrategy2/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "ACBCBBDB08CFB38F0FC9967BDE49141E2CA5AA31FDD8E48C9090FDD4A0F940D5"
+    },
+    {
+      "Model": "LegacySwingStrategy2/EndToEnd",
+      "Reasons": {},
+      "Digest": "878A93D50A3F0E0FD83906555C1B23BF984B89BCD127E8A2B2148125E6323221"
+    },
+    {
+      "Model": "LegacySwingStrategy3/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "F31AB1AF906612B6537A213B722F758F055888B48D1A9608FFF9072FA0925C14"
+    },
+    {
+      "Model": "LegacySwingStrategy3/EndToEnd",
+      "Reasons": {},
+      "Digest": "DDB60330416F497B7102BF8E6BF306E609CE70AFC0B4FA402A9BDDEA6AA398F1"
+    },
+    {
+      "Model": "LegacySwingStrategy4/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "B27309FBAB82B0459BD3FB843928651D284D53E71286F986E66A98497A76A6D5"
+    },
+    {
+      "Model": "LegacySwingStrategy4/EndToEnd",
+      "Reasons": {},
+      "Digest": "F9F40930F9803B3BB1716D9EE73F88AECAA280B02BB68EC026D7F8D83C79C861"
+    },
+    {
+      "Model": "LegacySwingStrategy5/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "548A25E9B6CD7073CCC7D2D04675DEF8AF293DA42ECEF22334F7891D0E22554A"
+    },
+    {
+      "Model": "LegacySwingStrategy5/EndToEnd",
+      "Reasons": {},
+      "Digest": "00F5AB922E319B93095D99BEC9AD9EA0C5C8420ED6BEB4A0C58C6B578ACD6682"
+    },
+    {
+      "Model": "LegacySwingStrategy6/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "FD589649F34406574648A394658D39A8F0527282107B4E19E4D621FBC8034827"
+    },
+    {
+      "Model": "LegacySwingStrategy6/EndToEnd",
+      "Reasons": {},
+      "Digest": "2D96BA18990F85C0A353745DFCE813B7FCD5440FD3B8149F828D7E8179D6BD35"
+    },
+    {
+      "Model": "LegacySwingStrategy7/ScoreOnlyCommonThreshold70",
+      "Reasons": {},
+      "Digest": "D35C1653ACB7D4DFF191199C55C4C037D1DC6E49B606947A74E493C5B729E2BA"
+    },
+    {
+      "Model": "LegacySwingStrategy7/EndToEnd",
+      "Reasons": {},
+      "Digest": "D62934B1071729D938A4A9D9CB16383AE5D187CA2E0BF7C8F744D509861B112B"
+    }
+  ],
+  "Units": "Primary reason counted once per rejection; order attempts may repeat across dates; never sum different units"
+}

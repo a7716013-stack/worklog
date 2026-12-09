@@ -1,0 +1,120 @@
+using WorkJournal.Domain.Research;
+using WorkJournal.Application.Research;
+using WorkJournal.Web.Services.Research;
+int count=0;var started=DateTimeOffset.UtcNow;
+void Check(bool condition,string name){if(!condition)throw new Exception("FAIL "+name);count++;Console.WriteLine("PASS "+name);}
+void Reject(Action action,string name){try{action();}catch(Exception e)when(e is ArgumentException or IOException or InvalidDataException or InvalidOperationException){Check(true,name);return;}throw new Exception("FAIL accepted "+name);}
+var now=new DateTimeOffset(2020,1,1,0,0,0,TimeSpan.Zero);
+var protocol=new HardeningProtocol("test-v1",now,now.AddSeconds(1),new(MinimumClosedCycles:1,MinimumInstruments:1),
+    new(CashReserve:0,WeightTolerance:0),new(MaxExposure:1,MaxPosition:1,MaxSector:1,ReduceOnBreach:false),new(),[.5m,1,1.5m,2,3]);
+protocol.Validate();Check(protocol.Digest.Length==64,"protocol digest no recursion");
+Reject(()=>(protocol with{StartedAt=now}).Validate(),"registration precedes execution");
+Reject(()=>(protocol with{Samples=new(MinimumClosedCycles:0)}).Validate(),"minimum sample cannot be zero");
+var sample=new TradeSamplePolicy();
+Check(ResearchValidity.Classify(sample,0,0,0,1)=="COMPLETED_NO_TRADES","zero trading is not valid");
+Check(ResearchValidity.Classify(sample,100,1,5,1)=="INSUFFICIENT_TRADES","partial fills do not inflate cycles");
+Check(ResearchValidity.Classify(sample,100,30,5,.8m)=="INSUFFICIENT_COVERAGE","coverage precedence");
+Check(ResearchValidity.Classify(sample,100,30,5,1)=="COMPLETED_VALID","minimum sample valid");
+Check(ResearchValidity.Classify(sample,100,30,5,1,dataBlocked:true)=="BLOCKED_BY_DATA","data gate precedence");
+Check(ResearchValidity.Classify(sample,100,30,5,1,failed:true)=="FAILED_EXECUTION","execution failure precedence");
+var dates=Enumerable.Range(0,80).Select(i=>new DateOnly(2020,1,1).AddDays(i)).ToArray();
+var bars=dates.Select(d=>new ResearchBar(d,"A",100,100,10000000,"Stock")).ToArray();
+var signals=dates.Select(d=>new ModelSignal(d,"A",90,1,true,new DateTimeOffset(d.ToDateTime(new TimeOnly(18,0)),TimeSpan.Zero))).ToArray();
+var sectors=new[]{new InstrumentSector("A","Technology",dates[0],dates[^1],now.AddDays(-1))};
+var costs=new ExecutionCostPolicy("test",dates[0],dates[^1],"Stock",0,0,0,0,0,LotSize:1000);
+var strategy=new PortfolioPolicy("test","SCORE_REBALANCE",TopN:1,RebalanceSessions:5,InitialCapital:100000,MaxPositionWeight:1);
+var archive=CorporateActionValidation.Create("Synthetic",[]);
+HardenedPortfolio Run(ResearchBar[]? b=null,ModelSignal[]? s=null,HardeningProtocol? p=null,CorporateActionArchive? a=null,ExecutionCostPolicy? c=null,PortfolioPolicy? st=null)=>
+    ResearchPortfolio.Run(st??strategy,c??costs,dates,b??bars,s??signals,p??protocol,a??archive,sectors);
+var baseline=Run();Check(baseline.Portfolio.Trades.First().FilledShares==1000,"exact initial allocation");
+Check(baseline.Portfolio.Trades.All(t=>t.Date>t.DecisionDate),"next session fill only");
+Check(baseline.Digest==Run().Digest,"deterministic replay all ledgers");
+Check(baseline.Portfolio.Equity.All(e=>e.Equity==100000&&e.Cash>=0),"flat zero-cost equity accounting");
+Check(baseline.Status=="INSUFFICIENT_TRADES","open holdings do not count closed cycle");
+var exits=signals.Select((s,i)=>i>=5?s with{Score=0}:s).ToArray();var closed=Run(s:exits);
+Check(closed.ClosedCycles==1&&closed.Status=="COMPLETED_VALID","one fully closed position cycle");
+Check(closed.Settlements.Single().SettlementDate==dates[8],"T+2 sale settlement");
+Check(closed.Portfolio.Equity[6].Cash==0&&closed.Portfolio.Equity[8].Cash==100000,"unsettled cash not spendable");
+Check(closed.Portfolio.Equity.All(e=>e.Equity==100000),"unsettled receivable remains equity");
+var resized=Run(b:bars.Select((b,i)=>i>=5?b with{Open=200,Close=200}:b).ToArray(),p:protocol with{Risk=protocol.Risk with{MaxPosition=.5m}});
+Check(resized.Rebalance.Any(r=>r.ActualShares>0&&r.TargetShares>0&&r.RebalanceDelta<0),"retained holdings resize without membership change");
+var partial=Run(c:costs with{ParticipationRate=.00001m});
+Check(partial.Portfolio.Trades.Any(t=>t.Status=="PARTIAL"),"volume partial fill");Check(partial.Orders.Any(o=>o.Status=="EXPIRED"),"persistent order expiry");
+Check(partial.Portfolio.Equity.All(e=>e.Cash>=0),"partial fill cash never negative");
+var small=Run(st:strategy with{InitialCapital=10000},p:protocol with{Rebalance=protocol.Rebalance with{AllowOddLots=false}});
+Check(small.Status=="COMPLETED_NO_TRADES","whole lot allocation blocks insufficient capital");
+Check(Run(st:strategy with{InitialCapital=10000}).Portfolio.Trades.Any(t=>t.FilledShares==100),"explicit odd lot policy");
+foreach(var rejection in new[]{"SUSPENDED","LIMIT_UP","MISSING_OPEN","NO_KNOWN_LIQUIDITY","DELISTED_NO_EXIT"}) {
+    var modified=bars.Select((b,i)=>i==1?rejection switch{"SUSPENDED"=>b with{Suspended=true},"LIMIT_UP"=>b with{LimitUp=true},"MISSING_OPEN"=>b with{Open=null},"NO_KNOWN_LIQUIDITY"=>b with{Volume=0},_=>b with{Delisted=true}}:b).ToArray();
+    Check(Run(b:modified).Rejections.Any(r=>r.PrimaryReason==rejection),"accurate rejection "+rejection);
+}
+Reject(()=>Run(s:signals.Select(s=>s with{AvailableAt=s.AvailableAt.AddDays(1)}).ToArray()),"future signal blocked");
+Reject(()=>Run(b:bars.Select(b=>b with{PriceBasis="Adjusted"}).ToArray()),"adjusted raw action double count blocked");
+Reject(()=>Run(b:bars.Select(b=>b with{CashDividend=1}).ToArray()),"inline dividend double count blocked");
+CorporateActionRecord Action(string kind,decimal factor=1,decimal cash=0)=>new("action","A",kind,dates[0],dates[2],dates[2],dates[4],now,now,"r1","raw","synthetic-permission",factor,cash);
+var cashAction=CorporateActionValidation.Create("Synthetic",[Action("CashDividend",cash:1)]);
+var dividend=Run(b:bars.Select((b,i)=>i>=2?b with{Open=99,Close=99}:b).ToArray(),a:cashAction,st:strategy with{RebalanceSessions=100});
+Check(dividend.Portfolio.Equity[2].Cash==0&&dividend.Portfolio.Equity[2].Equity==100000,"dividend entitlement before payment");
+Check(dividend.Portfolio.Equity[4].Cash==1000&&dividend.Portfolio.Equity[4].RealizedPnL==1000,"dividend actual payment and income once");
+Check(dividend.CorporateActions.Count(f=>f.Kind=="PAYMENT")==1,"cash dividend no duplicate payment");
+var stockAction=CorporateActionValidation.Create("Synthetic",[Action("StockDividend",2)]);
+var stock=Run(b:bars.Select((b,i)=>i>=2?b with{Open=50,Close=50}:b).ToArray(),a:stockAction,st:strategy with{RebalanceSessions=100});
+Check(stock.Portfolio.Equity[2].Positions.Single().Shares==1000&&stock.Portfolio.Equity[2].Equity==100000,"stock dividend receivable valuation");
+Check(stock.Portfolio.Equity[4].Positions.Single().Shares==2000&&stock.Portfolio.Equity[4].Positions.Single().AverageCost==50,"stock dividend basis conservation");
+var sellBeforePayment=Run(b:bars.Select((b,i)=>i>=2?b with{Open=50,Close=50}:b).ToArray(),s:signals.Select((s,i)=>i>=2?s with{Score=0}:s).ToArray(),a:stockAction,st:strategy with{RebalanceSessions=1});
+Check(sellBeforePayment.Portfolio.Trades.Where(t=>t.Side=="SELL").All(t=>t.RealizedPnL==0),"sell before stock dividend payment preserves receivable basis");
+Check(sellBeforePayment.ClosedCycles==1,"stock receivable keeps position cycle open");
+var split=Run(b:bars.Select((b,i)=>i>=2?b with{Open=50,Close=50}:b).ToArray(),a:CorporateActionValidation.Create("Synthetic",[Action("StockSplit",2)]));
+Check(split.Portfolio.Equity[2].Positions.Single().Shares==2000&&split.Portfolio.Equity[2].Equity==100000,"split quantity and basis");
+var reduction=Run(a:CorporateActionValidation.Create("Synthetic",[Action("CapitalReduction",.5m,50)]),st:strategy with{RebalanceSessions=100});
+Check(reduction.Portfolio.Equity[2].Positions.Single().Shares==500&&reduction.Portfolio.Equity[4].Cash==50000,"capital reduction receivable paid");
+Reject(()=>CorporateActionValidation.Create("RealApproved",[]),"unapproved real archive blocked");
+Reject(()=>new BlockedRealCorporateActionSource().Read(),"real adapter fail closed");
+Reject(()=>Run(a:archive with{Digest="tampered"}),"corporate archive tamper");
+Reject(()=>CorporateActionValidation.Create("Synthetic",[Action("CashDividend") with{AvailableAt=now.AddDays(3)}]),"late corporate knowledge blocked");
+Check(baseline.Risk[0].HistoricalVaR.Value is null&&baseline.Risk[0].HistoricalVaR.Reason is not null,"short risk history null reason");
+Check(baseline.Risk[^1].HistoricalVaR.Value==0&&baseline.Risk[^1].ExpectedShortfall.Value==0,"zero-loss historical VaR and ES");
+var breach=Run(b:bars.Select((b,i)=>i>=2?b with{Open=300,Close=300}:b).ToArray(),p:protocol with{Risk=protocol.Risk with{MaxPosition=.5m,ReduceOnBreach=true}});
+Check(breach.Risk.Any(r=>r.Breaches.Length>0&&r.ReductionSignal),"mark-to-market breach creates reduction signal");
+Check(breach.Portfolio.Trades.All(t=>t.Date>t.DecisionDate),"risk signal no guaranteed immediate execution");
+var missing=Run(b:bars.Select((b,i)=>i==2?b with{Close=null}:b).ToArray());Check(missing.Portfolio.Equity[2].Equity is null,"missing mark not forward filled");
+var bootstrap=RobustWeightResearch.BlockBootstrap([Enumerable.Range(0,60).Select(i=>(decimal)i/60).ToArray()],protocol.Robust);
+Check(bootstrap.SequenceEqual(RobustWeightResearch.BlockBootstrap([Enumerable.Range(0,60).Select(i=>(decimal)i/60).ToArray()],protocol.Robust)),"seeded block bootstrap deterministic");
+Check(RobustWeightResearch.BlockBootstrap([[1,2]],protocol.Robust).Length==0,"short bootstrap history insufficient");
+Reject(()=>RobustWeightResearch.BlockBootstrap([[1,2]],protocol.Robust with{BlockLength=0}),"invalid bootstrap block rejected");
+var stress=CostStressResearch.Run(strategy,costs with{BuyCommission=.001m,SellCommission=.001m,SellTransactionTax=.003m,Slippage=.001m},dates,bars,exits,protocol,archive,sectors,[]);
+Check(stress.Length==5&&stress.Select(r=>r.SignalDigest).Distinct().Count()==1,"five cost scenarios same signals");
+Check(stress.Select(r=>r.PortfolioDigest).Distinct().Count()==5,"cost scenarios rerun portfolio");
+Check(stress.All(r=>r.Performance.Metrics.ContainsKey("SortinoRatio")&&r.Performance.Metrics.ContainsKey("MaximumDrawdown")),"stress actual performance metrics");
+var funnel=ExecutionFunnel.DiagnoseV2("test","dataset",signals,baseline,70,false);
+Check(funnel.Stages.All(s=>s.InputCount==s.PassedCount+s.RejectedCount),"funnel conservation");
+Check(funnel.Stages.Any(s=>s.Unit=="Order")&&funnel.Stages.Any(s=>s.Unit=="Instrument"),"separate funnel units");
+Check(funnel.Distributions.Count(s=>!s.NoTradeDay)==1,"no trade days use fills");
+Check(new[]{baseline,closed,dividend,stock,split,reduction,sellBeforePayment}.All(r=>r.Accounting.All(a=>a.EquityReconciliationDifference==0)),"daily equity reconciles capital realized unrealized and receivables");
+Check(dividend.Accounting[2].CashReceivables==1000&&dividend.Accounting[4].CashReceivables==0,"cash receivable ledger");
+Check(stock.Accounting[2].StockReceivableBasis==50000&&stock.Accounting[4].StockReceivableBasis==0,"stock entitlement basis ledger");
+foreach(var allocation in new[]{"EqualWeight","ScoreWeighted","RankWeighted","InverseVolatility","RiskBudget"}) {
+    var changing=bars.Select((b,i)=>b with{Open=100+i%3,Close=100+i%3}).ToArray();
+    var result=Run(b:changing,p:protocol with{Rebalance=protocol.Rebalance with{Allocation=allocation,RiskBudgets=new(){{"A",1}}}});
+    Check(result.Portfolio.Trades.Any(t=>t.FilledShares>0),"allocation executable "+allocation);
+    if(allocation is "InverseVolatility" or "RiskBudget")checkLookback(result);
+}
+void checkLookback(HardenedPortfolio result)=>Check(result.Rejections.Any(r=>r.PrimaryReason=="INSUFFICIENT_VOLATILITY_OR_RISK_BUDGET"),"volatility allocation fails closed before lookback");
+foreach(var kind in new[]{"Suspension","Delisting"}) {
+    var action=Action(kind) with{EffectiveDate=dates[1],RecordDate=dates[1]};
+    var result=Run(a:CorporateActionValidation.Create("Synthetic",[action]));
+    Check(result.Rejections.Any(r=>r.PrimaryReason=="CORPORATE_ACTION_NOT_TRADABLE"),"corporate trading block "+kind);
+}
+var rename=Action("IdentityChange") with{NewInstrument="B"};
+var renamedBars=bars.Select((b,i)=>i>=2?b with{Instrument="B"}:b).ToArray();
+var renamedSignals=signals.Select((s,i)=>i>=2?s with{Instrument="B"}:s).ToArray();
+var renamed=ResearchPortfolio.Run(strategy,costs,dates,renamedBars,renamedSignals,protocol,CorporateActionValidation.Create("Synthetic",[rename]),
+    [sectors[0],sectors[0] with{Instrument="B"}]);
+Check(renamed.Portfolio.Equity[2].Positions.Single().Instrument=="B"&&renamed.Portfolio.Equity[2].Equity==100000,"identity mapping preserves quantity cost and equity");
+Reject(()=>Run(a:CorporateActionValidation.Create("Synthetic",[Action("StockDividend",1.0005m)])),"fractional entitlement requires independent cash-in-lieu evidence");
+var readiness=HardeningDataReadiness.Create(new string('a',40),new DateTimeOffset(2026,12,8,1,0,0,TimeSpan.Zero));
+Check(readiness.OriginalPilotStatus=="EXPIRED"&&!readiness.OriginalWindowExtended,"expired Pilot never silently extended");
+Check(readiness.Rights.Length==12&&readiness.Rights.All(r=>r.Status.StartsWith("BLOCKED")),"four independent rights for three providers remain blocked");
+Check(!readiness.Proposal.ExecutionConsent&&readiness.Proposal.IndependentReviewer is null&&readiness.Proposal.Blockers.Length>0,"review-only proposal grants no execution");
+Check(readiness.Tiers.Length==4&&readiness.Tiers.All(t=>t.Status=="PLANNING_ONLY"),"dataset capacities are planning only");
+Console.WriteLine($"Phase4W1: {count} passed, 0 failed, 0 skipped; {(DateTimeOffset.UtcNow-started).TotalSeconds:F2}s");

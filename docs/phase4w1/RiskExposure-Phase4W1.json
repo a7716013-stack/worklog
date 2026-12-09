@@ -1,0 +1,2718 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Daily": [
+    {
+      "Date": "2020-09-22",
+      "Exposure": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Sectors": {},
+      "CashRatio": {
+        "Value": 1,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-23",
+      "Exposure": {
+        "Value": 0.400872890336684,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20062093685970184,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector0": 0.20025195347698216,
+        "SyntheticSector1": 0.20062093685970184
+      },
+      "CashRatio": {
+        "Value": 0.5991271096633161,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.12857621178618106,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-24",
+      "Exposure": {
+        "Value": 0.201025480101296,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10053890913951327,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector0": 0.10053890913951327,
+        "SyntheticSector1": 0.10048657096178273
+      },
+      "CashRatio": {
+        "Value": 0.5992372764734686,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.00018384505516904002,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06426853068691359,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-25",
+      "Exposure": {
+        "Value": 0.20162438777003897,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10084398498932007,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector0": 0.10084398498932007,
+        "SyntheticSector1": 0.1007804027807189
+      },
+      "CashRatio": {
+        "Value": 0.598788090934583,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.0642608431441713,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-28",
+      "Exposure": {
+        "Value": 0.20221936547218836,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10113326452811515,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector0": 0.10113326452811515,
+        "SyntheticSector1": 0.1010861009440732
+      },
+      "CashRatio": {
+        "Value": 0.7977806345278117,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06425315744031485,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-29",
+      "Exposure": {
+        "Value": 0.2028081880428308,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10140519356470468,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector0": 0.10140519356470468,
+        "SyntheticSector1": 0.10140299447812612
+      },
+      "CashRatio": {
+        "Value": 0.7971918119571693,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06424547357468449,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-09-30",
+      "Exposure": {
+        "Value": 0.20072611701266738,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20072611701266738,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20072611701266738
+      },
+      "CashRatio": {
+        "Value": 0.6983795049494372,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.12646305181078274,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-01",
+      "Exposure": {
+        "Value": 0.10075432228632354,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.050386436279998885,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.050386436279998885,
+        "SyntheticSector0": 0.05036788600632466
+      },
+      "CashRatio": {
+        "Value": 0.648651572312247,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0007219873329131125,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.034688976161947965,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-02",
+      "Exposure": {
+        "Value": 0.10111012655506883,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.050572742537449915,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.050572742537449915,
+        "SyntheticSector0": 0.050537384017618925
+      },
+      "CashRatio": {
+        "Value": 0.7493222459783283,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.00032644679666515587,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.034684771173415896,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-05",
+      "Exposure": {
+        "Value": 0.10145165328561309,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.05076312556630778,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.05076312556630778,
+        "SyntheticSector0": 0.050688527719305314
+      },
+      "CashRatio": {
+        "Value": 0.8985483467143869,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.03468056720421546,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-06",
+      "Exposure": {
+        "Value": 0.1017777347055044,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.05095713711161921,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.05095713711161921,
+        "SyntheticSector0": 0.050820597593885186
+      },
+      "CashRatio": {
+        "Value": 0.8982222652944956,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.034676364253976064,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-07",
+      "Exposure": {
+        "Value": 0.6010524848774859,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20065380841629718,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector3": 0.20065380841629718,
+        "SyntheticSector1": 0.20033324996069057,
+        "SyntheticSector0": 0.20006542650049808
+      },
+      "CashRatio": {
+        "Value": 0.3989475151225142,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.1605100692901126,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-08",
+      "Exposure": {
+        "Value": 0.3018312303908985,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07568120191237539,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector3": 0.07568120191237539,
+        "SyntheticSector1": 0.07547079524724479,
+        "SyntheticSector2": 0.07534703187855678,
+        "SyntheticSector0": 0.07533220135272155
+      },
+      "CashRatio": {
+        "Value": 0.3242134522828877,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0017388303242643272,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06002807247543658,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-09",
+      "Exposure": {
+        "Value": 0.3025742473172432,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07611915925158294,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector3": 0.07611915925158294,
+        "SyntheticSector1": 0.07571025982292788,
+        "SyntheticSector2": 0.07536380660422165,
+        "SyntheticSector0": 0.07538102163851075
+      },
+      "CashRatio": {
+        "Value": 0.32386841238239245,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0006753121746568969,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.060020749012640866,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-12",
+      "Exposure": {
+        "Value": 0.30329603124279403,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07657336722685248,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector3": 0.07657336722685248,
+        "SyntheticSector1": 0.07595248195016688,
+        "SyntheticSector2": 0.07537019980846825,
+        "SyntheticSector0": 0.0753999822573064
+      },
+      "CashRatio": {
+        "Value": 0.696703968757206,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.060013427336561356,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-13",
+      "Exposure": {
+        "Value": 0.30399318314460244,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07704026912009089,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector3": 0.07704026912009089,
+        "SyntheticSector1": 0.07619706333722899,
+        "SyntheticSector2": 0.07536642158025117,
+        "SyntheticSector0": 0.0753894291070314
+      },
+      "CashRatio": {
+        "Value": 0.6960068168553976,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06000610744654426,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-14",
+      "Exposure": {
+        "Value": 0.40009692975618016,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20042119017844767,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20042119017844767,
+        "SyntheticSector0": 0.19967573957773246
+      },
+      "CashRatio": {
+        "Value": 0.4479897436484934,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0007943360627087619,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.13515723409427416,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-15",
+      "Exposure": {
+        "Value": 0.2005262574833277,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.05033479862873051,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.050216299593932305,
+        "SyntheticSector2": 0.10034486213800642,
+        "SyntheticSector0": 0.049965095751388966
+      },
+      "CashRatio": {
+        "Value": 0.3482053594075878,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0023515050479930933,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.042041137566849,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-16",
+      "Exposure": {
+        "Value": 0.20093899731983986,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.050615956049569984,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.050397312302823065,
+        "SyntheticSector2": 0.1006219984749469,
+        "SyntheticSector0": 0.04991968654206987
+      },
+      "CashRatio": {
+        "Value": 0.5000974824054706,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0018361886011611724,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.042035975265996305,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-19",
+      "Exposure": {
+        "Value": 0.20134250354678604,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.05091686002977467,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.050576846191744664,
+        "SyntheticSector2": 0.10091083843604196,
+        "SyntheticSector0": 0.04985481891899942
+      },
+      "CashRatio": {
+        "Value": 0.7986574964532139,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0013318856738106807,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.042030814232762885,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-20",
+      "Exposure": {
+        "Value": 0.20173425346391063,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.051234305337836475,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.05075456762025146,
+        "SyntheticSector2": 0.10120837666720507,
+        "SyntheticSector0": 0.04977130917645411
+      },
+      "CashRatio": {
+        "Value": 0.7982657465360894,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0008417880431407856,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.0420256544666819,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-21",
+      "Exposure": {
+        "Value": 0.600848711077205,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20094632027550455,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector2": 0.4006481744074408,
+        "SyntheticSector1": 0.20020053666976428
+      },
+      "CashRatio": {
+        "Value": 0.298755719173904,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0006510955282123724,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.1556574021185649,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION",
+        "MARK_TO_MARKET_SECTOR"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-22",
+      "Exposure": {
+        "Value": 0.3012207681872828,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10062193469531311,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector2": 0.20073283131379913,
+        "SyntheticSector1": 0.10048793687348367
+      },
+      "CashRatio": {
+        "Value": 0.29897521644970143,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.001384782971297198,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.0775032932132739,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-23",
+      "Exposure": {
+        "Value": 0.30175340167055276,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10097074131701002,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector2": 0.20096411154832916,
+        "SyntheticSector1": 0.10078929012222355
+      },
+      "CashRatio": {
+        "Value": 0.3991400769844541,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.000623023583188586,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07749371434860625,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-26",
+      "Exposure": {
+        "Value": 0.3022238000692641,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10126455612183374,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector2": 0.2011331088792113,
+        "SyntheticSector1": 0.10109069119005278
+      },
+      "CashRatio": {
+        "Value": 0.6977761999307359,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07748413785140726,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-27",
+      "Exposure": {
+        "Value": 0.3026280106860504,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10149866126652624,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector2": 0.20123606573567912,
+        "SyntheticSector1": 0.10139194495037124
+      },
+      "CashRatio": {
+        "Value": 0.6973719893139496,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07747456372079935,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-28",
+      "Exposure": {
+        "Value": 0.6009752512124098,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20087047441622116,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20012120119991225,
+        "SyntheticSector2": 0.19998357559627636,
+        "SyntheticSector3": 0.20087047441622116
+      },
+      "CashRatio": {
+        "Value": 0.19923262540581324,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0005009450800804669,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.15222457092149974,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-29",
+      "Exposure": {
+        "Value": 0.3016682598055611,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.15092201168154235,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15074624812401874,
+        "SyntheticSector3": 0.15092201168154235
+      },
+      "CashRatio": {
+        "Value": 0.1993773415912491,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0012264221549593164,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.10890215075080255,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-10-30",
+      "Exposure": {
+        "Value": 0.3024336267555646,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.15137276639650016,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15106086035906446,
+        "SyntheticSector3": 0.15137276639650016
+      },
+      "CashRatio": {
+        "Value": 0.3988769414235067,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.00013057190136415365,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.10888888888888888,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-02",
+      "Exposure": {
+        "Value": 0.3031534115577404,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.1517641932140339,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.1513892183437065,
+        "SyntheticSector3": 0.1517641932140339
+      },
+      "CashRatio": {
+        "Value": 0.6968465884422596,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.10887563025658209,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-03",
+      "Exposure": {
+        "Value": 0.3038247523015442,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.15209390468699424,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15173084761454997,
+        "SyntheticSector3": 0.15209390468699424
+      },
+      "CashRatio": {
+        "Value": 0.6961752476984557,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.10886237485270255,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-04",
+      "Exposure": {
+        "Value": 0.400531290192548,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20031833208428496,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20031833208428496,
+        "SyntheticSector3": 0.20021295810826306
+      },
+      "CashRatio": {
+        "Value": 0.599468709807452,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.14305884694569362,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-05",
+      "Exposure": {
+        "Value": 0.20081106421853898,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10041337481528595,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10041337481528595,
+        "SyntheticSector3": 0.10039768940325303
+      },
+      "CashRatio": {
+        "Value": 0.5999299504626442,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.000768824184951173,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07152071701962066,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-06",
+      "Exposure": {
+        "Value": 0.20119961118755295,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10068750615017508,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10068750615017508,
+        "SyntheticSector3": 0.10051210503737786
+      },
+      "CashRatio": {
+        "Value": 0.5996382785519901,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0002827850565972342,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07151201268560921,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-09",
+      "Exposure": {
+        "Value": 0.20154617779124098,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.1009658832279607,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.1009658832279607,
+        "SyntheticSector3": 0.10058029456328027
+      },
+      "CashRatio": {
+        "Value": 0.798453822208759,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07150331047003879,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-10",
+      "Exposure": {
+        "Value": 0.20185015488663202,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10124782603689333,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10124782603689333,
+        "SyntheticSector3": 0.10060232884973867
+      },
+      "CashRatio": {
+        "Value": 0.798149845113368,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07149461037213611,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-11",
+      "Exposure": {
+        "Value": 0.6007931128449012,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20065719265088866,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20065719265088866,
+        "SyntheticSector3": 0.20038945439198796,
+        "SyntheticSector2": 0.1997464658020246
+      },
+      "CashRatio": {
+        "Value": 0.2990078460262041,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0002115538705768984,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.15024454983423913,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-12",
+      "Exposure": {
+        "Value": 0.30130961178689053,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10049245070112049,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10049245070112049,
+        "SyntheticSector3": 0.10044944772808151,
+        "SyntheticSector2": 0.10036771335768856
+      },
+      "CashRatio": {
+        "Value": 0.29923316213250156,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0009643729705645408,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07529191264707408,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-13",
+      "Exposure": {
+        "Value": 0.30181784615246476,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10072575293966314,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10072575293966314,
+        "SyntheticSector3": 0.10067903003569154,
+        "SyntheticSector2": 0.1004130631771101
+      },
+      "CashRatio": {
+        "Value": 0.399217101931726,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Drawdown": {
+        "Value": 0.0002371354791860153,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07528269007761627,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "ExpectedShortfall": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_HISTORY_OR_VALUATION"
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-16",
+      "Exposure": {
+        "Value": 0.3022716729046868,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10096177680811239,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10096177680811239,
+        "SyntheticSector3": 0.10090734945445842,
+        "SyntheticSector2": 0.10040254664211598
+      },
+      "CashRatio": {
+        "Value": 0.6977283270953132,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.01161138438305679,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07527346976724228,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0008325396037769599,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016486186041685255,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-17",
+      "Exposure": {
+        "Value": 0.3026695572795675,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10120004725034705,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10120004725034705,
+        "SyntheticSector3": 0.10113313686657244,
+        "SyntheticSector2": 0.10033637316264803
+      },
+      "CashRatio": {
+        "Value": 0.6973304427204325,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011495751612153306,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07526425171512213,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007943360627087619,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-18",
+      "Exposure": {
+        "Value": 0.40049943376127545,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.2003995506511975,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20009988311007798,
+        "SyntheticSector3": 0.2003995506511975
+      },
+      "CashRatio": {
+        "Value": 0.4997285625382266,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011361999231825359,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.13069108305271582,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007930604688208823,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-19",
+      "Exposure": {
+        "Value": 0.2007250521438269,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10039706417502595,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10032798796880096,
+        "SyntheticSector3": 0.10039706417502595
+      },
+      "CashRatio": {
+        "Value": 0.5001010455050392,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011480983505291514,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0007448154131260377,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06525150311498247,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007917848749330029,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-20",
+      "Exposure": {
+        "Value": 0.20113370266041244,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10058619730075813,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10054750535965432,
+        "SyntheticSector3": 0.10058619730075813
+      },
+      "CashRatio": {
+        "Value": 0.5996406772922226,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011369076201441104,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.00023365835375066047,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06524378824766058,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007905092810451235,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-23",
+      "Exposure": {
+        "Value": 0.2015226790785839,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10076178890232354,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10076089017626035,
+        "SyntheticSector3": 0.10076178890232354
+      },
+      "CashRatio": {
+        "Value": 0.7984773209214161,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011257156484053194,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06523607520442362,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.000789233687157244,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-24",
+      "Exposure": {
+        "Value": 0.2018904967006012,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10096766733005114,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10096766733005114,
+        "SyntheticSector3": 0.10092282937055005
+      },
+      "CashRatio": {
+        "Value": 0.7981095032993988,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011145489706626384,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06522836398462474,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007879580932693646,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-25",
+      "Exposure": {
+        "Value": 0.600824306767911,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.20092264897959217,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.4006931844463582,
+        "SyntheticSector3": 0.2001311223215528
+      },
+      "CashRatio": {
+        "Value": 0.39917569323208896,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011198663717050158,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.16154620466082997,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0007866824993814852,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.001363857757015271,
+        "Reason": null
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION",
+        "MARK_TO_MARKET_SECTOR"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-26",
+      "Exposure": {
+        "Value": 0.3015322523754755,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07568193194852828,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15095976706565084,
+        "SyntheticSector0": 0.07524831157446828,
+        "SyntheticSector3": 0.07532417373535634
+      },
+      "CashRatio": {
+        "Value": 0.32455752380122155,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.01180697020947499,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.001530988598650386,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06033450318250915,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0012731602110708175,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-27",
+      "Exposure": {
+        "Value": 0.3021659727071605,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07609007368809188,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15146430742349767,
+        "SyntheticSector0": 0.07533448520284648,
+        "SyntheticSector3": 0.07536718008081637
+      },
+      "CashRatio": {
+        "Value": 0.32426305250697257,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011784882357010354,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0006242542057501444,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06032701590513622,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0012363275842737363,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-11-30",
+      "Exposure": {
+        "Value": 0.3027616326857103,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07645357083952281,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.1519194404094804,
+        "SyntheticSector0": 0.07544374410622794,
+        "SyntheticSector3": 0.075398448170002
+      },
+      "CashRatio": {
+        "Value": 0.6972383673142897,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.01174532862728447,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06031953048581676,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0011994949574766552,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-01",
+      "Exposure": {
+        "Value": 0.30331286239779437,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.07676547859094679,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.15231853328756903,
+        "SyntheticSector0": 0.07557618226257215,
+        "SyntheticSector3": 0.07541814684765318
+      },
+      "CashRatio": {
+        "Value": 0.6966871376022057,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011689330983542905,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06031204692385921,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0011626623306795739,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-02",
+      "Exposure": {
+        "Value": 0.8003898694243143,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.2004574183566901,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.40026234211224954,
+        "SyntheticSector0": 0.2004574183566901,
+        "SyntheticSector3": 0.19967010895537465
+      },
+      "CashRatio": {
+        "Value": 0.19961013057568572,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011576724081746443,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.15655644634070812,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0011258297038824927,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION",
+        "MARK_TO_MARKET_SECTOR"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-03",
+      "Exposure": {
+        "Value": 0.40148626844986385,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10048682576544234,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20076125347981058,
+        "SyntheticSector0": 0.10048682576544234,
+        "SyntheticSector3": 0.10023818920461097
+      },
+      "CashRatio": {
+        "Value": 0.19989225163530536,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012024886770364894,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.001411365659807356,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07822324588445231,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0014592148353445682,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-04",
+      "Exposure": {
+        "Value": 0.4019243341609843,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10073553301027559,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20098686235468358,
+        "SyntheticSector0": 0.10073553301027559,
+        "SyntheticSector3": 0.10020193879602511
+      },
+      "CashRatio": {
+        "Value": 0.19974594598391573,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011960855835799804,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.000679940749540654,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.0782135447030239,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0014532336884024166,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-07",
+      "Exposure": {
+        "Value": 0.402291875398324,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10101643553793646,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20112147834915617,
+        "SyntheticSector0": 0.10101643553793646,
+        "SyntheticSector3": 0.10015396151123136
+      },
+      "CashRatio": {
+        "Value": 0.597708124601676,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011877929947372265,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 6.544127068536384e-05,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07820384592756188,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.001447252541460265,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-08",
+      "Exposure": {
+        "Value": 0.4025861193845183,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10132892635777709,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20116264614255416,
+        "SyntheticSector0": 0.10132892635777709,
+        "SyntheticSector3": 0.10009454688418709
+      },
+      "CashRatio": {
+        "Value": 0.5974138806154816,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.011782512278065446,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.07819414955717133,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0014412713945181135,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-09",
+      "Exposure": {
+        "Value": 0.8001389109216013,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.200266960396675,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.20023910684256305,
+        "SyntheticSector0": 0.200266960396675,
+        "SyntheticSector3": 0.3996328436823632
+      },
+      "CashRatio": {
+        "Value": 0.09970253334640711,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.01176855415034437,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.00044294796360317036,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.1374492802741454,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.001435290247575962,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [
+        "MARK_TO_MARKET_POSITION"
+      ],
+      "ReductionSignal": true,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-10",
+      "Exposure": {
+        "Value": 0.4010054937208663,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10055194495585251,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10021376462491875,
+        "SyntheticSector0": 0.10055194495585251,
+        "SyntheticSector3": 0.20023978414009505
+      },
+      "CashRatio": {
+        "Value": 0.099853657109697,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012217144067919471,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0019557300458933353,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06863100820833704,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015160828833277109,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-11",
+      "Exposure": {
+        "Value": 0.40129664234566903,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10090992018866327,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10024679076492118,
+        "SyntheticSector0": 0.10090992018866327,
+        "SyntheticSector3": 0.20013993139208455
+      },
+      "CashRatio": {
+        "Value": 0.20006673563911653,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012126291009931327,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0014703824810695808,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06862296302317522,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015152060765440242,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-14",
+      "Exposure": {
+        "Value": 0.4015515282746372,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10128771368404291,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10027038660107562,
+        "SyntheticSector0": 0.10128771368404291,
+        "SyntheticSector3": 0.19999342798951866
+      },
+      "CashRatio": {
+        "Value": 0.5984484717253628,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012032399666290387,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0010450974963326478,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06861491972396612,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015143292697603374,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-15",
+      "Exposure": {
+        "Value": 0.4017691611953561,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.10168412570989717,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.10028452742467492,
+        "SyntheticSector0": 0.10168412570989717,
+        "SyntheticSector3": 0.19980050806078403
+      },
+      "CashRatio": {
+        "Value": 0.5982308388046439,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012027275577086488,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0006816834778698378,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.06860687831004664,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015143292697603374,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-16",
+      "Exposure": {
+        "Value": 0.9319222353597518,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.18691935783445304,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.1862218184160738,
+        "SyntheticSector0": 0.3737880979969752,
+        "SyntheticSector3": 0.37191231894670285
+      },
+      "CashRatio": {
+        "Value": 0.06807776464024813,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012029354011987719,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0.0005791170696005476,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.1356555071036714,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015143292697603374,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    },
+    {
+      "Date": "2020-12-17",
+      "Exposure": {
+        "Value": 0.9320070347556944,
+        "Reason": null
+      },
+      "Concentration": {
+        "Value": 0.18751659717898245,
+        "Reason": null
+      },
+      "Sectors": {
+        "SyntheticSector1": 0.1860247204013536,
+        "SyntheticSector0": 0.3749752664973871,
+        "SyntheticSector3": 0.37100704785695365
+      },
+      "CashRatio": {
+        "Value": 0.06799296524430566,
+        "Reason": null
+      },
+      "Volatility": {
+        "Value": 0.012177023689546467,
+        "Reason": null
+      },
+      "Drawdown": {
+        "Value": 0,
+        "Reason": null
+      },
+      "LiquidityRisk": {
+        "Value": 0.1356391699199263,
+        "Reason": null
+      },
+      "HistoricalVaR": {
+        "Value": 0.0015143292697603374,
+        "Reason": null
+      },
+      "ExpectedShortfall": {
+        "Value": 0.0016094086023291457,
+        "Reason": null
+      },
+      "Breaches": [],
+      "ReductionSignal": false,
+      "ExecutionStatus": "SIGNAL_ONLY_NEXT_SESSION_EXECUTION_NOT_GUARANTEED"
+    }
+  ],
+  "Execution": "ReductionSignal is a target instruction, never a guarantee of immediate execution"
+}

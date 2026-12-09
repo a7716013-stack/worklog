@@ -7,7 +7,7 @@
   const format = v => v === null || v === undefined ? 'null' : typeof v === 'object' ? JSON.stringify(v) : String(v);
   async function get(path) { const r = await fetch(base + path, { credentials: 'same-origin', cache: 'no-store' }); if (!r.ok) throw new Error('研究資料暫時無法讀取（' + r.status + '）'); return r.json(); }
   function table(data) {
-    const rows = Array.isArray(data) ? data : [data]; if (!rows.length) return node('p', 'NOT_RUN：尚無資料。');
+    const rows = Array.isArray(data) ? data : [data]; if (!rows.length) return node('p', 'NOT_RUN / N/A：尚無保存資料；不代表檢查通過。');
     const wrapper = node('div'); wrapper.style.overflowX = 'auto'; const t = node('table'); t.className = 'table table-sm';
     const keys = Object.keys(rows[0]), head = node('tr'); keys.forEach(k => head.append(node('th', k))); const thead = node('thead'); thead.append(head); t.append(thead);
     const body = node('tbody'); rows.forEach(row => { const tr = node('tr'); keys.forEach(k => { const td = node('td', format(row[k])); td.style.maxWidth = '32rem'; td.style.overflowWrap = 'anywhere'; tr.append(td); }); body.append(tr); }); t.append(body); wrapper.append(t); return wrapper;
@@ -30,6 +30,22 @@
         if (!select.value) { status.textContent = 'NOT_RUN：尚無已保存研究。'; return; }
         const data = await get('/' + select.value + '/' + tab + '?page=' + page + '&pageSize=25'); if (ticket !== sequence) return;
         content.append(table(data.items || data));
+        if (['execution-funnel','score-distribution','weight-stability','rebalance','risk-exposure','cost-stress','corporate-actions','champion-challenger','promotion-readiness'].includes(tab)) {
+          const summary = await get('/' + select.value + '/hardening'); if (ticket !== sequence) return;
+          content.prepend(table(summary));
+          if (tab === 'execution-funnel' || tab === 'weight-stability') {
+            const detail = tab === 'execution-funnel' ? 'rejections' : 'boundary-sensitivity';
+            const button = node('button', tab === 'execution-funnel' ? '查看拒絕原因' : '查看邊界擾動'); button.type = 'button'; button.className = 'btn btn-light';
+            button.addEventListener('click', () => load(detail)); content.append(button);
+          }
+          if (tab === 'corporate-actions') {
+            const readiness = await get('/' + select.value + '/data-readiness'); if (ticket !== sequence) return;
+            content.append(node('h3', '資料權利與 Pilot'), table({ checkedAt: readiness.checkedAt, originalPilotExpiry: readiness.originalPilotExpiry, originalPilotStatus: readiness.originalPilotStatus, legacyCacheStatus: readiness.legacyCacheStatus }), table(readiness.rights), table(readiness.tiers));
+            const proposal = node('details'); proposal.append(node('summary', '唯讀 Pilot 提案（未核准執行）'), table(readiness.proposal)); content.append(proposal);
+            const gates = await get('/' + select.value + '/promotion-readiness?pageSize=200'); if (ticket !== sequence) return;
+            content.append(node('p', '獨立公司行動來源尚未核准；空的合成封存不是零公司行動的市場證據。'), table(gates.items.filter(g => ['ProviderRights','HistoricalPITDataset','PortfolioAccountingAndCorporateActions'].includes(g.name))));
+          }
+        }
         if (tab === 'comparison') {
           const selection = await get('/' + select.value + '/selection'); if (ticket !== sequence) return;
           content.append(node('h3', 'Pareto 候選與選擇紀錄'), table(selection));

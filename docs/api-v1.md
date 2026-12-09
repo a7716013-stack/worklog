@@ -229,3 +229,8 @@ Administrator-only persisted research reads are added at `/api/v1/research/compo
 ## Phase 4W model research (3.3.5)
 
 Administrator-only immutable model research routes at `/api/v1/research/model-runs` power the eight-tab ModelResearch workspace. See [Phase4W contract](phase4w/APIContractChange-Phase4W.md) for DTOs, pagination, authorization, versioned identity and error semantics. Execution remains in controlled Application/CLI; no GET starts research or writes evidence. Existing model and scoring contracts remain unchanged.
+
+
+## Phase 4W.1 research hardening (3.3.6)
+
+Administrator-only additions under `/api/v1/research/model-runs/{id}` expose execution-funnel, score-distribution, rejections, weight-stability, boundary-sensitivity, rebalance, accounting, risk-exposure, cost-stress, corporate-actions, champion-challenger, promotion-readiness, hardening and data-readiness. [Typed contract, paging, null/error and source identity rules](phase4w1/APIContractChange-Phase4W1.md). GET reads immutable hash-verified evidence only; no calculation, acquisition, ETL or approval side effects. Original routes and eight tabs remain compatible.

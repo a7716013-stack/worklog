@@ -1,0 +1,104 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Proposal": {
+    "Status": "REVIEW_ONLY_NOT_EXECUTABLE",
+    "Scope": {
+      "Id": "AE8E8932275AE361ACD0B3B29D97C9FDF4711A209CF18501B14B65478E6275E9",
+      "Market": "TWSE",
+      "Instruments": [
+        "2330",
+        "2317"
+      ],
+      "Datasets": [
+        "Price"
+      ],
+      "HistoricalStart": "2026-11-01",
+      "HistoricalEnd": "2026-11-30",
+      "ForwardStart": "2026-12-09T00:00:00+00:00",
+      "ForwardEnd": "2026-12-10T00:00:00+00:00",
+      "FeatureLookback": 250,
+      "OutcomeHorizon": 20,
+      "Provider": "TWSE",
+      "MaxRequests": 2,
+      "StorageLimitBytes": 10485760,
+      "MaximumResponseBytes": 2097152,
+      "ExpiresAt": "2026-12-10T00:00:00+00:00",
+      "RequestedBy": "Phase4W1-review-only",
+      "Requests": [
+        {
+          "Id": "5BADDCC44F1B19C41578BBAD31DEA60BAAC2BD2337AD259103B087AA13DE6E1C",
+          "Provider": "TWSE",
+          "Dataset": "Price",
+          "Instrument": "2330",
+          "RequestDate": "2026-11-01",
+          "CoverageStart": "2026-11-01",
+          "CoverageEnd": "2026-11-30",
+          "SourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2330&response=json",
+          "SchemaVersion": "HistoricalNormalized-v1",
+          "SourceCodeSha": "0000000000000000000000000000000000000000",
+          "Fixture": false,
+          "MinimumRetentionDays": 30,
+          "RetentionPolicy": "Review-only proposal: encrypted isolated storage, no public raw redistribution; delete after 30 days unless independently approved retention applies"
+        },
+        {
+          "Id": "7CBA703961B806D7CB2D0CD58FDE442AF9F0253AA204B9B0FB48A0A6C8BA413A",
+          "Provider": "TWSE",
+          "Dataset": "Price",
+          "Instrument": "2317",
+          "RequestDate": "2026-11-01",
+          "CoverageStart": "2026-11-01",
+          "CoverageEnd": "2026-11-30",
+          "SourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?date=20261101&stockNo=2317&response=json",
+          "SchemaVersion": "HistoricalNormalized-v1",
+          "SourceCodeSha": "0000000000000000000000000000000000000000",
+          "Fixture": false,
+          "MinimumRetentionDays": 30,
+          "RetentionPolicy": "Review-only proposal: encrypted isolated storage, no public raw redistribution; delete after 30 days unless independently approved retention applies"
+        }
+      ],
+      "RightsDigests": []
+    },
+    "RawFields": [
+      "日期",
+      "成交股數",
+      "成交金額",
+      "開盤價",
+      "最高價",
+      "最低價",
+      "收盤價",
+      "漲跌價差",
+      "成交筆數"
+    ],
+    "ExecutionEnvironment": "IsolatedResearch-336-PROPOSED",
+    "IndependentReviewer": null,
+    "ExecutionConsent": false,
+    "Blockers": [
+      "PILOT_EXPIRED_OR_NOT_STARTED",
+      "AUTHORIZED_ISOLATED_ENVIRONMENT_REQUIRED",
+      "INDEPENDENT_SCOPE_AND_ENVIRONMENT_APPROVAL_REQUIRED",
+      "ACQUIRE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:5BADDCC44F1B19C41578BBAD31DEA60BAAC2BD2337AD259103B087AA13DE6E1C",
+      "STORE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:5BADDCC44F1B19C41578BBAD31DEA60BAAC2BD2337AD259103B087AA13DE6E1C",
+      "RESEARCH_INDEPENDENT_SCOPED_RIGHT_REQUIRED:5BADDCC44F1B19C41578BBAD31DEA60BAAC2BD2337AD259103B087AA13DE6E1C",
+      "REDISTRIBUTE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:5BADDCC44F1B19C41578BBAD31DEA60BAAC2BD2337AD259103B087AA13DE6E1C",
+      "ACQUIRE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:7CBA703961B806D7CB2D0CD58FDE442AF9F0253AA204B9B0FB48A0A6C8BA413A",
+      "STORE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:7CBA703961B806D7CB2D0CD58FDE442AF9F0253AA204B9B0FB48A0A6C8BA413A",
+      "RESEARCH_INDEPENDENT_SCOPED_RIGHT_REQUIRED:7CBA703961B806D7CB2D0CD58FDE442AF9F0253AA204B9B0FB48A0A6C8BA413A",
+      "REDISTRIBUTE_INDEPENDENT_SCOPED_RIGHT_REQUIRED:7CBA703961B806D7CB2D0CD58FDE442AF9F0253AA204B9B0FB48A0A6C8BA413A",
+      "INDEPENDENT_REVIEWER_NOT_ASSIGNED",
+      "EXECUTION_CONSENT_NOT_GRANTED",
+      "ENVIRONMENT_NOT_PROVISIONED",
+      "ONE_MONTH_PILOT_INSUFFICIENT_FOR_250_DAY_LOOKBACK_OR_RESEARCH"
+    ]
+  },
+  "OriginalPilotStatus": "EXPIRED",
+  "OriginalWindowExtended": false,
+  "Execution": "NOT_RUN; proposal is independent review material and does not extend the original window"
+}

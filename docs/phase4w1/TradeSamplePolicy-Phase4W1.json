@@ -1,0 +1,30 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Policy": {
+    "Version": "ClosedPositionCycles-v1",
+    "MinimumClosedCycles": 20,
+    "MinimumInstruments": 5,
+    "MinimumCoverage": 0.9
+  },
+  "RegisteredAt": "2026-12-08T16:25:38.3381884+00:00",
+  "StartedAt": "2026-12-08T16:25:38.3504107+00:00",
+  "ActualClosedCycles": 11,
+  "ActualStatus": "INSUFFICIENT_TRADES",
+  "Definition": "Fully closed instrument position cycles; partial sell fills are not cycles; unpaid stock entitlement keeps cycle open",
+  "Precedence": [
+    "FAILED_EXECUTION",
+    "BLOCKED_BY_DATA",
+    "INSUFFICIENT_COVERAGE",
+    "COMPLETED_NO_TRADES",
+    "INSUFFICIENT_TRADES",
+    "COMPLETED_VALID"
+  ]
+}

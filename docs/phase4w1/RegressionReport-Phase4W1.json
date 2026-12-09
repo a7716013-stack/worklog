@@ -1,0 +1,550 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Status": "IMPLEMENTED_LOCAL_VERIFIED_EXTERNAL_GATES_BLOCKED",
+  "CorePassed": 77,
+  "ApiSqlPassed": 883,
+  "Receipts": {
+    "build-WorkJournal": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:07:05.812624+00:00",
+      "seconds": 3.8085334999486804,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "5fd7ab44061dc1c0aa2175a2883d25612962265960eb9360639907013eeb5980"
+    },
+    "build-WorkJournal.Evidence": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:07:09.070945+00:00",
+      "seconds": 3.2574716000817716,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "b424df417465d230760841f892ec2ec9a308bbaa6010ed134ac06ffdc40f1233"
+    },
+    "build-ApiContractChecks": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:07:13.581646+00:00",
+      "seconds": 4.510089199990034,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "c8134f90393afeed20e6b0881f506f4e35c893c0dd4be4f1be84dc34cf466738"
+    },
+    "core": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:07:17.180835+00:00",
+      "seconds": 0.9431537999771535,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "cf30d8dab59a25fb9e2c514d0ddfcffc09720d20c75223e4b8769f367dc10d4c"
+    },
+    "api": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:09:51.594158+00:00",
+      "seconds": 154.31756930006668,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "a8b0b015d8764678a829ae56a5cf1545efb82609e2437d5280a451fa713f7f52"
+    },
+    "regression": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:24:18.415737+00:00",
+      "seconds": 866.629409099929,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "6cd17343e5ff6b02391d1f79f7b86e7af73ed3e988d7b9bc096c198ea3d7aa83"
+    },
+    "legacy-core": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:24:47.354467+00:00",
+      "seconds": 28.93469230015762,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "bfb7cb89fb37a614fba1fee326e98224a8fd8df29cbe2fec1d96d3c3b3f5fefe"
+    },
+    "HomeDashboardChecks": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:25:18.841584+00:00",
+      "seconds": 16.050605800002813,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "44fd91b2e275391f5bc2a95406754c1f042ffb2a1e2e719af9565c5ace3b4ab7"
+    },
+    "InvestmentInsightsChecks": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:25:35.233459+00:00",
+      "seconds": 10.642243899870664,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "948a2d6d79a9f5fd5dbfc45f6ddf5f50a37da8536f260686a885122a9719569a"
+    },
+    "research": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:25:50.380807+00:00",
+      "seconds": 15.024993799859658,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "921eab3e8a9d6043102d517a1fc65746a51d8bae731969c881c148ed4fcfb027"
+    },
+    "replay": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:26:02.820153+00:00",
+      "seconds": 12.358960499987006,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "4d0ff9ef6eb5a1254784af8fc21e27d1aeb6e3b01706816d5384692b94af00e0"
+    },
+    "publish": {
+      "exitCode": 0,
+      "at": "2026-12-08T16:26:12.143464+00:00",
+      "seconds": 9.23521970002912,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "33485f654011f7828e7a95357878cf0a194287c05215618ddbd5c22fff831121"
+    }
+  },
+  "LegacySuites": [
+    {
+      "Project": "MarketDataChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:09:58.944675+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 1,
+      "LogSha256": "82cb2798f89c4b87359f6577d3b7405753b6ec2d1aded9460dfd9c2b5ac9d160"
+    },
+    {
+      "Project": "MarketRadarChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:10:09.619112+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 220,
+      "LogSha256": "2069fe481d156493864289b3f46fdbcde49b759d907cdd4226ea1a21877869ab"
+    },
+    {
+      "Project": "FinMindChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:10:14.181548+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 4,
+      "LogSha256": "84e4a63166dc38458987b68645b9911ce8ed45ac28a984da2b522d519f1b4ee4"
+    },
+    {
+      "Project": "LegacySwing75Checks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:10:17.368160+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 4,
+      "LogSha256": "fd36d445f8081c5a2d8ca9b29a815bdfef5be5eccff4ba48118a179099de6b93"
+    },
+    {
+      "Project": "PaperTradingChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:10:35.867925+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 70,
+      "LogSha256": "cb3c8fe24cc7694a2e93cdcc8e4c9f3c837f5359679de48a41fa23d74b6896dd"
+    },
+    {
+      "Project": "StrategyCenterChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:10:53.743208+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 41,
+      "LogSha256": "93b4195cfaf1c71ccd86a6e9f901fda03ab2dd514831d5da9aadfede628d089c"
+    },
+    {
+      "Project": "MarketRadarTrackingChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:11:18.332816+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 69,
+      "LogSha256": "ba351280475311aa2b2cc58d315efd9f957dfd806393325266b8f7ab53fec203"
+    },
+    {
+      "Project": "V2FoundationChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:11:34.705807+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 46,
+      "LogSha256": "8874c1bbb34ddcb5db5d4628b94e33e069cb0aec8ab48e2c0378d48f856686fd"
+    },
+    {
+      "Project": "V2EvidenceChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:11:49.482862+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 64,
+      "LogSha256": "071afcdd2f6bdf6347fd39d252b928f501ca00bd0a78c9b6ca75e406f7769346"
+    },
+    {
+      "Project": "V3ModelChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:11:55.534212+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 107,
+      "LogSha256": "7e9d06174e8dc0e6cd3f189d83139ab0c7c697f1db077c1e7b5aa05eb18bcecd"
+    },
+    {
+      "Project": "V3ResearchChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:12:14.561631+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 78,
+      "LogSha256": "20d94d554b86c39692dd2cfe686d5138ebe260cbefab4f4ab2a1bbab341c18df"
+    },
+    {
+      "Project": "V3PitDatasetChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:12:54.431117+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 52,
+      "LogSha256": "92f2d702aa943e647c609bed535a87a2efde5b3c99d82a1adddfd208a6ae21c6"
+    },
+    {
+      "Project": "V3AuthorityChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:13:16.891459+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 58,
+      "LogSha256": "063a4688af09c204b20f1c416168cf16246b3c52e9346e65eeaf9cb76f8d0a81"
+    },
+    {
+      "Project": "V3RealDataChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:13:43.366170+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 42,
+      "LogSha256": "6a456a55d6fa543ed75d84179b60c20dfa1c40afc0f50c4d057178e1275fdf9f"
+    },
+    {
+      "Project": "V3ClosureChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:13:53.821582+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 120,
+      "LogSha256": "ca021d534a8f97f8a8ded7301f9b2af16272389c4cb412492a3b6a49bee8ef74"
+    },
+    {
+      "Project": "V3ComponentDatasetChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:14:06.697693+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 53,
+      "LogSha256": "2d1ba4e9636fe0622ee661bdbcd08cd00efc9ec4c5428e911ede472c933757fa"
+    },
+    {
+      "Project": "V3AuthorityResolutionChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:15:37.375176+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 97,
+      "LogSha256": "610d6c222fd14ec6f685593054eafe46ca2d137de4ceeeb5bd5aef225571b188"
+    },
+    {
+      "Project": "AuthCalendarChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:16:03.487091+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 127,
+      "LogSha256": "121deaa46e0fb81d9a4cb012fb4e1a9220cbc862869f91f3a945fea203b01495"
+    },
+    {
+      "Project": "Phase4UChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:17:32.603532+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 52,
+      "LogSha256": "a20419ea3db878f0e98c9f5b94eb52d90e30cc6177272bca09abc38bead2962a"
+    },
+    {
+      "Project": "Phase4VChecks",
+      "Receipt": {
+        "exitCode": 0,
+        "at": "2026-12-08T16:24:18.338672+00:00",
+        "codeCommitSha": "0000000000000000000000000000000000000000",
+        "sourceStatus": "UNCOMMITTED_WORKING_TREE"
+      },
+      "PassMessageCount": 82,
+      "LogSha256": "89c6254bb2ffdbf41e4eaa0379e16d8ee8353afc0bea8754163c10441c420e2b"
+    }
+  ],
+  "CountSemantics": "Legacy suites vary in assertion grouping; PassMessageCount is literal success messages, not a fabricated uniform assertion count.",
+  "ResearchBrowser": {
+    "version": "3.3.6",
+    "at": "2026-12-09T17:23:50.771911+00:00",
+    "status": "PASS",
+    "count": 40,
+    "checks": [
+      "version 3.3.6",
+      "anonymous research denied",
+      "isolated 336 HttpOnly cookie",
+      "original eight tabs preserved",
+      "nine hardening sections",
+      "actual API renders execution-funnel",
+      "no promotion execution-funnel",
+      "bounded no-store HTTP execution-funnel",
+      "historical zero-trade rejection visible",
+      "actual API renders score-distribution",
+      "no promotion score-distribution",
+      "bounded no-store HTTP score-distribution",
+      "actual API renders weight-stability",
+      "no promotion weight-stability",
+      "bounded no-store HTTP weight-stability",
+      "actual boundary perturbations visible",
+      "actual API renders rebalance",
+      "no promotion rebalance",
+      "bounded no-store HTTP rebalance",
+      "actual API renders risk-exposure",
+      "no promotion risk-exposure",
+      "bounded no-store HTTP risk-exposure",
+      "actual API renders cost-stress",
+      "no promotion cost-stress",
+      "bounded no-store HTTP cost-stress",
+      "actual API renders corporate-actions",
+      "no promotion corporate-actions",
+      "bounded no-store HTTP corporate-actions",
+      "expired original Pilot and unapproved new proposal",
+      "actual API renders champion-challenger",
+      "no promotion champion-challenger",
+      "bounded no-store HTTP champion-challenger",
+      "actual API renders promotion-readiness",
+      "no promotion promotion-readiness",
+      "bounded no-store HTTP promotion-readiness",
+      "mobile width fits",
+      "ordinary guest hardening forbidden",
+      "no public research execution",
+      "no browser script errors",
+      "all browser GETs preserve old OOS and new evidence"
+    ],
+    "health": {
+      "status": "ok",
+      "version": "3.3.6",
+      "commitSha": "0000000000000000000000000000000000000000"
+    },
+    "evidenceClass": "Actual local HTTP; no mocked responses"
+  },
+  "LegacyBrowser": {
+    "t": {
+      "version": "3.3.6",
+      "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
+      "checks": [
+        "local version 3.3.6",
+        "anonymous scoring denied",
+        "guest POST requires CSRF",
+        "guest Identity owner assigned",
+        "synthetic banner shown",
+        "isolated HttpOnly cookie",
+        "Swing dual model UI",
+        "seven strategies and six Candidate components",
+        "blocked Candidate has no manufactured score",
+        "fixture provider not mislabeled FinMind",
+        "guest cannot assume research administrator",
+        "CandidatePrimary denied",
+        "non-local Host rejected by host filter or guest boundary",
+        "radar API synthetic data and versioned score",
+        "separate guest owners",
+        "guest member isolation",
+        "first guest data retained",
+        "reset creates fresh isolated workspace",
+        "reset workspace empty",
+        "radar dual model presentation",
+        "new immutable recommendation stores dual model metadata",
+        "private snapshot isolated from another guest",
+        "snapshot comparison immutable on reread",
+        "ordinary guest cannot access admin workspace",
+        "identified comparison never invents Candidate ranks",
+        "six component workspace render fixture",
+        "19 canonical feature requirements rendered",
+        "coverage distinct from weight and model remains denied",
+        "render fixture explicitly labeled",
+        "research workspace mobile layout",
+        "workspace clears evidence on status 401",
+        "workspace clears evidence on status 403",
+        "workspace clears evidence on status 429",
+        "workspace clears evidence on status 503",
+        "browser has no script errors: []"
+      ],
+      "count": 35,
+      "status": "PASS"
+    },
+    "u": {
+      "version": "3.3.6",
+      "at": "2026-12-09T17:25:05.356641+00:00",
+      "evidenceClass": "Actual local HTTP and browser integration; no mocked Phase4U response",
+      "count": 27,
+      "checks": [
+        "research guest entry requires CSRF",
+        "anonymous execution API denied",
+        "research guest uses isolated 333 HttpOnly cookie",
+        "real API renders twelve computed Swing comparisons",
+        "actual stored synthetic research completed without promotion",
+        "separate immutable Swing and recommendation runs",
+        "real API returns nineteen computed features and full weight",
+        "actual scores and paired ranking values",
+        "full synthetic data and feature coverage",
+        "UI displays six components and nineteen feature values",
+        "readiness selects actual saved score",
+        "completed synthetic run cannot promote CandidatePrimary",
+        "browser API validates page bounds",
+        "execution response no-store",
+        "train-validation observations actually persisted",
+        "nonmocked IC RankIC and quantile output",
+        "execution mobile layout fits viewport",
+        "mobile comparison table keeps readable columns with horizontal scrolling",
+        "Swing actual research preview integrated",
+        "Swing compares correct Legacy model",
+        "RadarTracking actual research preview integrated",
+        "RadarTracking compares correct Legacy model",
+        "ordinary guest has no research administrator role",
+        "ordinary guest UI does not expose administrator preview",
+        "reset drops research role and creates fresh ordinary guest",
+        "actual pages have no script errors: []",
+        "all browser GET reads leave scoring and research archives unchanged"
+      ],
+      "status": "PASS"
+    },
+    "v": {
+      "version": "3.3.6",
+      "at": "2026-12-09T17:25:29.405826+00:00",
+      "status": "PASS",
+      "count": 20,
+      "checks": [
+        "version 3.3.6",
+        "anonymous research denied",
+        "research entry requires CSRF",
+        "isolated 334 HttpOnly cookie",
+        "six actual research tabs",
+        "actual API renders overview",
+        "actual API renders features",
+        "actual API renders calibrations",
+        "actual API renders sensitivity",
+        "sensitivity curve rendered",
+        "feature and component correlation matrices rendered",
+        "actual API renders candidates",
+        "synthetic candidates cannot select",
+        "actual API renders governance",
+        "primary and Phase5 remain gated",
+        "mobile width fits",
+        "ordinary guest cannot access research",
+        "ordinary guest does not see research workspace",
+        "no browser script errors: []",
+        "browser GET leaves research evidence unchanged"
+      ],
+      "evidenceClass": "Actual local HTTP; no mocked Phase4V response"
+    },
+    "w": {
+      "version": "3.3.6",
+      "at": "2026-12-09T17:25:36.084922+00:00",
+      "status": "PASS",
+      "count": 23,
+      "checks": [
+        "version 3.3.6",
+        "anonymous research denied",
+        "research entry requires CSRF",
+        "isolated 335 HttpOnly cookie",
+        "eight research tabs",
+        "actual API renders overview",
+        "93 preserved calibration diagnostics",
+        "actual API renders weights",
+        "weight history pagination",
+        "actual API renders backtests",
+        "equity and drawdown rendered",
+        "actual API renders folds",
+        "fold training parameters visible",
+        "actual API renders regimes",
+        "actual API renders thresholds",
+        "actual API renders comparison",
+        "Pareto and selection visible",
+        "actual API renders oos",
+        "OOS does not promote",
+        "mobile width fits",
+        "ordinary guest research forbidden",
+        "no browser script errors: []",
+        "browser GET leaves evidence unchanged"
+      ],
+      "evidenceClass": "Actual local HTTP; no mocked responses"
+    }
+  },
+  "NormalGuest": {
+    "at": "2026-12-09T17:39:59.507772+00:00",
+    "checks": [
+      "login describes normal market source",
+      "guest login requires CSRF",
+      "guest page has no false synthetic labels",
+      "guest identity stays isolated",
+      "real catalog 2330 台積電",
+      "real catalog 2454 聯發科",
+      "stock details display real company information",
+      "ordinary guest cannot access admin research"
+    ],
+    "status": "PASS",
+    "count": 8,
+    "ReceiptSemantics": "The existing guest harness writes this receipt only after all eight assertions complete successfully"
+  },
+  "ProjectCoverage": "25 test projects: 20 established regression projects + Phase4W + Phase4W1 + API/SQL + HomeDashboard + InvestmentInsights",
+  "Failures": "Final required runs exited 0; no tests skipped. Earlier harness encoding and collapsed-browser-detail failures were corrected and rerun.",
+  "SourceSha": "0000000000000000000000000000000000000000"
+}

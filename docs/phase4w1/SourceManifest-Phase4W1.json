@@ -1,0 +1,2457 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Baseline": "70128f70394236f44545eaf3ed3ca4ed2c45ec0e",
+  "InitialDifferences": [],
+  "HashBasis": "UTF-8 text with universal newlines, matching Git upload content; binary bytes unchanged",
+  "Files": [
+    {
+      "Path": ".github/workflows/ci.yml",
+      "Sha256": "d3290daa99418d5d2276f176f77b5e194c9ab01a2e43b554b082c1f2ce1ef561"
+    },
+    {
+      "Path": ".github/workflows/release.yml",
+      "Sha256": "45cc047a6c23a04062b40414b2de94db40d6203e67ca96714eaa91270592d86b"
+    },
+    {
+      "Path": "scripts/prepare-phase4u.py",
+      "Sha256": "178d28dc9225c1bd027eafd080635e17705c693de5eb9dac20dbf55d7ae9f86f"
+    },
+    {
+      "Path": "scripts/prepare-phase4w1.py",
+      "Sha256": "624113c0de8be224b7d5eefc6fda8335b8f4e3b89a34780631d0c243fffc765f"
+    },
+    {
+      "Path": "scripts/release-phase4w.py",
+      "Sha256": "fe1238e183f00c50e0b068cc554f65f40538089079fd478df48df58b0af451b0"
+    },
+    {
+      "Path": "scripts/release-phase4w1.py",
+      "Sha256": "e10ce06d92a63d9ecc21bbd09cefd5e3f0ed211a14831a28fe9c461305b97f46"
+    },
+    {
+      "Path": "scripts/report-phase4w.py",
+      "Sha256": "bc996ba98c402699444eb876c2914c741ea7c2e5593f1a5c21880147a688a2f4"
+    },
+    {
+      "Path": "scripts/report-phase4w1.py",
+      "Sha256": "02bf2a7c10698524ea15b91073385d358cdd2c167ce4f5106f1674affc5e9bc9"
+    },
+    {
+      "Path": "scripts/verify-phase4t.py",
+      "Sha256": "a37a450c01d46e9270f41829b2ecc2b3632fb745b73f3cdc86b682fb1a4a2a09"
+    },
+    {
+      "Path": "scripts/verify-phase4u.py",
+      "Sha256": "9a36cc970f0651c9ab4d92b424ab259cd1e2aee77de982dd5bb60d75b6983633"
+    },
+    {
+      "Path": "scripts/verify-phase4v.py",
+      "Sha256": "53d164b23b63104221239a61329bc41d47c8d5dc8ab51308636a0912af3bba50"
+    },
+    {
+      "Path": "scripts/verify-phase4w.py",
+      "Sha256": "de579fcb98c73bebde793cf0d90cb677fdf647fd7dfc244ff2ce6d0e370b9ec5"
+    },
+    {
+      "Path": "scripts/verify-phase4w1.py",
+      "Sha256": "069993875d3143169db6c6efa43fdd5ccf56d7318ee86b1ef16804e8f8dc76e0"
+    },
+    {
+      "Path": "src/WorkJournal.Api/ApiHost.cs",
+      "Sha256": "a9faa793ddc6867504c4a484f082f98419ae74538930d250030830d1b4471fd1"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Contracts/ApiOptionalAttribute.cs",
+      "Sha256": "2fda89d9d7a8202ad25a6c72151e74a6e3c393857479913e684798eaf7511446"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Contracts/ReadContracts.cs",
+      "Sha256": "d0111fabdbd593fe16346949f180cefd3d42deb2800f79b6634e62ecff161460"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/ComponentResearchController.cs",
+      "Sha256": "b6715ab3ac591c2b61a1d541209616b0381f5c418b8b45ae78de9774ace7df23"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/EtlController.cs",
+      "Sha256": "2f1c0d94fc49ce2320a71822fec8bbed464ea0c5c879d5efc84ea53c364a8334"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/FormulaResearchController.cs",
+      "Sha256": "9d53d711af9f62eba2df5b69946bff39b6d539c615e9fcef9c22b7509529afbc"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/HardeningResearchController.cs",
+      "Sha256": "d61eebdce25932b587e5d050568ce99efc563b906ccb8c2ef6852bca6738dd49"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/ModelResearchController.cs",
+      "Sha256": "df56498be8e1645e3275c2d1492ef61b285fdc0c70481b718c6acd218db20497"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4IController.cs",
+      "Sha256": "387670f5a2e0f31822f5cae9f64c41b74ef56c232eee582b972f56431e9e70a2"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4JController.cs",
+      "Sha256": "a366710bf2f6e19a4a94a9002c712ac5762334c11d95d92dec47d6c0c6f331ef"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4MController.cs",
+      "Sha256": "0fc4d54cb8e391a411ad656d17ea8b8c48a7a77cc4659e1edaedfd072ce8b919"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4NController.cs",
+      "Sha256": "51216214f5c6746b63318e8d200269060bc5d74ffa993aa7f158a051c3640ab9"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4OController.cs",
+      "Sha256": "5db0da275d5405c148488816fd5d7674d4da938efd15edf52198441dc670d5fd"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4PController.cs",
+      "Sha256": "f031d971ecbeb419236c318e1b2212d19730aad5e9471a906a7bfbe2bed0b051"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4QController.cs",
+      "Sha256": "5de39c57e0883ff4747f80e13fefa387f6d63ba19a6027111b8a8e6f7b131437"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/Phase4RController.cs",
+      "Sha256": "bece5f1aae77dfb16f78e70160d892e8899f7f99f1cfc9eb9a5d08fd698f8810"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/RadarJobsController.cs",
+      "Sha256": "2dce484ba7b9e7aea0f21b0f5657cc821d10220f98a5b62f1a17e773973f7eb1"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/ReadControllers.cs",
+      "Sha256": "7e760e49630f45a999496cc00de14119b7009fcd43f2803dd636cc58d4f5c80f"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/ScoringExecutionController.cs",
+      "Sha256": "3a51578908cc84ceaf013d0915f3288c929f53f4b6c0756bbc1588d880a65138"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/UnifiedScoringController.cs",
+      "Sha256": "4f79e68bb9f3d2ec74a74660d14480fe26c7c5f141f6bf5bf577280b9523a4e5"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Controllers/ValidationReadController.cs",
+      "Sha256": "470d8f0c8f609b1cba2b454cd8727490e24c47da44dac40946bb672b30b68271"
+    },
+    {
+      "Path": "src/WorkJournal.Api/LocalGuestBootstrap.cs",
+      "Sha256": "f1533aed91034e5466b5172faf0e95554ccc79351e1c336ef6b58ea17b89818b"
+    },
+    {
+      "Path": "src/WorkJournal.Api/OpenApi/ApiDocument.cs",
+      "Sha256": "b1cc7d36a271174694d28549005f115dd5ac3acb2af07d8b48b9668d628df95c"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Program.cs",
+      "Sha256": "7165c95b303e31eb139ded9c369dc9cd8aab753db57885edb61c813d009b240e"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ComponentResearchReadService.cs",
+      "Sha256": "6792234b97bea65b0b32bbffcd55d1d9516c7ce20a8d45b74639c743908e4d81"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/EtlReadAdapter.cs",
+      "Sha256": "2ee6f3d4e00ab66cb6c607b1f659c96b714f5408f06032c68836b8921aadcc8f"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/FormulaGovernanceArchive.cs",
+      "Sha256": "b5efa5aac62c749109d799bfcc4fefd7f4908110697179d5777ad30187e2b640"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/FormulaResearchService.cs",
+      "Sha256": "f2937cbad1b063702b908bdbcdbdd91edba1b42e56aaeecfb31dc3c333161110"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/HardeningReadService.cs",
+      "Sha256": "2c6b0c2aadfc9c978ded096e3581ab64440d2418801d98c307c1c58bb0968e8a"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ModelAcceptanceReadAdapter.cs",
+      "Sha256": "ad56e0451d340d1f1d9037eadd467fff9e39dd315dda60a2093de3977ecf34d9"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ModelResearchReadService.cs",
+      "Sha256": "512a07e2d171d639bc1670b532861f8eafbd7ad9c8ecbdce5433c049cfdbece9"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4IReadAdapter.cs",
+      "Sha256": "21d08e4f2b2e72686f7b9d79cd5f55c37d9cf68385094ec923228d6da0927582"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4JReadAdapter.cs",
+      "Sha256": "7c4dd8ce9a1a9d68075beda9a05af2463df9d1954d4f16e9cc4c290e408a6847"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4MReadAdapter.cs",
+      "Sha256": "240b4cc56a5cf5ddc80efc28196aa905d1a8fa055323618efc780bdd15b90c3c"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4NReadAdapter.cs",
+      "Sha256": "ac8d6847785f2543b250e9e9bffa4d57bff3cea3f15869042e3830dee9d641da"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4OReadAdapter.cs",
+      "Sha256": "475d767b6e237cfd693855391e0b905e57b5f144e366838f86d7d88d57aafec3"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4PReadAdapter.cs",
+      "Sha256": "f41f5dddded28043f543b94062a50dc3db7fdfb7352f8ea2a0732216250b97b9"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4QReadAdapter.cs",
+      "Sha256": "a3727eb491688da7242652226893a9c97fc0e5af60fc0385500d2463c343322d"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/Phase4RReadAdapter.cs",
+      "Sha256": "7e49d34b7d909744f720ac50b7310a6e05f8de991eef2f4f66579d58084106a5"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ReadServices.cs",
+      "Sha256": "d11f713289f6942106c993ef2617cd9aca9e9ac038a9736b2498fe803e7393a5"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ScoringExecutionReadService.cs",
+      "Sha256": "c5d6ab793ee9f36abdc4265ae94c65510b8d8a492694e007666e6184144a9476"
+    },
+    {
+      "Path": "src/WorkJournal.Api/Services/ValidationReadAdapter.cs",
+      "Sha256": "d349742f790328254ade0558261751976926ce953b48bc5db1a44bc53eaa4297"
+    },
+    {
+      "Path": "src/WorkJournal.Api/WorkJournal.Api.csproj",
+      "Sha256": "99596e5bc8da812982ed163152fa09d52669f5b8fd9c119ef67235c4e852f558"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/AuthorityWorkbench.cs",
+      "Sha256": "29fec0ba039c3ce8e29dd016187bd744a98ca4c13586a5b9357ce1818613e365"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/CaptureQuality.cs",
+      "Sha256": "41b41f7c327ffb3a47120d417b86f0724cabcb9df883f0f00b1797579d07be5c"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/ComponentResearchStore.cs",
+      "Sha256": "0171c675a6c68cd53dc7581ff9b523040c9a468dc5e5b1cf431cb94a74dce252"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlContracts.cs",
+      "Sha256": "b5afcc39df5f8ead33013e0058aefd44875f26a68fc24cb9eefad81ca9880973"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlPipeline.cs",
+      "Sha256": "d03785ece76a2e013528ec0a23a7c6f8403d0ba538f3e92e1313ad0746aea228"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlProductionGate.cs",
+      "Sha256": "4bfe65639c4e34549c1119806e8fff267ffa3618b322101a9f006095248b4b10"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlProviders.cs",
+      "Sha256": "fc084952f20dd09c72ee971888f5f53d78670ca059a53f859ae2b44b1cff154b"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlQuality.cs",
+      "Sha256": "2213e2bd03b209d623a40ed718148967cc7028430884f84931498325095418c6"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EtlScheduler.cs",
+      "Sha256": "ea1c7641a2018120bfe90808981a2cac9d58ffeee53598249092ec481f5b7e4e"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/EvidenceValidationWorkflow.cs",
+      "Sha256": "1c6dba10827a46c625386778186c62cac21f7a25b9587e1a02e13ee69a762c58"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/ForwardCapture.cs",
+      "Sha256": "769555d9ae7292b1e2404a32b78b3cf310a97330f7a72608e3e4407365676c74"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/HardeningComparison.cs",
+      "Sha256": "98bcbad9e6b8362721024e7f0f04b9cc996354acc63d56bd9e1731b84f2160ff"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/HardeningDataReadiness.cs",
+      "Sha256": "effa236d2f3bcb45927b2d03af583b2bc9d08fdd5f247300d68fcab0da3f7636"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/HardeningResearchStore.cs",
+      "Sha256": "c7440c80d62f3bdcf9613d32192655f691810b4f407447cacea289d96a424f03"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/IndependentOosService.cs",
+      "Sha256": "ac67ccad99c8ece87f759aa4cafbe0a264f84693639f368ae02a885d01ab28ff"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/MemberAccess.cs",
+      "Sha256": "035e8489e4dbb97f49bdd5c716f4cbb2b05189fdaf3f949d1a14b7a69a4aa64b"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/ModelResearchAuthorization.cs",
+      "Sha256": "3919df6a60582b7b62c76c7e7ee8563a51713c224c95bdfaaed002b09f9f4212"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/ModelResearchStore.cs",
+      "Sha256": "77fb9d231e2c6027ecf8dcfde443e13564f154f49468024ac80b647934999dbf"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/OperationalBackup.cs",
+      "Sha256": "5fa3f137eef42d31be87ebdcfe2b1c6e52c0bf3efecd4235a6465ada230da44f"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4IReadModel.cs",
+      "Sha256": "682b629ef4de95f570f035d6371d9e18c517ce2fa13b0f75b5963612c90d1af0"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4IWorkflow.cs",
+      "Sha256": "13c42ed38438b2793840c213f55ceaef994b3de6962aa17f4081a842c84dd809"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4JAcquisition.cs",
+      "Sha256": "6d217cd7d5e8f46fca375eb0ca1d4e15226b89bf4098df705ec8094cac02fe4e"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4JReadModel.cs",
+      "Sha256": "e26c7fececce92f200d170466bfc30bacfbab73fd1e7f9b94bfe1bf5ea6a0aa0"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4JWorkflow.cs",
+      "Sha256": "e37f2a5be4cafbb23b141d3899301683a9b40520ecf44c8d7996221e3152bf2c"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4LOperations.cs",
+      "Sha256": "0869a273bc1e4b90bd2068b539c440667fe4b3941a95cb7d77735cea292d76b4"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4MOperations.cs",
+      "Sha256": "adbd75f79e392669109b839230d139a24fbd828588875393a91197125f3997f0"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4NOperations.cs",
+      "Sha256": "287f2a6e559a083dd743930b43830dc96fb51dd74685e993c99ac06e67122777"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4OOperations.cs",
+      "Sha256": "fecfadfcb361d1e59c95e0c7c0b7ca69e318b91cddfa90361f1ed82f7db6f50e"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4POperations.cs",
+      "Sha256": "a966afd59a38726e664e32f97bbad3fc125b2d3f6f5499c88d9cbed4042f4ab0"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4QOperations.cs",
+      "Sha256": "e254ca505fe9c23746c79701775bc8e1b6229fcc227f503d65377c711c3a7d01"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4ROperations.cs",
+      "Sha256": "e5760b808349893706f8d70c601fd989c5cf755242a7f888a32a3d0bf056d0ac"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4VFixture.cs",
+      "Sha256": "371c2071cc4c333c6f2280d9ba4f63140953c06694dd629076a22539e6dbcdea"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/Phase4WFixture.cs",
+      "Sha256": "8f2f48665eec03f6c26913620d0479433149418208ed76c2a1ca93b64fb7543f"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/PilotExecutionEvidence.cs",
+      "Sha256": "7cbfe250d2a6bde888495a74847e7e66e116bfd98f9c5b0fecd26894bfd7fc3e"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/PilotFeatureOutcomeFactory.cs",
+      "Sha256": "685713a8380b64f062a83ee3eedadf0ee43da03bfdeb54ea20b8bd2a26259536"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/PilotMarketContext.cs",
+      "Sha256": "2955a59f8ebf03d4d5cad2c615540c09baf81e6f8b14f3f56d6b92f2c3924503"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/PilotScope.cs",
+      "Sha256": "c099282fab7be2f70772ee882e7371641befa01bfd8797b4bd2a8c5f866238dc"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Research/RealAcquisitionWorker.cs",
+      "Sha256": "bff86c645df61a998704fe59f53c99e19bdced0516081a322ad9884f4368a396"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/ApprovedDatasetAdapter.cs",
+      "Sha256": "3e4a714ca1367a7c1e3b9fa5f909e096a4b66a1913cd86af6fd4461616c0941c"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/CandidateScoringExecutor.cs",
+      "Sha256": "72b619ab6d468274acb264da1f2c8be489475ade2ba4cd391ca72e67c88f57f8"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/ModelAcceptanceProjection.cs",
+      "Sha256": "d4c3515c832a1603d00b367ead571707cd2d9c0c66a58925ce2ef8dba34e01cd"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/Phase4USyntheticFixture.cs",
+      "Sha256": "833fd1df91eb6f165c838fa03fda392780ec69d8e3854bc1d101d124573df263"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/ScoringRunStore.cs",
+      "Sha256": "0d0b36d6863b0846607341b1736e5b8933a96a5256b94daecb4a1ee0195f6b82"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Scoring/UnifiedStockScoringService.cs",
+      "Sha256": "879c3c6cde2381a973c807bca09022f2fc3548b3894b66fda92288ecaf6e9a8a"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/AuthorityClosureStore.cs",
+      "Sha256": "632862bd939517e6db8abcdc664b93dc58488c55389b20a15f80c942f61dc074"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/AuthorityResolution.cs",
+      "Sha256": "0c4912e774c99d9809e61622c5842a980fa04e78cee636c93870643cab27bdcb"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/AuthorityResolutionLedger.cs",
+      "Sha256": "cf23de599de1e19d7582e4a09b26188b674d5064d19e34012cf07b7fe1280173"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/AuthorityResolutionStore.cs",
+      "Sha256": "d2eaabbf264e1c9caff6a23bbd928de92dccf06f4df22811fd47ae776d6969cb"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/AuthorityStore.cs",
+      "Sha256": "7bddc40a3b273b1f9d104ebed41ce6653c27508b6101bd4c5cb11fbce4f50cb8"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/ComponentDatasetGate.cs",
+      "Sha256": "294a9fd5fdaf85f32cf64ddee3d881dd91331fcc2241800270e59d298e08cade"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/ComponentDatasetStore.cs",
+      "Sha256": "99d9bc8f41e97e867364f07f645bef0ea6a084b39fdd90b656f86ef1c776be7a"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/ComponentEvidence.cs",
+      "Sha256": "9e187e69071dad1ac7c519e8ab884a02aed0ba87c0bc653cb86d593e190701f8"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/EvidenceAcquisitionStore.cs",
+      "Sha256": "46fcfc1464b268f283336efdd85ebc312a9aec46cabdf381f1b928bd3733dcf5"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/EvidenceValidationReport.cs",
+      "Sha256": "899f77c3987d6a8d86e3aba4ec25f2a4d11c18b6032a16553754d58199d87019"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/HistoricalAuthority.cs",
+      "Sha256": "a8c00aa7e40390fe3ee20d9224e2558b19e74a44afba13e83e1e9e55dc9c1a56"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/HistoricalAvailability.cs",
+      "Sha256": "7875c285ef8a9b5f19ff5002c4bd2c951b5f7f719ef488e8d961a4f51d9658cd"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/HistoricalDatasetBuilder.cs",
+      "Sha256": "90892b59ba8f618a3a3f059759f4c4ed87c42c5dd142da41a597cfcaf8556b38"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/HistoricalDatasetStore.cs",
+      "Sha256": "9aee4c9922f6886b27666716db9617286da70f8b5ee68d7a1d3557c34f8a9cb5"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/OfficialHistoricalSource.cs",
+      "Sha256": "f75b3fb26ec54150686a5b8f93aa5f244f55dae62262fadc0a71d170eb192e95"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/RealBaselineStore.cs",
+      "Sha256": "31f847983a6ce6ff2918beea559440464f21a18fb5a4c2e5e682378d4131613d"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/HistoricalResearch/RealDataApproval.cs",
+      "Sha256": "9c9f1599a5fa3e1c0074dc58e06ba22acfec632c8906b9b86e9979ba5787a0ba"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/MarketContracts.cs",
+      "Sha256": "1adec8efdfbbeed26492a32f51073a46d131b172113f645d1bc43b81a82f0e5b"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/MarketRadarService.cs",
+      "Sha256": "eee2c3eb5c8b8755c42c5953a3e66c4862de6770997839ec4416158a9ded6822"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/RadarJobs.cs",
+      "Sha256": "dbb64aec2276a3f95ed25894332ec88074ac20be7b8a66a012c706a7b40804d6"
+    },
+    {
+      "Path": "src/WorkJournal.Application/Services/Research/ResearchStore.cs",
+      "Sha256": "f279b1bffddf3ccf930b2b8f74be4a2caeb4c62ef17448ccbfa18efbb8b6cd27"
+    },
+    {
+      "Path": "src/WorkJournal.Application/WorkJournal.Application.csproj",
+      "Sha256": "095db0a4ccca9c5daaa9eace76c198c43a2cbedf72686619ab231bac3e4cd9f5"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/Evidence/CandidateContracts.cs",
+      "Sha256": "f924b2962eaa8fc7e40ee42c8a4c2bf2beac3724e486dd74aaef3811c532e4fb"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/Evidence/EvidenceContracts.cs",
+      "Sha256": "d6e672d6a33a3015195b342d15fd4010328192d8ccc526db84b1171d6b85cff2"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/AcquisitionContracts.cs",
+      "Sha256": "6002d3017c61b0271c3bfc26fd79f725cf553faf30ef0350dc24383c6de13e7e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/AuthorityContracts.cs",
+      "Sha256": "eb8a79cd49a538f15fdd235f14b0edfe18c84e4c36c3f71aa47f03f033971aaa"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/ClosureContracts.cs",
+      "Sha256": "51900016d386ae8bf89b139a89fe518eb8a822fe58aa9cb85a8e7f075c9b35fe"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/ComponentContracts.cs",
+      "Sha256": "830b1cf1dfbd7d0f6271f0372856f782279fec83f6a150148d6c4ffd9c2656b1"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/HistoricalContracts.cs",
+      "Sha256": "aa163bf6f362782a0081629652ecccc04f0de96a5acd3874ff1d77f1e5163e8d"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/HistoricalResearch/ResolutionContracts.cs",
+      "Sha256": "560b07b0f155776c1f95d3591ce90c3bb99391beacb9d7d7d49410007be4a2d0"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/MarketRadarData.cs",
+      "Sha256": "72c624429172bf4c99b9ead79fab481192160687e350ff22fd43ea726b880d57"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/Research/ResearchContracts.cs",
+      "Sha256": "ec9e1edb2f402e2f75cab19eff1023e244e51706ce26641f174f0fcf7d6d8217"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/StockAnalysisData.cs",
+      "Sha256": "58a93a9c4e3cb36f6c50acc556e51d4145be5bfb0d690b0b39ccd3f35f1fd3f2"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/StockSwingData.cs",
+      "Sha256": "17226e30ed079c0f9d9d60d952983ee6f201985200895f73e05c7f7b4e04cabc"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/V2/Foundations.cs",
+      "Sha256": "38a715591ffa1859100d80d70b081885d3ee7b07cfe26e1ad7a893e75e29b983"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Models/V2/Identity.cs",
+      "Sha256": "7e46b4635e746360474735ce526f962c5490a9ab7e1e12e21dc6b6f793c10899"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/CandidateGovernance.cs",
+      "Sha256": "9153edeb84a9d4690c81afd9fe8ee9e0304f7c5367d5208793ede536ba5750db"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ComponentResearchEngine.cs",
+      "Sha256": "63d0d01920212c737ef021bd7db5058d9093748f7fe3981003093bc9e3fab527"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/CorporateActionArchive.cs",
+      "Sha256": "dfba1dfb3619adc9de586052b3429da4d2539b53385c598736d53741c456eb6e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/CostStressResearch.cs",
+      "Sha256": "7e6bb367b5275802a8ff8ad2f6a9744ab763ba0436e06ba892b4894c67d35cde"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/DailyPortfolioRisk.cs",
+      "Sha256": "2c0214d3e6cc42d633a08becb850da3c9a08be84755e29a77e4b703d819f3f12"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ExecutionFunnel.cs",
+      "Sha256": "db6e0acf47848459a41453162895a814abf963b6d77f0d37a8792af2af4d2b38"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/FormulaDiagnostics.cs",
+      "Sha256": "1f468ad9eb0bb398eab7d2b721c97b3ec8ba9ce836e899cde75dead6186ef9f4"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/FormulaIdentity.cs",
+      "Sha256": "1dabbe5fcbc6af56009b38e25bcab6ad1c549d7f79c1d131fea93d91f19e402e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/HardeningContracts.cs",
+      "Sha256": "0e6c0a2f131e9b58b4919175e987e958e45a768ca708e332fe1744c52bcc2fbe"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ModelComponentCalibration.cs",
+      "Sha256": "a9e0a875b05a0578a353119097f2a05d2e85a481874e4536593694ad742e2796"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ModelRegistry.cs",
+      "Sha256": "2398867404c281324f01465a24b5aff094e361385c96678ce3a847bb512f2020"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ModelResearchAnalysis.cs",
+      "Sha256": "ca5f8375f55dd8b50830dc61e43b7cbcfcb2024a2a998a4ecba846c990d9bb59"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ModelWalkForward.cs",
+      "Sha256": "e0f3c226bcce8f077eea65432f8ec48e645aee8583ebce1defc1e2a4a9ef186c"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/NumericalCalibration.cs",
+      "Sha256": "c1490cb3513e0efc3250e6ed613a826a150184a2878b3f98d4fb601f38a69051"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/PortfolioAnalytics.cs",
+      "Sha256": "06afadb04b8fab13895ad34666592cd0fccfac62d0a367c802b26aeea1859e0e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/PortfolioRebalanceV2.cs",
+      "Sha256": "d6434a0c3b40b381ddda69c7c965524c15bc2a4828dfb6db9270ec7fc685497e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/ResearchPortfolio.cs",
+      "Sha256": "7d82c32795f0c53c54f8089f9d13de54e5671b9eeb82d315013eb68e8af0dbc6"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/RiskDiagnostics.cs",
+      "Sha256": "86cd7e642ae5b38bc2985b1d13fad0abbbd3ac4d27c66d705deac31959dae691"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/RobustWeightResearch.cs",
+      "Sha256": "ecb91f6b7b57749cb7fc3c16e736c28d0dbc76391e96334b62fac52128f73892"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Research/WeightOptimization.cs",
+      "Sha256": "1eaf580e48305eadec596720cf75c0204991f7345677339b4fdacfb12d8b5998"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Scoring/LocalGuestFixtures.cs",
+      "Sha256": "9a7e6eb394a1d27b8a510116d713db510f686b389c066e6695861552b6043aca"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Scoring/VersionedScore.cs",
+      "Sha256": "c95d8868a769854f4f1822292cf1e21cb159578700db2238997850f8bdb1c611"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Evidence/CandidateFeatureCatalog.cs",
+      "Sha256": "cd71757788caa6f9194d497ae9943966a091fd7152ff1f23a156f2e4463ceb02"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Evidence/CandidateMath.cs",
+      "Sha256": "ebcd8c89cc804780f969a0da8341378bbc42a80aac29c49cfe7ed7e0580fa06c"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Evidence/FullEvidenceScoreCalculator.cs",
+      "Sha256": "899feea11a869d9e0dfe4bf8731ada401e3058edf6c9f7563de4338faf3545d3"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Evidence/V3CandidateCalculator.cs",
+      "Sha256": "68df05117f33c91eebd7557248b16e07802b22c2f13c4cad60cb7c3cd76b9273"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/MarketRadarScoreCalculator.cs",
+      "Sha256": "f5085cb268c89d1be694e1a20355377607b1746390ee345e4c9808d17cdbdcc2"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Research/ResearchEngine.cs",
+      "Sha256": "fc1cb2d5ec325d892263503fba255cd243ff48bb63e9e9032e2440566d64fd0e"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Research/ResearchMath.cs",
+      "Sha256": "976e93461eb3624c2fe94c74deba66657f24a871a04c6e34c33c96d9dafce860"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Research/ResearchMetrics.cs",
+      "Sha256": "0d0121ddc6bef932302f30cc3fca4ba3630083f8b06c1e50967c9796ebd2b0b9"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Research/ResearchOutcomeCalculator.cs",
+      "Sha256": "e2aba82cfb7623c0d5b0314874b9a76e2906787f0172872c3d186b017fc09324"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/Research/ResearchProtocolRules.cs",
+      "Sha256": "398d85fb93bc4fc4e7bc7fa0f02ae8e603d8dc5248d7c0448a55620515e22b7d"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/SwingBacktester.cs",
+      "Sha256": "346801a01c9c25b464c71714a80b7b213e72506a55ee7bac4d4f9432a6004675"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/SwingCalculator.cs",
+      "Sha256": "9cd341bbd2e56713caa554eb71dcd6abdfd85a94a34f3d59cdf3a47e43fd6454"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/Services/TechnicalIndicators.cs",
+      "Sha256": "0b3b59f43737f579e3b95132d8c12860459535c90721d53f7264b5b8286559a2"
+    },
+    {
+      "Path": "src/WorkJournal.Domain/WorkJournal.Domain.csproj",
+      "Sha256": "585311aa142d7bde56adebe489da9344d8dce1bdd7b2edfd39138db61f51ff7c"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/AcquisitionCommands.cs",
+      "Sha256": "5298b630646aaf63d9b29ee5a6f2b05ce2efa93e8d2b6b1eaf0ba850474dac3b"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/AuthorityCommands.cs",
+      "Sha256": "cd41c421ec8f08a6d192ce62df6d4449e46f20da47bb21a09fd1965082745f09"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/ClosureCommands.cs",
+      "Sha256": "6aee32928545ae651d924ba13b72d4afda135cf57fac5a65c2572345372fd9cd"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/ComponentCommands.cs",
+      "Sha256": "940000af0ff971c9d8c43d69962bde373bd39392e13e09c183e22370e1fd5014"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/EtlCommands.cs",
+      "Sha256": "ca346207c10fc070808c9eaa8f7222ac7703f33aca6ce8998d185d21770ce66a"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/FormulaCommands.cs",
+      "Sha256": "b740c2e8f6024ecfdb14a7d19caddda01f5aed6548fe64f6d91dcc2365841fc6"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4ICommands.cs",
+      "Sha256": "6a63c9b0f8ab5b3b4eb33b2fdfb2528ee295bdbb631ce480be909d29b1156475"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4JCommands.cs",
+      "Sha256": "7b2593e87e1c00212ff946a6f44f369c5eb22947fccf631acc7cc5d778a12b3b"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4MCommands.cs",
+      "Sha256": "e46be37dce979f35de3c5a310aa9b13510b8c403e04990da51145e9a24b6e278"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4NCommands.cs",
+      "Sha256": "5ce5428a1acefee7be59ef65c8684754557a06ce1b688047aa96d00bd93e4de1"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4OCommands.cs",
+      "Sha256": "881e0c8119e44797dc613244ca72f1014b9b989f64a1005b604a180a9bc008fe"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4PCommands.cs",
+      "Sha256": "74a2cb0fa25b8e4eae6ea151e5ebb599112c1d5d90bc1ba1a13fa3ce212cef27"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4QCommands.cs",
+      "Sha256": "1885ed93bea5d8fef86f03a940ce04152370906a8a127e04d660298908d1db19"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4RCommands.cs",
+      "Sha256": "6dfc5b96eb59db5c0edf5a1c4d7ee7910f62195099e0b4d090214f0b1a3ca211"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4VCommands.cs",
+      "Sha256": "570845f91f2eb81d1b96ee5cb558f74e536d88020915e9ed85d6f754e7ef7f03"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4W1Commands.cs",
+      "Sha256": "efd605fe15e6929fbf9643a3a0fed80e752d7d10dfd9087de46e8e60572dd162"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Phase4WCommands.cs",
+      "Sha256": "abc9fb86d2784844814638e66cef579346cde2266d5ab96ea92e672782795c09"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/PitCommands.cs",
+      "Sha256": "6e809ff3e11a5f057700ea465ee56f9faf4a0928b3e9d239831d9c12b61f23ce"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/Program.cs",
+      "Sha256": "b06b05ae49a12fa6137b195c3a788813d448d5a3ad7a2ae4d74dc05cfa57117b"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/ResolutionCommands.cs",
+      "Sha256": "f6ccd8e7ad2a788756e44936143bde5ac9f4d382a84d032d83a942439f92ea1b"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/ValidationCommands.cs",
+      "Sha256": "bd5f325ec1f199b545cba711b44a31d79b5e0d1f8f044530bd5078b8165b05e5"
+    },
+    {
+      "Path": "src/WorkJournal.Evidence.Cli/WorkJournal.Evidence.Cli.csproj",
+      "Sha256": "420b94f13c709b6977b810114b891cfdd9966e4d0406ab976fde7c21d57f6d9b"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/MarketDataGateway.cs",
+      "Sha256": "5248cf215ea6443b3e073f4b7ac7931582fd14630a7237e474a3e53af1d16181"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/MarketDataWork.cs",
+      "Sha256": "c3ad91e06914d9a0dcd816acc7daa3d89ce95eca942fc9bc6d9886b27185bc87"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/OfficialParser.cs",
+      "Sha256": "5f21c758b59a5fb070a22df9f45b0307964d4d1bd5935ef0751251b7aecdcb1d"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/SharedFileLock.cs",
+      "Sha256": "a0766fdb4cee55afd63afcc2b5ca72628320f37b4cadb949fa3eeaf357cfe279"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/SourceCache.cs",
+      "Sha256": "0a0fde8e084a2c3f5aec59ae8e789e5882cfb6f1554f456b2222760fd9a550d3"
+    },
+    {
+      "Path": "src/WorkJournal.MarketData/WorkJournal.MarketData.csproj",
+      "Sha256": "c7d83f2034548624a9e44341a67bdc19adf15a82b2d4453a37007782d534e7ec"
+    },
+    {
+      "Path": "src/WorkJournal.Web/appsettings.Development.json",
+      "Sha256": "8efcf303d4ebd61fd37003771e81d811a9ce8c4b47f278326f67053885d233b7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/appsettings.json",
+      "Sha256": "a37ed6d1f1d5dfcdcc439157eee9467e0bb278403fb454cb40daf9119ae14a7b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/AccountController.cs",
+      "Sha256": "3a3684ea3b56d6401b3af0666a82d290f213c183b7acafa79e95be63ec23acf9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/GoogleCalendarController.cs",
+      "Sha256": "721efe4435cd9db778bfbc2f87cd28368fd5cb7fbbb343a1d5478cbbd7e76ddb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/HomeController.cs",
+      "Sha256": "bc7937835a942bc20a764e0200d57b3bb6e49858a5f880bc9ba71840366cfe13"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/ResearchValidationController.cs",
+      "Sha256": "fbf3647e65ae0d95644289f9391612b61fd8570d6ccc9580cad11f1383162b4b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.cs",
+      "Sha256": "b7f19c00de86880c281523d52989d9bc125d74823466f5502e743f87fa498a50"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Execution.cs",
+      "Sha256": "ac6827451102bc0c8a79bef29eeb2bcdf927d405eb6e03ce11a37a37e0dc7ad5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Favorites.cs",
+      "Sha256": "ec2495d9698c1a6277bcf8d4d56f5922b58f1c9d48de3edead2174d7be1d5334"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Insights.cs",
+      "Sha256": "678839534acb96675f51db0331a03e75ac9067bcc7330ffa3830188b505302d1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.MarketRadar.cs",
+      "Sha256": "6a8a970e18d4a4e47b4b84784ddf448c65d52558cdf671cae32aa2184794206a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.PaperQuotes.cs",
+      "Sha256": "248fb312d0d450bab092ccae41ce6ac9c7da208c9e23009b647f5ce704478aea"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.PaperTrading.cs",
+      "Sha256": "9a7e0688c45b17e7698d2c28ea97d38437d1f18aad99d2529202137c7d754369"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.RadarTracking.cs",
+      "Sha256": "eed8e05d0d38a23a638b2b77003c310d220c0691ef55b0df1c48b01bbc92a363"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Research.cs",
+      "Sha256": "b69ee2d34e243a40c8f12f2a45173ced047e8d4f1ec8af71050d07de108ae3d5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Strategies.cs",
+      "Sha256": "97663387284c5d1cdcea4defe06995ef06b9516e5f3f111e7d7ee64d9a40cf50"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Swing.cs",
+      "Sha256": "e3161f6cf5b404730c3c167d91effa71c9f48ad9a5491813d2502c233451bc50"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/StockAnalysisController.Watchlist.cs",
+      "Sha256": "b2e8a1132987f4bb7c21c72fbfb4690bb7a7e83a7fce0557ed24d405f9d6b4c9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Controllers/WorkLogsController.cs",
+      "Sha256": "cde3f9853ba4482bf8c3a9481d97dc941b6ebbfb4243369c6787c00b01571df7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/JournalDbContext.cs",
+      "Sha256": "f360d66ed62fab0716f588bcd8119d27d056ea719594e0ed330da1596027ee46"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/MarketRadarMapping.cs",
+      "Sha256": "a2ae0e33f97978a2a69f1ef635bd7ec8ea4aaf23c3611e633aa154bdac73af66"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260913150048_InitialCreate.cs",
+      "Sha256": "5a6932b28c20bba3cdd39b330d4164a4faf0aee4ab122d3e16fcba302134f8d5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260913150048_InitialCreate.Designer.cs",
+      "Sha256": "d76084af28970481c5ec3ef0e2d71b3e0f69e22497057cabc67aa0fcddd07e4e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260914142115_AddCalendarTimesAndColor.cs",
+      "Sha256": "1bbe50a830f42a4c658dad790818f4fd054f8870081786f95f80e25749d66807"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260914142115_AddCalendarTimesAndColor.Designer.cs",
+      "Sha256": "2d58bb297ed41ded7e4fa4aac0b4e46ea1facb91eebcae2bdbd0903b6ff334ec"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260922212853_AddPaperTrading.cs",
+      "Sha256": "db1f7c7ded164aa7b7f7cef432e5dd7a52b23504e10294f5203df54e237240bf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20260922212853_AddPaperTrading.Designer.cs",
+      "Sha256": "7c20e16c13825140e3b58a78359f1fa776f1553b7a2c1a505f28d6ccc5a9ab41"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261001091455_AddIdentityAndGoogleCalendar.cs",
+      "Sha256": "50cb3bd04cb902698c0517337c7a5a7b2aa02fdf93da037ee9adc4d0e968bc26"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261001091455_AddIdentityAndGoogleCalendar.Designer.cs",
+      "Sha256": "056e9436f94e89be60a68818037d9e9745c9fcd865c09a28d7f64a9ca652a9a3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261003163256_AddCalendarBidirectionalSync.cs",
+      "Sha256": "ba23c0ad056e028ae2a792ed250a1ad8849c1803cca656f07bcb8a4ecd8b64cf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261003163256_AddCalendarBidirectionalSync.Designer.cs",
+      "Sha256": "30bce444279bb66533b2e2564178a29b869286484a399889ab6439cf83b3c778"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261004075535_AddPersonalStockData.cs",
+      "Sha256": "ddd2a1ec2da2545d86e008893c08c1af7998b25b64ccf899380a347864958013"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261004075535_AddPersonalStockData.Designer.cs",
+      "Sha256": "7f8e31d7daa7ec14160dc9d94429e42732ea1317c2b6c17d31b57f9cbaa73ced"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261006205209_AddMarketRadarTracking.cs",
+      "Sha256": "9749d0efdbcd3df1b32fa46628b8398b09065c2460f54084d17914a9d64ea40f"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261006205209_AddMarketRadarTracking.Designer.cs",
+      "Sha256": "e1fae220f24b96652a9a174965ce20fc89c3ee7d9d0ce96cc8380732e33f8a24"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261011160203_AddIndependentStockFavorites.cs",
+      "Sha256": "51b589bcd8576f45f808a1d1d5232a9eea6838ca29122c74dc9b32eb5ef79cbf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261011160203_AddIndependentStockFavorites.Designer.cs",
+      "Sha256": "2cd98e04f4548d653c117ab7b3106f44ab1ad6a81e42dd9a38c29f7fa8d46111"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261012003020_AddInvestmentInsights.cs",
+      "Sha256": "be3743f266bcd77fae83c9f31214fa00e5453920edeed19fb6059d7619e64b61"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261012003020_AddInvestmentInsights.Designer.cs",
+      "Sha256": "0849c2768f8e7f75eb8aab56501f1b10e917f04e0d0168c8a73db916e747e5bd"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261014041544_AddStrategyScanningAndSignalSnapshot.cs",
+      "Sha256": "f11155c8128601c4439843ad8daf85a838c0dfd8c18684d7eec76067b74540f6"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261014041544_AddStrategyScanningAndSignalSnapshot.Designer.cs",
+      "Sha256": "b511008c637bdcd3168065c9b26d01a36b7883ceedf9583302d47376da4da54d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261028133412_AddV2InstrumentIdentity.cs",
+      "Sha256": "2dd029854a54fca8084d649f7d99c6522457c3c8067ccd166b2fa95dbcea4d59"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261028133412_AddV2InstrumentIdentity.Designer.cs",
+      "Sha256": "23db32a5aba4de8a9c3c83942388b9d025d8dc1c9273f45e7cd0fa7e72512572"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261028134159_AddV2SnapshotsAndDecisionFoundations.cs",
+      "Sha256": "51fdb41a5f63804b5847547aecfb5b4facfa9365d8dc48788d71d2930d5689b1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/20261028134159_AddV2SnapshotsAndDecisionFoundations.Designer.cs",
+      "Sha256": "84461cb392481465b7947850237a14654cb4d06ba8db1e96e7748cca0e3f5e02"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/Migrations/JournalDbContextModelSnapshot.cs",
+      "Sha256": "b50aec9ec2e337d0b847adfb27b8efcbf528a5eb7fac18e0e5b78ff3b48b5600"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/PaperTradingMapping.cs",
+      "Sha256": "a42694ae06c4a772efa1a9faaa3d95eddde7135657e35717b346c94ad3c2ac8b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/StrategyMapping.cs",
+      "Sha256": "104bf8788c8116eadc9458b0f101ac6e724fc510932683c6240c66444f874853"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/V2FoundationMapping.cs",
+      "Sha256": "4b2e81f1c2ce876fa0d19d9ecb70c2716aca0a29ecb171070fb91e3546799f1e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Data/V2IdentityMapping.cs",
+      "Sha256": "e738e732e3f2b39ed4ac70440609b1bf9d6fd35d2ee9d7a7d4092e2868f4b593"
+    },
+    {
+      "Path": "src/WorkJournal.Web/JournalHosting.cs",
+      "Sha256": "5fbdf91d2825a247d094627ea290584062893c8cbdad545e7fa73ae0f290cc69"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/ApplicationUser.cs",
+      "Sha256": "247ba4abd429d59cae9c2c1ef5a0eb36ab51a2c4e4b818fc55bc114e324d36eb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/CalendarSyncLink.cs",
+      "Sha256": "e18ddc391ae8b8f96756f5f6b761ba6fe648801b5165bc8cf6e6b841c5fa9fab"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/ErrorViewModel.cs",
+      "Sha256": "b7bb4cd41fa71d82d9f7e623fb564b772f53b931c03ea1bf0f32aaabdde01adc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/GoogleCalendarConnection.cs",
+      "Sha256": "e4486af1518e6af99e5582a3d6667aa0f88cc0467488e1ac4c519968f549f7e8"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/InternationalIndex.cs",
+      "Sha256": "990bb2d851f3f747e0bf494394a4cf118f7149bd0874b9993e39d97f25286041"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/MarketPulse.cs",
+      "Sha256": "41a228c48fef5f5499d930b1c1afcb44a287a822af8ed84b6ffec4cc6e50b841"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/MarketRadarTracking.cs",
+      "Sha256": "1b74bdbfca87b1befe78725fc3e1172f2adeabcf32bb7884abb95683dc02e835"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperOrder.cs",
+      "Sha256": "4adfd4d4b41748422a222893d82ba1bb1498aa1ea9de79718278e79e6d32db4b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperOrderEnums.cs",
+      "Sha256": "e1851c780976cfabe9c93cfecd663c1376ebccacccf6fff91aee6a05ecfd17da"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperPosition.cs",
+      "Sha256": "09445271177d7756b2b0922eb320db968d8ab2d3f931c78edd05a440c32efadc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperTrade.cs",
+      "Sha256": "15a6c58b9e9f49239fd1c63274d83c8a78b5dbfe707ff97e4c4e33731500627c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperTradingAccount.cs",
+      "Sha256": "83293b005ec4ff42be129e5ee6e4d48ff885094d906256b20bd35a327e2edbce"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/PaperTradingOptions.cs",
+      "Sha256": "9e6289c6c7fb5b6620718696ef87b33d13d21f3cf4a5e57860986ffb24298016"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/StockEtfData.cs",
+      "Sha256": "b9b2458e06f83d496e2326449ce4815d944a9e8c8875297721e5c680417c946e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/StockFavoriteItem.cs",
+      "Sha256": "8e97a53e7ea19f83cdf632090d4b26743f2a1898121ca1c094d763fa6b134bdc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/StockQuote.cs",
+      "Sha256": "10af66a5141168f466e19cefeaf36ca9f001b0129d3cc3867366d6576e6d53fc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/StockWatchlistItem.cs",
+      "Sha256": "2cf37607e0bbccb3d51a3d9c09e9477007605b82cb934869e6621ab07438008a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/StrategyCenter.cs",
+      "Sha256": "bcd7845cf9f56ebb919c4348f8456c451a8fc42a046ba1cbdcfed01797c46489"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/WorkColor.cs",
+      "Sha256": "2eeb1e2f50f45971f467710ca4c92015c919d6aff3f65d23a00cf71ae5f44d06"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/WorkDateRangeAttribute.cs",
+      "Sha256": "b3858413f9552938a0b7085bbc09ff43d5bd218eb445620af1ec71595853c383"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/WorkLog.cs",
+      "Sha256": "71bb48cd9740d9ba2e43e99af95b4879b5b5ce0a90261257725438abea526320"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Models/WorkStatus.cs",
+      "Sha256": "b67968b99cf46be0ef077fe49929919611325665d586b6204f73e95cf72a7252"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Program.cs",
+      "Sha256": "5e21ab07c6e555f7c83412a964be08efc1a08cc5fe2ffcf327a9aed0721f1859"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Properties/launchSettings.json",
+      "Sha256": "ae435c6db4e235b07962cd18df8ff67623fd31870abb77c4a57799532384de56"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/ApplicationClaimsFactory.cs",
+      "Sha256": "f28a71cb6713b68d975f1ca3d29f80821a16b951578d5a0b0002d2b3a6a660f9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/AuthenticationRegistration.cs",
+      "Sha256": "3447bca8765ee943f44c9f3d34c592a518fb441b1db99bd03ff17a1bdbf50c54"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/CurrentUser.cs",
+      "Sha256": "b47f920731d5085b7f7234dc2f4a7d8d0767f559afa80c718a76a523cb5b9b75"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/FeatureAccess.cs",
+      "Sha256": "6cbd0ed6f25f0e66c12038043f63e52a7c7d2df16b4a4b08d6e0328d23274065"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/GoogleAuthSettings.cs",
+      "Sha256": "5ef0e9d2d1961184cbabfa835e0520ddea5901c8e2eca5fb2dd7416c154b5e2a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/LocalGuestHost.cs",
+      "Sha256": "e558806ddb582d74bffeef50e26a47ba4fd2b85dc5a2b2ebe4bc254c1db066f2"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Security/TrustedOriginMiddleware.cs",
+      "Sha256": "c6e6fe05fb882f09c1eb9405c41a4b8d55751474de93cd1ab4d79e4416b75c61"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/CalendarAggregationService.cs",
+      "Sha256": "6685c6c8ac9a081aa7a7cbb05b1ccb8e9ce8166d8240fb2f88f51cedba98564a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/CalendarSyncGateway.cs",
+      "Sha256": "243c97e515b1fab6dcffe11b0a3f809a65af706247b15665cfc87746fdb6c834"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/CalendarSyncService.cs",
+      "Sha256": "84fd4283fcc02aec54aaabcab818e88699818b8f318667cfce31147368a3681b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/EtfOfficialService.cs",
+      "Sha256": "05ee552d69499e104d9c2d4cf82be56cf3a9a4ebf2fad1c2de6fdee63ce835b0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/Evidence/FullEvidencePreparationService.cs",
+      "Sha256": "adafcf3d30c42b5a8030cff9153f3ed12e510d28580dfda0403606708e6630c4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindRadarHistoryProvider.cs",
+      "Sha256": "664307169d7300c51475deb722bfcf06f988eeabddec0b47f365497e303bd6b5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.Analysis.cs",
+      "Sha256": "fe9c734720350f6a2c2718e796fee3043f7cce3e0f90ff65bf04cfc6ffdcbe43"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.cs",
+      "Sha256": "37ee0959cb7e1c5171b4df7ba869a27e80b6688150c8f775c5691e6f8bfd5003"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.Etf.cs",
+      "Sha256": "f8172d14b3b5a20ce5b4d893888f73a10256e9d4c87d98a18f87d6e422acf6ab"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.MarketRadar.cs",
+      "Sha256": "997ac1e9083e7042df3b8bb6da61345315805ca7b46129c38509d3c25f7a6fb4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.PaperTrading.cs",
+      "Sha256": "490a55105b19f1b7c34955ef0a41473a97e6fcbda167846e71853f54bbbea362"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.RadarTracking.cs",
+      "Sha256": "4fcc7b95f0a06b3d6d30de0b8fe6a2f20384979c1f66ccb3f61bf436ba5351c1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.Strategies.cs",
+      "Sha256": "d1d7b61ea74b44ea80ea843dc4ed7c2920c54a83fc5bd2dd7ab648a409662ad4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/FinMindStockService.Swing.cs",
+      "Sha256": "d4e6a225028763456cb51688f6daf2cbeb5507aa430abe8c82d5f9c66419474a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/GoogleCalendarService.cs",
+      "Sha256": "12b9f786fc07586f23805952c02bc01b795cee9eec6f2cde8b4406ac1a516ec4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/HomeDashboardService.cs",
+      "Sha256": "7f954c6cfa3c189b4b15bca9eab9638dea944ee34edbe042ac1911003943400d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/IGoogleCalendarService.cs",
+      "Sha256": "bef61e9740def20a2f395148fdc0c12f23dcd8778c167c745b356f02053e2869"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/InternationalIndicesService.cs",
+      "Sha256": "daa9d460f3687062c0bd9cd1d58f1819cdda41e4f1322faa7148afd970df7ca1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/InvestmentInsightsRegistration.cs",
+      "Sha256": "baac38a1d9772f58f23d66934b566c240cbf811cb8c25f1c7002f92b3f5e8389"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/IPaperTradingService.cs",
+      "Sha256": "c1b270b0d3925e5e2eba1234fa6056918e116cc8123331016be84cef28919f2c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketPulseProvider.cs",
+      "Sha256": "84debe5d473c90d558357dacbbf37e3f6576d15a3d12531ce82155694d680677"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketPulseService.cs",
+      "Sha256": "896c50091a71a9f5b3fb24d914fa80dfd16c795189c8fa2dddd1b9b83ef82f41"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketRadarPerformanceCalculator.cs",
+      "Sha256": "9ed4c6e8f1857e4c277873b0103372ee12df417a00715f260e522436ae74aa3a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketRadarPerformanceService.cs",
+      "Sha256": "7426f49f22dbef8f2e3b2147ccbc267fdd3e686625abc13f82d0c9133f6a60d0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketRadarRecommendationService.cs",
+      "Sha256": "78dae3dd7493a299d91f8a9e6e7aa984382647a4f362694510cf8e927673d58d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketRadarScheduler.cs",
+      "Sha256": "f10cf240aea8108384c5a60729058e040cd05b7d14ff92fd9d86d9218dbafe28"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/MarketRadarStatisticsService.cs",
+      "Sha256": "eb4bfdc11cf5af3cbbf64e2259c5f894ac78187100c930df570c3dd753c3dbea"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/PaperIntradayService.cs",
+      "Sha256": "f96e270b040109a627f13eae9c1c6248e334edc25105f3533c5ca40e481e98cb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/PaperTradingCalculator.cs",
+      "Sha256": "b25b1e3e2d1ac2c66c4bec51eb13e87bc6453a20a3d92cac95efe30d4a9116d0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/PaperTradingService.cs",
+      "Sha256": "97ef11582f577489cf3a94d69f4bb87bedbf1c1fb47365a31f12201c9550e5fd"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/PortfolioAnalyticsCalculator.cs",
+      "Sha256": "0975ededd93a3233214e5b28e8b3abf30ebc96ffa7d76c04e30e73b4055c30c6"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/PortfolioAnalyticsService.cs",
+      "Sha256": "edebbab142b6ab21dc2ad0aa4876fb03447971f963230c8af3d174006141b553"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/RadarOfficialEventService.cs",
+      "Sha256": "ae7ecc7bd76996612323b9732b26923b7a611b014fa9866b6780ca7a6127e2a7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/RadarPaperTradingComparisonService.cs",
+      "Sha256": "1d4859b7871289a7efe3f3be4fc92086545fc21cd53fb7b0d220de1ec3c5050d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/RadarTrackingDataProvider.cs",
+      "Sha256": "51e35487717291269664dca3f1ba0f66f052ca134c7d226c72a070c2aa6441e7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/RadarTrackingRegistration.cs",
+      "Sha256": "e20c9267fb0afb8d551eb0316424095e15f6b744949de9ccce779bae65737a3d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StockFavoriteService.cs",
+      "Sha256": "a42f689467ee1db128143449f8626857b3a08381a9ead8f0e2424005a564e9dd"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StockResearchCalculator.cs",
+      "Sha256": "05f9b64cafc3f19a8400dbd93b716bb0d6edf13739c870a412e2ac204efcca64"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StockWatchlistService.cs",
+      "Sha256": "c3d502e65d2263afa2d1bb86338f0854ea675cde3516bed447ebe328adecac6d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyDataProvider.cs",
+      "Sha256": "f3215edcf984590841ce7b6919f7711c7a16f5ff3fb3a588d26d4879b220a7a3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyEngine.cs",
+      "Sha256": "bfaebfc2a1b90192ec2890fc9106a24e3f34453b716f41bf90eb8d8bd050902d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyPerformanceCalculator.cs",
+      "Sha256": "8f36d82ad51c3db9fc4e7bd86bb211742772e7ba8198c030f902a8d484d18482"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyPerformanceService.cs",
+      "Sha256": "46cb790235a1cfd70fcca8e097533dbec3317eb4273e5fec7a415a7fe4edcd2d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyRegistration.cs",
+      "Sha256": "e52ff4c706724ea523dd2341067fb1d28062f96cadb2593667c4d0f747521be0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategyScanService.cs",
+      "Sha256": "1e169f811eb10c77d57ad75437ea1c10786cc3e5a55aba3d2bc8626797ec0478"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/StrategySignalService.cs",
+      "Sha256": "fc52db319b3eaa9cb5fafafc283f3a2b08548dfa197b2a369275ebe88ae902a2"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/TaiwanMarketRankingProvider.cs",
+      "Sha256": "dc261e3c75f81d922bf362310b98841b677b479b1f9fbb4dd1b18182581dddfc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/V2/CanonicalJson.cs",
+      "Sha256": "ec225db2e9dc85b541de2e2dc4a264ef0fc6b26efe92149305fc3b54d3e57bdb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/V2/FoundationRegistration.cs",
+      "Sha256": "7f11433f66fa83408ca29d08ca82b9fc209ea3793f34cde6140fee95b78da7ef"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Services/V2/FoundationService.cs",
+      "Sha256": "fccedb785fe4a6782d9166eac76be19b9e22290c3ee4fbe5d1ff5e550d87a16d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/CalendarEventViewModel.cs",
+      "Sha256": "e35060abb61496537a156f0892e1c03bdc6faa8c400983eff20633992a77b7f0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/HomeDashboardViewModel.cs",
+      "Sha256": "900fa3bbd3ebe0e068dc80453432db0293083cd59fc46e30c1a5ed2578a0ea98"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/PaperOrderViewModel.cs",
+      "Sha256": "b8e0d439a873c3f44081c55a14ada2f2215397540ee1becba6598a74dd8e5e51"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/PaperPortfolioViewModel.cs",
+      "Sha256": "dff01f9fb0479bfe1b8be583232ad84656af2b57a9ee960dd2b205a54fe7380c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/PaperTradingViewModel.cs",
+      "Sha256": "6f027c892d7811ddfff3d567060ad826115f30ba681b42778d886a8a17475b1b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/RadarTrackingViewModel.cs",
+      "Sha256": "0779823a12239bfa8b0137114312f6819980b257e20c68616c61fb833e61741d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/StockAnalysisViewModel.cs",
+      "Sha256": "46fb58a524f0bcd7d2eb024cdd96208b4f6f3fd1b32149e63adbdd8132dd8882"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/StrategyCenterViewModel.cs",
+      "Sha256": "e4313464618a5ca33de4df65b46c8b220e78f9746c79e47da815157877c15e25"
+    },
+    {
+      "Path": "src/WorkJournal.Web/ViewModels/WorkLogIndexViewModel.cs",
+      "Sha256": "0f114b4f3f4f68c57420f39c9c5631650e3debc71f6a9c67c6ee03591343c81a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/_ViewImports.cshtml",
+      "Sha256": "e5d44dcd951ffca881e151133730955b9e67ab56edf8202024aab3cfdac03ec6"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/_ViewStart.cshtml",
+      "Sha256": "f6dceb9e6258ad80525250b5faf8454ab7688b0f5d58a253529149f42d4ec50c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Account/Login.cshtml",
+      "Sha256": "a7e6219e062e6ce61286bc8e38edbba746395ca6568da18857f00ccd3085236e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/GoogleCalendar/Delete.cshtml",
+      "Sha256": "c3ea2fa8804beb8410fb0fdc34bd7f5346361dba25c02e5074c483be49f20e8f"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/GoogleCalendar/Edit.cshtml",
+      "Sha256": "26b8a72771f33d82e66a641de010ca67d1a23a19d326c173cdd1a21f5191cb00"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/GoogleCalendar/Index.cshtml",
+      "Sha256": "7e5bc7244e72674337c7ce446c9f57639250aa2eed83fa6e3a7372f4bff60b97"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Home/_CalendarSummary.cshtml",
+      "Sha256": "0ebfeda72db6fb6054be7010daa4d01996f440fed720467ad89824a3c4e9a3af"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Home/_InternationalIndices.cshtml",
+      "Sha256": "389146880be17c4e7df73ba84bf1b4f6f02ded06338dda106270d05334465b52"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Home/_MarketSummary.cshtml",
+      "Sha256": "e9ff73e284659b0ea79cda7462739add69c52b15a709c1e819d79787db874fda"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Home/Index.cshtml",
+      "Sha256": "00f86aeca50ed23aec0a651095b0834058ddeb60ecc5afe1555524a1afa6e76b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Home/Privacy.cshtml",
+      "Sha256": "4a274324cebc4d4ba7018860c3c52d1a7f79d02412be6f57c4a04eb4e47b772a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_ComponentResearch.cshtml",
+      "Sha256": "6c40114299900a6d9cfce54d1ba4c945a6e2009f0789f3cf79e24d371b78a8e2"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_DashboardNavigation.cshtml",
+      "Sha256": "795ee4e5095e3783e94d89a413d974e384bab900b30a4301589503ca81704f9d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_Layout.cshtml",
+      "Sha256": "423e2008995db8297d7dfc2368b9789feeb4623e38b7b0c498b697c9bbb4f9d7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_Layout.cshtml.css",
+      "Sha256": "1fe98c23430e23af20e98ab9e62fe39c7b6eaef1e3d9d4b59f3e85b31843077c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_LoginPartial.cshtml",
+      "Sha256": "3441aa409284f6480f94ffc7837edbd5ff2b54bd83faa3de97a7ef15eb8a7eac"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_MarketPulse.cshtml",
+      "Sha256": "cf28f6da01e267f609399f903a7975c6afb9aece256deff8e5ec376f609c782e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_ModelResearch.cshtml",
+      "Sha256": "5af2ae16a4132404f5c553bb346f97a53a38ae49949ace74504f337df4ca8d20"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_ScoringExecution.cshtml",
+      "Sha256": "7c7fad97c0d64d5a6a0ff517b54f00406ab96ad6e20d1dea85d948893831605f"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_ScoringRouting.cshtml",
+      "Sha256": "00b0f1a6e2882262b71933df14619a34672dea2f08dee2b090356c11772c5cac"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_UnifiedScore.cshtml",
+      "Sha256": "f12bae06248a4882c72da956418f415a9dd1dd9901014574dd19e2adba06285a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/_ValidationScriptsPartial.cshtml",
+      "Sha256": "48fed6ed616ba43ee237ff7c36ff2cd11b68db5cd00fa08c177e27aef2fe599e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/Shared/Error.cshtml",
+      "Sha256": "3c6d2ecdb88e20eecc9a4717bfe26b047ecdbafc0d64b7114bc58b436aaf1e42"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_AddToSwingButton.cshtml",
+      "Sha256": "e1977e5415de6f437788ec41295c477966933917b03c52b16d0780e4b090d21e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_Analysis.cshtml",
+      "Sha256": "bad17504a9e3ed2c61dfa4952e34996ab5f6406100f3a9b4b6ff3b24f31a611b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_Etf.cshtml",
+      "Sha256": "a1b62ec48c892e9755c2287cb938c5da3f1d4fc265b4af5674387956d7b8e668"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_FavoriteButton.cshtml",
+      "Sha256": "fc89dbdb8327754169f6940a52a1323076d5ef7b358b47a19b70c07f19f9e736"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_Navigation.cshtml",
+      "Sha256": "33135e29de6895c9bcb6786be3c68c58f18d05776df1146a702a000bb9ae56c1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_PerformanceValidationButton.cshtml",
+      "Sha256": "5bca44d2ab884ece227a24a398cd270c4d58e8eceff21eb8e24c5a6b561acaf3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_RadarFilter.cshtml",
+      "Sha256": "fa708ebedc639f7ae5281c7327017f1dd1da93ae31a4683610df3ba69fd384aa"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_RadarStatistics.cshtml",
+      "Sha256": "b9dd1cef586882184e43973aa15133bc6390fba0c71e9760f38e9ca3119620d0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_ResearchFundamentals.cshtml",
+      "Sha256": "d35bf7674557334ea1191922500851a09dd420a8e7d9cd9ae6417320c23feeba"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/_ResearchTechnicals.cshtml",
+      "Sha256": "b04ddfbd55bafe9964b977bbe502b73f5ad7485cc7f6c45a1133b0bb1e4ac494"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/ComponentResearch.cshtml",
+      "Sha256": "02a5063b42cb659517548c7259e1784546c677b409f78ff452c4320f155e6689"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/Favorites.cshtml",
+      "Sha256": "9e165162ce187cc84ba22a51a936e91de9982fcfa1f99cae2a7e3feb9ff35764"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/Index.cshtml",
+      "Sha256": "87d41ec02f5a18462dc5e9837cf46e101dbff24b8c6cd0ebeed59d09c6e270a9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/MarketRadar.cshtml",
+      "Sha256": "122029dfc50055e7f88e9a18b09217e227b39a5eb990bb6a2af2a33168ea6c76"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/ModelResearch.cshtml",
+      "Sha256": "c3c3dae2fac6b287ddfbc0585985b7910275f4a37bf210ff8d39cf67879e85b5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/PaperTrading.cshtml",
+      "Sha256": "348e68f6dc8b9a46ab92a066619b694e1f0d45b1fe4bbcb2611ffa5e41812c48"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/RadarPaperComparison.cshtml",
+      "Sha256": "afec335c898006d65f784e45e6ef0da2dd0a972807bc4debc338727a0cd4b8cf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/RadarPerformance.cshtml",
+      "Sha256": "769be8cc4d37800793d7c37905b865720583de4a4f350ab4e484b736e04f90f9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/RadarSnapshot.cshtml",
+      "Sha256": "6b0886b37de2ba212cdf8d0dc0712943898ef1854dc692abeec6fe3397b4ee0c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/RadarTracking.cshtml",
+      "Sha256": "b85e285a63168f15bf41d68cb1ad274895d8d474fc1500126d40151cc3188447"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/ScoringExecution.cshtml",
+      "Sha256": "5798be4b192b93dc876e164ac912b358e340d7507604b547f6b3fd2a43d67ccc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/Strategies.cshtml",
+      "Sha256": "de48b10a34fab8d4f98fa148449b738be85ab4b3d36102a446602a0f144195fb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/StrategySignal.cshtml",
+      "Sha256": "07acdf34ceb7ae6fa2bca0942e77bf2fa442b06721b76600d972181a2520bfc1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/Swing.cshtml",
+      "Sha256": "c84b3dac7e49c59167628c115eafc4d90b670b75e25a93926d3166986732ddf0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/StockAnalysis/Validation.cshtml",
+      "Sha256": "78db22764f3f7a12db6f0fa4ca2f96b42fbede069633fa86882324cbba1ef31a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/WorkLogs/_Calendar.cshtml",
+      "Sha256": "08d3c46811fefb38907958c8cd9276c656f791891592b37ff1610befcb4dce6d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/WorkLogs/Delete.cshtml",
+      "Sha256": "c9f7b4d454dc06f4d12c41e7d5845e60ca1ce5d00030cc26a1c6cb436266592a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/WorkLogs/Details.cshtml",
+      "Sha256": "a936c7b6251f02cb55391dac5fb36d5d05787bb7f9c00873ec96ce709c8c822e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/WorkLogs/Edit.cshtml",
+      "Sha256": "c6c215748c4d19744b80ce3047aed6b33f64abc28578c5e1804a03b9202d1f01"
+    },
+    {
+      "Path": "src/WorkJournal.Web/Views/WorkLogs/Index.cshtml",
+      "Sha256": "409afb200f8b412f60d30f7abff10ae1ed9c34030f41080820e7f34295787031"
+    },
+    {
+      "Path": "src/WorkJournal.Web/WorkJournal.Web.csproj",
+      "Sha256": "054d0f9b1aac5bd166e3328a6741630bfd68a35bd8d7f0b4adf74555430c14e9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/WorkJournal.Web.csproj.user",
+      "Sha256": "6ffe436fc0f98c858fa2952a365a89e2af50fd9ad5597ec106a502d34daacbb9"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/dashboard.css",
+      "Sha256": "ca5a54f663dc95e7d53cbfbe01d7be2337b20533357c042fbf4bea58e1b4e0cd"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/international-indices.css",
+      "Sha256": "647cb47c02fd08fb5baa863b0cd6798fb5b770fdb2a83e48bb67ff91620f9709"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/investment-insights.css",
+      "Sha256": "259aa7e4e961872b291de9bef8ad8b8180d2cf914238d6f761549111fab5071a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/market-radar.css",
+      "Sha256": "414879f035bf87e18a9e62ed630c631fb7b1513976524693e89f1f6897554b97"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/site.css",
+      "Sha256": "d911fc8be5834f456f5d2618939bd0d698fdb988fd31e5e10ac0831a7a6eaa56"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/stock-research.css",
+      "Sha256": "20032d7083aa2c57256986e7895402b05ea4dad6bbd04c9fc2eba1744dafe6d6"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/css/strategy-center.css",
+      "Sha256": "b97a72628f48e51a07f4a521a6b7639cf2051c438e0c8afbf8f7f9d67af49da4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/favicon.ico",
+      "Sha256": "26dc5ff4bfb9213291735808465e156d4a4691135f3815e3613761243e1f69c3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/component-research.js",
+      "Sha256": "428e9981421ef980c26090d9214d528d0ed8d5ca68b21fa31fd7fed4cfb8e19d"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/home-dashboard.js",
+      "Sha256": "286e9d8a803203787d9b02838155907a886f3500aca25323d3625188cd40beaf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/international-indices.js",
+      "Sha256": "c282d308217d96c3e2ea95820bd5a94a856fbe18ee021255e388dc85f4b81ff8"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/market-pulse.js",
+      "Sha256": "ac520f12e9001f25a542f578a439515e3597067cf2836fb57832a1e26a8a78dc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/market-radar.js",
+      "Sha256": "6626e2cbfca839a62c889f1653341c151ebac9174cc2095386223bd0f956852e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/model-research-workspace.js",
+      "Sha256": "f510241f9610ab026c67ad36f6a6833d33c804e690f740fe594a70e1013f3868"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/model-research.js",
+      "Sha256": "2a4a61a55585a32db6320973895d87fa6eedbd5452f1503508e58a466d837a08"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/paper-intraday.js",
+      "Sha256": "bffcf86ee5fed76d338f9ae064d96764b9538db89b1e99e94a4a8dd1ec32c963"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/paper-trading.js",
+      "Sha256": "d1972768ab00f6d209793976d9ff3f252f53dedc8be6cb039340df9c64d3bf66"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/portfolio-insights.js",
+      "Sha256": "55c0f48eef78d4515be08b969805ca7775b7cd1aaee75d5a7855d49d9c5dc686"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-data-operations.js",
+      "Sha256": "6cb29d6f5976923a0737247b4a0026596557dbfb7b6f288dca12dcd3f2714645"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-etl.js",
+      "Sha256": "55054d6e08bf0281d49a8365b3cf24b90a267a926d81e7abd176e344b79c16ce"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-operations.js",
+      "Sha256": "3309f8e0d54f6e3177ddd095e038711fdd38bd2c1db36df273bcc1c16348e046"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-phase4i.js",
+      "Sha256": "3f766ee4581fa0e593554e489ef63f2867d7d28a8e01233304d784a80a656741"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-phase4j.js",
+      "Sha256": "4d7e82e69ed016e0ddb0c41c02cdeef397af31a1b47826d7c7a9b4dbdaf9fd6a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-pilot-readiness.js",
+      "Sha256": "0d5a75fffc34387ed593a59200d056678cd00455975096c688710bd8ba394345"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-pilot-review.js",
+      "Sha256": "7ed5746128c2d43303505e6f3a5af2b732cd5405e6e26285824a4ce39a2228bb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-pilot.js",
+      "Sha256": "f6c32500dfc895def576a2329d84616333510f123c2dbe5e4bbd00fb3234a286"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-readiness.js",
+      "Sha256": "489d6f95664a1d0f6eae786ac01e581eddf24106b52698dfe7c23a549f24dd08"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/research-validation.js",
+      "Sha256": "03cd3f4b5f0b70de5b346b2115f3ad522d5762347dee8b5cb17778a62ae7c0e3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/scoring-execution.js",
+      "Sha256": "919d339ffa6977892d2986cb62107e3128ad6b93b85fb6264fd74db91ffaf7f4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/site.js",
+      "Sha256": "cbf36077c5b6d54a6e094844a866d428312a16735f4e301f6f6e068492465323"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/stock-research.js",
+      "Sha256": "ed692dfea910dbeb9d22902e23b8b062787ef6ade96f015af42e933a2f01b5f0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/strategy-center.js",
+      "Sha256": "ae2c043edfe9f16d2ec5ab3542f655378a53f0e791e58d7ea00152d0070e4037"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/swing.js",
+      "Sha256": "cbf37ed80502c1a348236aa91f79603f605629473e297b7030ae5985486fefcc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/unified-scoring.js",
+      "Sha256": "fedd1e87e96143acb5e1f4d01d73081e4d078dbb417a6f6d446efef66d7723c4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/js/worklog-validation.js",
+      "Sha256": "40add8f85552b4618126d17dc9a83504ba67f85ed38f5323d15c84cde8a7d6d3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css",
+      "Sha256": "debef2607bc18da92921bd9559ec954a397ba5439d295e4face3e76f98dab9f3"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.css.map",
+      "Sha256": "e82557f5592b8c30a50c5adec02f520eb5b2770ac21d4c43512da28b6432a890"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css",
+      "Sha256": "8d09c629f0198c538a1f46908e742b247d2b1398e95669c4a820ab3d65c92ffc"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
+      "Sha256": "2c4e067c0b90ed9f478e68d2ad9516360a8d1fb2c41e91791610704c5ead43c6"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
+      "Sha256": "76a8a1d40131b5b25964ea91c691cb86f272c528e99b497201c7ce0bf8412d99"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
+      "Sha256": "5a281406448b5054bc580f3ebd699c9e50b83b8cade28acf6abacbc866fbbf72"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
+      "Sha256": "0cf051030566300dbe5c37316e51741de3f1070c99d69b6ab451454c88740fd1"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
+      "Sha256": "072a262c539b907521228aa90c849bd4d55b1b758bed97ff4abc1c193a801525"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css",
+      "Sha256": "aab39007c15ae7165880653e69a970e48d561049f8633ac31bba21aea46c412e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.css.map",
+      "Sha256": "3659e933792ac5af02fd374a01277b8844a1f170baaf773ffb934d41fb9801c5"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css",
+      "Sha256": "0b56cde507cfa4d5d219f71df2e2d0a9b14bd6f589583818b874fb026f0f47f7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+      "Sha256": "9a5528aa0d28cf40ceb4ae4e43240c1045268431efe17b12296b8fb5d4e1dd3c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
+      "Sha256": "7fc078a56fb233e9a0cdf681cbd0efab514c121ef958818afc293b6f5e920492"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
+      "Sha256": "256e47ab77a717f9d83703852425a338ad263adbf2812242d17f9df75dd8a831"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
+      "Sha256": "34dd5626c71e17acb8a2b1912d99b83d4d2a1b8e8bffab35942c7af43d4a06b4"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+      "Sha256": "d873886052b7391655326c3f17b2eebf5aab87931f6c0448b08b20a66f5bc798"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css",
+      "Sha256": "390f9de7afef4c3a68368f96899fa0ef6a08c3afb1599c7ea288d97ac89a23ff"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.css.map",
+      "Sha256": "a4aa7f42cfd0bafb2c3958f28ab62c018100c2cf089582c53cb4c0533e70b528"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css",
+      "Sha256": "ed4cbc75169db612c3c73279698890dcdadc514094798686cae1cadda536bced"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
+      "Sha256": "b256a515ee8346b0a4665bde297959bd569c62671214c2ad3bc5aa334303a643"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
+      "Sha256": "2ea67a2d49c828015ef5f5f0988e2f9815625a13db312b459ea4c07602c8e2da"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
+      "Sha256": "57f19f3dab4236b8eb3914cc978971189453acb366e32d60457e6fef0e1a8239"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
+      "Sha256": "1bc8db7e861d1eb6a6ed461dd1a4e081f30a5714b980129d1d54589f21bc822a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
+      "Sha256": "01408fd72e854143894e8edc466f2ba285833de5cd23e32783ede9583466ef51"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css",
+      "Sha256": "4a50207b956a4ab943640ee993118b554a34e96a23261cfe58b9aa1807a7849b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.css.map",
+      "Sha256": "b19dd044ef1e97e4bb459772e7fcab369523a1709cad56daa32a19faaa55996f"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "Sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "Sha256": "48144faf6aa0fb3cd2ce748d9730238f888f4ab715f05dabd1c9af2c5671988a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css",
+      "Sha256": "39911412c957c60512a4b23a0ea1903ed5f3a0f9f7bb7446c55a99bb2e5f7463"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.css.map",
+      "Sha256": "94981b81de4db955fccc985c498919140d4a0b3599682c43a78af9e4e0e0278a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css",
+      "Sha256": "b9048c83571ab73da54395b6b307219f9eb9c5447f4f8edb17a069eb0f19465a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
+      "Sha256": "7281121125b079c850e85bf8ebc0a731e36c467d9ab85f70c6a77588b883815b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js",
+      "Sha256": "69566344cf5722be51acbc90fdb26c24eb01cc1c153f738b16b2fa87ccd3b510"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.js.map",
+      "Sha256": "869fb5690e065dd94e705c68cb8abd5a95a7e3740afb24d9c10d1163294df668"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js",
+      "Sha256": "e4fd49181388c48ec5040bd3fe66f57c29c8e67fcd8502b3354b96ec7ab47cc7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
+      "Sha256": "c61123e58cc0a4b65d737ba070c485911b3dbec6d7b802bdf6628395abd9c08b"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js",
+      "Sha256": "3c36e18ebe2539579edf7e440f3e02bcc46c2ad9efbc55b219b732af355d0aab"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.js.map",
+      "Sha256": "99ff5be31d2a82ba30febceed68845e4d203e3d411b6770f987f17c34a7d1f77"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js",
+      "Sha256": "f9280841ae00ff8c36baa9e829833dd9fc893c70d67b63c552f601a88fdfbc81"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
+      "Sha256": "459f672fa6b544adfe9301b2efbd22c447bc4a94c87340e66143ce23ec26eb03"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js",
+      "Sha256": "1b6e856e8a636bcdde4588e63a1061ced96edbb468127b25243629634d402079"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.js.map",
+      "Sha256": "de4fec95e11a40f82fd65cc2420547b81ae5264147413d060a92a67142ff5b8c"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js",
+      "Sha256": "7b0f14895d69247fd88e93840489cfd47c55bd3fd27eb0a6c12a14cc5f492207"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/dist/js/bootstrap.min.js.map",
+      "Sha256": "52b03d8d959ca53d69c1f34c13e6242080c9accbbe0237c829349f777383c0cb"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/bootstrap/LICENSE",
+      "Sha256": "5b30317c9c35bb6f05101c501de866cc6852ab9b655dcf5941733f6644c3ebd0"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.js",
+      "Sha256": "78a85aca2f0b110c29e0d2b137e09f0a1fb7a8e554b499f740d6744dc8962cfe"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.min.js",
+      "Sha256": "fc9a93dd241f6b045cbff0481cf4e1901becd0e12fb45166a8f17f95823f0b1a"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.min.map",
+      "Sha256": "cf74d51c62d299189989130ebb423b30453532fdc8988d8e2b71b1b9165a80b8"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.slim.js",
+      "Sha256": "520bef37cbc19203b496e3d2525dacf13225392611a061405f88e50889bd01d7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.slim.min.js",
+      "Sha256": "9261efb3407e3a9096e4654750d8eff6b3a663422f48845c7fbcc65034c340cf"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/dist/jquery.slim.min.map",
+      "Sha256": "f45626720b71f2a668d4e3cf88fb7f049feccf4108f1244d518b052d90c412de"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery/LICENSE.txt",
+      "Sha256": "911d138518f2d3bfa1ab8a74f277dd92337ea48f781a3dab2b99721346ee2135"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation/dist/additional-methods.js",
+      "Sha256": "46d2b9ff1697dc7d4640dc39817ee54c41ad0d772a943f23feb82cd1b10f03a7"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation/dist/additional-methods.min.js",
+      "Sha256": "32d100f35f5996ce9db4bb794b906910c3a189f3f2cfb81fcdf82d36d63be651"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation/dist/jquery.validate.js",
+      "Sha256": "9112fcdb7ef6babe58ad54e3156a7d9ae6a8f72794f00a0b889c526f97a49878"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation/dist/jquery.validate.min.js",
+      "Sha256": "ba66d3685c4fdf516fe8ed62b692d2ff7fafe5f3805832ce533966bce19a295e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation/LICENSE.md",
+      "Sha256": "f398878cab338b869638bdac1aeae76bf3ac11b2b89da6e0b68bc1a645733440"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.js",
+      "Sha256": "c0941a2745f29c11367eae827b15d78712aeedfb2d56641ced5d8c1cd4e8f964"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation-unobtrusive/dist/jquery.validate.unobtrusive.min.js",
+      "Sha256": "6096bb5bc12241d429924f778861238e72d25164694496d27f37d4461d64c73e"
+    },
+    {
+      "Path": "src/WorkJournal.Web/wwwroot/lib/jquery-validation-unobtrusive/LICENSE.txt",
+      "Sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310"
+    },
+    {
+      "Path": "tests/ApiContractChecks/ApiContractChecks.csproj",
+      "Sha256": "09b4778a184eb530543bf7d8e21836d184d93820918c4941a5a05aee1271310a"
+    },
+    {
+      "Path": "tests/ApiContractChecks/ContractCompatibility.cs",
+      "Sha256": "c1fc41176aabac057fa6172e7b94f2cafe4abc76636ea2e168ceb16e3de01db2"
+    },
+    {
+      "Path": "tests/ApiContractChecks/EtlChecks.cs",
+      "Sha256": "bb4739d9d4bfbe6521741eaa80aa075260a35f7fe88e81d91c7639b71c26b1f3"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4GChecks.cs",
+      "Sha256": "66494e5faa1d7773b023b74fc37efea955f6d9991f38173c5e77979fa29e53d8"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4IChecks.cs",
+      "Sha256": "a3b979f9cb2809c1c0c73a9a9ecb25c81ad0a50f994509838451a4d6eedb1734"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4JChecks.cs",
+      "Sha256": "3a90a2c8003677ad5f9990fea38022f4e83427ebd3e8e40b5514853154549318"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4MChecks.cs",
+      "Sha256": "f916b4f073414adced69f7f9db164b78bb3f108c519b6fb1b09f85210754e01e"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4NChecks.cs",
+      "Sha256": "a2bcc098b4d3567384dcf2c34cbbfc5dd7413fe12a594a5e3edd5186d91b0e50"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4OChecks.cs",
+      "Sha256": "36b917a1d0879733782e7b6b9e060a14ca042489b83554a520c22cfb2d145728"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4PChecks.cs",
+      "Sha256": "9c3b765ec4135b0c212bf4a82c765006c7fbb661dc33e09a0c3807d43380b43a"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4QChecks.cs",
+      "Sha256": "0c512d44427745bd22272dde5992a94c237f3a3e76cbe835510b3fa260d2a520"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4RChecks.cs",
+      "Sha256": "4d9e35a8d50e1c71331fc5e0bfcf3006b20a1f63f1f9ad4e81a5a02beb8967a4"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4SChecks.cs",
+      "Sha256": "ec8f081e368cba0f65b6bb66c58da53d66ffcfad8f80f8dda56228182627afb2"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4TChecks.cs",
+      "Sha256": "f967532f25846d8f9e6c1381e5a1e8cd2b996678534f8d290edc6187f74ccbf0"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4UChecks.cs",
+      "Sha256": "7973d42705395fd131d304dfb4c1ad5597f10e485f4c430e9ba3b68474eb9314"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4VChecks.cs",
+      "Sha256": "550164d0fbe64f853c9106ee6824f70e3463443a9a3500eed6c11587a596fe12"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4W1Checks.cs",
+      "Sha256": "906e9eb7299c6ddd0d2bc80674e490c1f4d93252d72473f837f1dc2d14fadeb7"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Phase4WChecks.cs",
+      "Sha256": "58a544981a7d3f13df695c361ba688978bf3b4e17ca8dd29c02781e70513ef63"
+    },
+    {
+      "Path": "tests/ApiContractChecks/Program.cs",
+      "Sha256": "e6e2397166690059908c2e21bdf6cace7434e4a3783486b912edf5dc5551b031"
+    },
+    {
+      "Path": "tests/ApiContractChecks/SchedulerChecks.cs",
+      "Sha256": "c6df8d57006a6fff59262aad9b20520a29122b561adb5ee81ecdd48c5e0f3929"
+    },
+    {
+      "Path": "tests/ApiContractChecks/SecurityChecks.cs",
+      "Sha256": "f4f421133fbcc1514309dd25e5623d59cb1a930f3d64ed5c44a6a0bb585036df"
+    },
+    {
+      "Path": "tests/ApiContractChecks/SqlIsolation.cs",
+      "Sha256": "fd6966ddca02d662461ab96157a99b68cdb85f9d1aad3d9e1ad4514740c7aacc"
+    },
+    {
+      "Path": "tests/ApiContractChecks/ValidationChecks.cs",
+      "Sha256": "08601744e09f30d4b0f0bc99f99c31fa2a0d48aa949b14787488d45b4d59cd41"
+    },
+    {
+      "Path": "tests/auth_calendar_browser_test.py",
+      "Sha256": "9f5ace7fe971fd739c717bc042ac624a1a2f5fd2920e05a4710700306199c2b4"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/AuthCalendarChecks.csproj",
+      "Sha256": "b5dd1eece395f297f8291997f8aea687c433417c477b9856eb77a417ce602274"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/Checks.cs",
+      "Sha256": "a8a2efef69f80d74ba7746999c97963b38a4900e1738c5b37b5617cbb4f5c1bb"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/FakeGoogle.cs",
+      "Sha256": "a96443c3dcda665c845e90fffa9043f75cd531249511e38231ea5f9c5b9e5805"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/FixtureBridge.cs",
+      "Sha256": "2ac3719c2822ad8f9bdb1464626eff851250043e24670c427bc3052cd5382e29"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/FixtureFactory.cs",
+      "Sha256": "46d41a949c860d9041270dc514d966554a93044ac4bf2fc9c2ce875b899fb35b"
+    },
+    {
+      "Path": "tests/AuthCalendarChecks/SyncChecks.cs",
+      "Sha256": "f297e06d259ccd7681b7a77351db0de365d5ae856e6478548f4c918fdcceed12"
+    },
+    {
+      "Path": "tests/browser_test.py",
+      "Sha256": "ac29f109e82bf5d6b254a47c723bfc482594f40b5650e71c40e55f005108794b"
+    },
+    {
+      "Path": "tests/calendar_test.py",
+      "Sha256": "84f2f3171fde6d8f88d643c5580ea824390e34a81865e6d6adb796747542ec39"
+    },
+    {
+      "Path": "tests/etf_test.py",
+      "Sha256": "a1ba63fa613f3f9237b0baabbab9f73d267a70c381351daba42dd699c817b8ce"
+    },
+    {
+      "Path": "tests/FinMindChecks/EtfChecks.cs",
+      "Sha256": "32f4f0459ebc5874fec0d8ac5051608ca906cda545c8fb25aa2015c6f2419d43"
+    },
+    {
+      "Path": "tests/FinMindChecks/FinMindChecks.csproj",
+      "Sha256": "1081a2f485aa790cf6b74157b27ac89eefefef56e2c9c1c0a075648f12bccf96"
+    },
+    {
+      "Path": "tests/FinMindChecks/LegacySwing75Checks/LegacySwing75Checks.csproj",
+      "Sha256": "b5659aa83667f1c0668ad917d1ec67ce0928e50d5ad50567911c5dc7f304aadd"
+    },
+    {
+      "Path": "tests/FinMindChecks/LegacySwing75Checks/Program.cs",
+      "Sha256": "df349d6ce337cf59d29e3d3a40cc5b116592291105ae80631ef1847754a0a380"
+    },
+    {
+      "Path": "tests/FinMindChecks/Program.cs",
+      "Sha256": "4efdf1e133d0a5b4ebfbff3eb3c2989e6d6283f7dc86f4607185202b5cd83e66"
+    },
+    {
+      "Path": "tests/FinMindChecks/SwingChecks.cs",
+      "Sha256": "0837c8222f0bee167c2ee0a5cde88c42f1aee4ded4461fe659c7bc9fbefbb86c"
+    },
+    {
+      "Path": "tests/home_dashboard_browser_test.py",
+      "Sha256": "decf60067aaa45204d2f1a342fb55f247641143347da5bb2dc5bada70cdfcb51"
+    },
+    {
+      "Path": "tests/HomeDashboardChecks/Checks.cs",
+      "Sha256": "341d899dcbd68cc34994d2628296bdaabfc9d0e4261953452f3cd32950ff8715"
+    },
+    {
+      "Path": "tests/HomeDashboardChecks/HomeDashboardChecks.csproj",
+      "Sha256": "7c5ec9a882479b4bb1d6a9ccf3109e8e2da394bd03066550de8c86c2a62627f5"
+    },
+    {
+      "Path": "tests/HomeDashboardChecks/InternationalIndicesChecks.cs",
+      "Sha256": "813166ec62edec0933f72eb0fca0e24a9c63771d8f64dd9e6847b49a033e5dad"
+    },
+    {
+      "Path": "tests/international_indices_browser_test.py",
+      "Sha256": "abadf0e209b8295b81ec63b2e14cd322225e39a8722450b91740b882a455688a"
+    },
+    {
+      "Path": "tests/investment_insights_browser_test.py",
+      "Sha256": "69024ce8cad257091f8a8cee0b42096090ff7d8336ac9c36c0e79c9a4e924e6b"
+    },
+    {
+      "Path": "tests/InvestmentInsightsChecks/InvestmentInsightsChecks.csproj",
+      "Sha256": "24ab83c008087b598c6b289eba679ce2ec6bc190de7992565965bc110615a21b"
+    },
+    {
+      "Path": "tests/InvestmentInsightsChecks/Program.cs",
+      "Sha256": "25f9b99d54efe72129fccb6c3252db6782c516939cb573846835ca123565159b"
+    },
+    {
+      "Path": "tests/market_radar_browser_test.py",
+      "Sha256": "2de11d3e64c612c10fcf99929237df33b130b34a3a7bf504f1bdadb767f222d6"
+    },
+    {
+      "Path": "tests/MarketDataChecks/MarketDataChecks.csproj",
+      "Sha256": "b0ed8ff4949adef76fa80f87573352af29e6a827b261a1f19abfd3d8a0cad016"
+    },
+    {
+      "Path": "tests/MarketDataChecks/Program.cs",
+      "Sha256": "2460be8ead433e9d5e89bcb8e89070a456700e539ce20fb8d4fe8d3825e0ca6e"
+    },
+    {
+      "Path": "tests/MarketRadarChecks/FixtureRadar.cs",
+      "Sha256": "444044f7b0864cf293c60ec4e01060aeaa3ca4c412ebd7994f920121526fbad1"
+    },
+    {
+      "Path": "tests/MarketRadarChecks/MarketRadarChecks.csproj",
+      "Sha256": "1e790c3f87d48adedb457019d450682c33921a3dd19758e6f9982c06052d6ede"
+    },
+    {
+      "Path": "tests/MarketRadarChecks/Program.cs",
+      "Sha256": "2be476ef1114cccce2582720a3af9e535a8f211f97feba8cf7ff3227749e98b5"
+    },
+    {
+      "Path": "tests/MarketRadarTrackingChecks/MarketRadarTrackingChecks.csproj",
+      "Sha256": "57c97d6931991319dbf0cf442a85771dece0c9c3e592e317fdcec9d5169d09fd"
+    },
+    {
+      "Path": "tests/MarketRadarTrackingChecks/PortfolioEnrollmentChecks.cs",
+      "Sha256": "383a7fd29962c3acf763d5db8db075e9e29736fe8024d4bfbe019f72198f143e"
+    },
+    {
+      "Path": "tests/MarketRadarTrackingChecks/Program.cs",
+      "Sha256": "38b24953d427baf7cf0c4a4b09fa0abc919ec5d373d41cfabd84ef0ae0b8efe4"
+    },
+    {
+      "Path": "tests/MarketRadarTrackingChecks/StockResearchChecks.cs",
+      "Sha256": "1048b04404c02b101286f9ba658624d79aaad8a2873c8fde6bbe5a2def1ddeda"
+    },
+    {
+      "Path": "tests/paper_intraday_browser_test.py",
+      "Sha256": "2952e945c40590f15c7921e70e504dc68fbc8f0f811dc20e59530831d2a7a43c"
+    },
+    {
+      "Path": "tests/paper_trading_browser_test.py",
+      "Sha256": "45a8ed0fddc99fe90c5560ad76110b19657a31cf043824e3b41edefa898aeebf"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/DomainChecks.cs",
+      "Sha256": "82a740e7afec9d6e9965d1b05c082fc8a7892bdb979810f919cbc0370c26c0b1"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/FixtureMarket.cs",
+      "Sha256": "0ed670d70f9521576762f86ffd53ab70f6c3b575828ddc14511fa38bc5126403"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/IntradayChecks.cs",
+      "Sha256": "916679f2dc36075505c85ab082899757346656043ee08499656864aadcc6a613"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/PaperTradingChecks.csproj",
+      "Sha256": "da5730ca88fdceb51303de3fe078725949b6e806ab0011a54093ca59cbd0998d"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/Program.cs",
+      "Sha256": "839a97a6a67b96de26659bcd72b0b13134aa988035050bcc1a947de3bf140a36"
+    },
+    {
+      "Path": "tests/PaperTradingChecks/TestDatabase.cs",
+      "Sha256": "c441e651184a6588cc8e9722299c7dd545b370d7205180dcc4bbc13fe4324b45"
+    },
+    {
+      "Path": "tests/performance_enrollment_browser_test.py",
+      "Sha256": "9d543059fd63be4fc40a1872e8ad1d7d2b196364a611ab33fb86dd3c80a2279a"
+    },
+    {
+      "Path": "tests/phase4m_browser_test.py",
+      "Sha256": "4310b1b077d346663024ed4dcbc9adcc078249e5925e847396944737d7eecc8d"
+    },
+    {
+      "Path": "tests/phase4n_browser_test.py",
+      "Sha256": "77051f2d00840a2521b7e4b084b15da6880204482a065c0027696e58012369f9"
+    },
+    {
+      "Path": "tests/phase4o_browser_test.py",
+      "Sha256": "5ad10a66a815d263e1245b4657b7c286fa485f7c415255a3af76b951b62679ff"
+    },
+    {
+      "Path": "tests/phase4t_browser_test.py",
+      "Sha256": "6994c2ca0946c2ac819d105fcad4cf2351e5f9d1db6cf4769b0aad346c8dbbdb"
+    },
+    {
+      "Path": "tests/phase4u_browser_test.py",
+      "Sha256": "a14fafda42761e1821313c14221afd55ea796f100783ce717ffcea58af82b9e3"
+    },
+    {
+      "Path": "tests/Phase4UChecks/Phase4UChecks.csproj",
+      "Sha256": "2b5ae5771737ef3094f5d7ac1fa9691d7fb1b5f59d9b2e9ae6a5539864ad9ffe"
+    },
+    {
+      "Path": "tests/Phase4UChecks/Program.cs",
+      "Sha256": "f34af374d0b98abbdafa254772d597fd47275995204e5e9bb6a9f93bf11a0cb7"
+    },
+    {
+      "Path": "tests/Phase4UChecks/RightsChecks.cs",
+      "Sha256": "690c906a471b7cbf2ea09635348262f204b960728d7c4cae141607bfee7e84bc"
+    },
+    {
+      "Path": "tests/phase4v_browser_test.py",
+      "Sha256": "b8c56a0fb38f627b7f07372723f0342f407356322e064509ff3a5ca2a949be2f"
+    },
+    {
+      "Path": "tests/phase4v_legacy_browser_test.py",
+      "Sha256": "2b4eac49c102ee4b4fd3e502f3d128ac052c5ed3a0e974802d2fe6f0943d587d"
+    },
+    {
+      "Path": "tests/Phase4VChecks/Phase4VChecks.csproj",
+      "Sha256": "55431655d3df6b83ffe0abc27d65af787bbca5f6a6bd0ff83ad0c65e94bf6f10"
+    },
+    {
+      "Path": "tests/Phase4VChecks/Program.cs",
+      "Sha256": "23aca9ea63e959a4d9924e4b26cd23810e584f22781600e869fc7cf3fc998358"
+    },
+    {
+      "Path": "tests/phase4w1_browser_test.py",
+      "Sha256": "6259842027978b42871e23ee81fb2acd474203174627d2a18264ad042d76e2d4"
+    },
+    {
+      "Path": "tests/Phase4W1Checks/Phase4W1Checks.csproj",
+      "Sha256": "55431655d3df6b83ffe0abc27d65af787bbca5f6a6bd0ff83ad0c65e94bf6f10"
+    },
+    {
+      "Path": "tests/Phase4W1Checks/Program.cs",
+      "Sha256": "20552623fc8396e1c2f3c61d4fa9766ce5131b0f4c5422682de6ee47b696e813"
+    },
+    {
+      "Path": "tests/phase4w_browser_test.py",
+      "Sha256": "ea45299aeb1a0e58787668a0b47d72fbc8e5b6ee770574d29eca1f18ae4d63c7"
+    },
+    {
+      "Path": "tests/Phase4WChecks/Phase4WChecks.csproj",
+      "Sha256": "a57183a31d70f56bbe1c70e1b45e07483ac6497cfd31195c117891ed6bfeee99"
+    },
+    {
+      "Path": "tests/Phase4WChecks/Program.cs",
+      "Sha256": "3d260a79d32d5f8d5759309005c902a512a498bd0925ebba255fcf77e55634f2"
+    },
+    {
+      "Path": "tests/Phase4WChecks/Scenario.cs",
+      "Sha256": "6368f8e6413519fbefd6d8c4bfd7f597641956e8494c3a4e50d3dfe4cb2f13a2"
+    },
+    {
+      "Path": "tests/radar_follow_browser_test.py",
+      "Sha256": "1d055dc0a4d22ddb309defbdb9d627e29fc78d16edac5ff7a6ecbb2525080f43"
+    },
+    {
+      "Path": "tests/radar_jobs_browser_test.py",
+      "Sha256": "c4bb1686a15a9df21479ac956caf3fa0d226c21e5836a6c394418f0a377da813"
+    },
+    {
+      "Path": "tests/radar_tracking_browser_test.py",
+      "Sha256": "0fb27fd2db39f466cb199eaa4639c4e41a98cb5d759c53fa81a36cdf9e0f776c"
+    },
+    {
+      "Path": "tests/research_validation_browser_test.py",
+      "Sha256": "800824c701f77e5da0109a1efbf24f13c103f08a7172bc831af26ae0628cfc4c"
+    },
+    {
+      "Path": "tests/smoke_test.py",
+      "Sha256": "2903eb2ff504912aed4305b3c51a217bbe84afa1e0d545fa9727c7edd6d18244"
+    },
+    {
+      "Path": "tests/stock_research_browser_test.py",
+      "Sha256": "636c5cdc5a86d844594ad8adf223e71a9e9d29597e75c55952182b9806c44002"
+    },
+    {
+      "Path": "tests/strategy_center_browser_test.py",
+      "Sha256": "bb0a21ebdb351048e0ee1926785c413cceeb64d9635360e3ab8fe6d919794aa7"
+    },
+    {
+      "Path": "tests/StrategyCenterChecks/Program.cs",
+      "Sha256": "f3e638203acfcb1c0c067556a0b90b5c5cb7a04e5c00763e938ec2412382b58c"
+    },
+    {
+      "Path": "tests/StrategyCenterChecks/StrategyCenterChecks.csproj",
+      "Sha256": "3c27f4b273089e4e249969af43ef36597e4d70fe0f25ccacf18ae00b368eadb8"
+    },
+    {
+      "Path": "tests/swing_browser_test.py",
+      "Sha256": "5df6e36c44f66c02391a90f102bbbcd1e121ad05e807bd68a54bcb834cec5a0c"
+    },
+    {
+      "Path": "tests/swing_entry_browser_test.py",
+      "Sha256": "406b250908435db7a9d3a86753647e06117771ac4eab2f5ed9a589be51e2b1f7"
+    },
+    {
+      "Path": "tests/V2EvidenceChecks/Program.cs",
+      "Sha256": "bc33c872605f4e9d9fa8370beab00bf29f3007603aac5df5360eb29a2ae47e93"
+    },
+    {
+      "Path": "tests/V2EvidenceChecks/V2EvidenceChecks.csproj",
+      "Sha256": "c8397e758dc91ff372382600d031cadb2137224e25717d851742da67a05a0785"
+    },
+    {
+      "Path": "tests/V2FoundationChecks/Program.cs",
+      "Sha256": "c5521476c314fef7d789847d62430fa9bf115357bb23ac4d24c1c2d20b26239c"
+    },
+    {
+      "Path": "tests/V2FoundationChecks/V2FoundationChecks.csproj",
+      "Sha256": "c8397e758dc91ff372382600d031cadb2137224e25717d851742da67a05a0785"
+    },
+    {
+      "Path": "tests/V3AuthorityChecks/Program.cs",
+      "Sha256": "8c4f76d3472408a39464fa8460d48a001728413f1187e6a39fe88b3ae9084100"
+    },
+    {
+      "Path": "tests/V3AuthorityChecks/V3AuthorityChecks.csproj",
+      "Sha256": "035ba8a2a60abea7a81ad253ecdf9ece91e903e8c8b588588b837896b361e0b5"
+    },
+    {
+      "Path": "tests/V3AuthorityResolutionChecks/ApprovedFixture.cs",
+      "Sha256": "4173092060a753766e642165a3de0d7573a916ba7221a76313547f17aa1ddd3a"
+    },
+    {
+      "Path": "tests/V3AuthorityResolutionChecks/Phase4ISampleChecks.cs",
+      "Sha256": "63a73fa8944c230b9a0adafbab1adb3c26883c13f2c4764337444fe3acdbe5e5"
+    },
+    {
+      "Path": "tests/V3AuthorityResolutionChecks/Program.cs",
+      "Sha256": "e61f068b60a6b9cda1ba45c27f6996f82db637948acafb8f0a09a5c6b6720cff"
+    },
+    {
+      "Path": "tests/V3AuthorityResolutionChecks/V3AuthorityResolutionChecks.csproj",
+      "Sha256": "af897e8fbe4e52206b3b457921f5594412cd6e274c31ef6bf05c524ec2675b43"
+    },
+    {
+      "Path": "tests/V3ClosureChecks/Program.cs",
+      "Sha256": "04115c4ef483e8851a6df51e061dfb86f1f904b950791401584fe29a470947e2"
+    },
+    {
+      "Path": "tests/V3ClosureChecks/V3ClosureChecks.csproj",
+      "Sha256": "af897e8fbe4e52206b3b457921f5594412cd6e274c31ef6bf05c524ec2675b43"
+    },
+    {
+      "Path": "tests/V3ComponentDatasetChecks/Program.cs",
+      "Sha256": "5f8f9932cf2d0bce2488088ca7424f7f20ffb25060d6149fdf864c773b77cfd0"
+    },
+    {
+      "Path": "tests/V3ComponentDatasetChecks/V3ComponentDatasetChecks.csproj",
+      "Sha256": "af897e8fbe4e52206b3b457921f5594412cd6e274c31ef6bf05c524ec2675b43"
+    },
+    {
+      "Path": "tests/V3ModelChecks/Program.cs",
+      "Sha256": "38904b68bcae1857e6afbf9683cc02999809d1e84bf34f8aab0a814a5a41a9bc"
+    },
+    {
+      "Path": "tests/V3ModelChecks/V3ModelChecks.csproj",
+      "Sha256": "035ba8a2a60abea7a81ad253ecdf9ece91e903e8c8b588588b837896b361e0b5"
+    },
+    {
+      "Path": "tests/V3PitDatasetChecks/Program.cs",
+      "Sha256": "9972681cb3a59c14e52fc0e645ebc5fb4afc2e3afeadcb23781273758618ad57"
+    },
+    {
+      "Path": "tests/V3PitDatasetChecks/V3PitDatasetChecks.csproj",
+      "Sha256": "035ba8a2a60abea7a81ad253ecdf9ece91e903e8c8b588588b837896b361e0b5"
+    },
+    {
+      "Path": "tests/V3RealDataChecks/Fixture.cs",
+      "Sha256": "18e692636361566fb28d9e4469b2661bc081e5506f83f477ab4f46f43f0e3381"
+    },
+    {
+      "Path": "tests/V3RealDataChecks/Program.cs",
+      "Sha256": "c3413e0f1a468f9c28cde3463381d4ab561023346f1bf270083af9efc338c23a"
+    },
+    {
+      "Path": "tests/V3RealDataChecks/V3RealDataChecks.csproj",
+      "Sha256": "8bfc3f8ed96ebe85476a1711d42a3c12d53acb56acdae03d10e121f639537674"
+    },
+    {
+      "Path": "tests/V3ResearchChecks/Program.cs",
+      "Sha256": "cc3aaa3d10d13c7905c8a31bc397f5ad8dd7953233be05cda280976d831f7f96"
+    },
+    {
+      "Path": "tests/V3ResearchChecks/V3ResearchChecks.csproj",
+      "Sha256": "035ba8a2a60abea7a81ad253ecdf9ece91e903e8c8b588588b837896b361e0b5"
+    }
+  ],
+  "Note": "Implementation receipts bind their actual source SHA. Final release commit may only update these documents; final exact-source build, CI, replay and deploy receipts are separate. No self-referential commit SHA is fabricated."
+}

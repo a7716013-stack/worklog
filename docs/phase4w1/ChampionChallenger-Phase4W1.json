@@ -1,0 +1,2084 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Comparison": [
+    {
+      "Model": "Candidate-v1",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "A9553936048AFA179FB243F0E7A6650FAB03BC2ED491D83560EDDBDAD707259D",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.21304277118230608,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0.00067847347375,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.003923620361318156,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0.00271665710201585,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0009615466164256542,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": 1.037213921327573,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": 1.6678039620170435,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": 2.825299424498468,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0.5,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 1.7485847405976815,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": 169.6183684375,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.8031046427551768,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 1144.39847625,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 1209.17805,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 891.5703613181563,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.016236411019093542,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0027372801272847655,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.216094865917555,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 2,
+      "Fills": 6,
+      "ExecutionDigest": "E343BF9C6DF7911BCDEAE2A151DBD56B3C6043305C6C8209A8609E7F2B5418E1"
+    },
+    {
+      "Model": "Candidate-v1",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "A9553936048AFA179FB243F0E7A6650FAB03BC2ED491D83560EDDBDAD707259D",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.21304277118230608,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0.00067847347375,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.003923620361318156,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0.00271665710201585,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0009615466164256542,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": 1.037213921327573,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": 1.6678039620170435,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": 2.825299424498468,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0.5,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 1.7485847405976815,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": 169.6183684375,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.8031046427551768,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 1144.39847625,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 1209.17805,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 891.5703613181563,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.016236411019093542,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0027372801272847655,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.216094865917555,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 2,
+      "Fills": 6,
+      "ExecutionDigest": "95C96A2BC16DD9F6AAFD7DCCBF266ADD52EE38D8A44323E7F084637DFEB60B9C"
+    },
+    {
+      "Model": "ResearchCandidate",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "FrozenDevelopmentCalibration-5-5-5-35-35-15",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "2F00BB2CBA5019AB60FCF7A86329300CF90B91E08EBBD36F0EA3F98490ABC6AA",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.29094161652301187,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0.014957367935641027,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.053533557539493154,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0.0611852441481178,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0023515050479930933,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": 4.98702066722923,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": 7.311789177901779,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": 26.01960995165064,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0.5238095238095238,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 2.179700264849816,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": 235.2621676060085,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 9.689802972307971,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 13809.7546575,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 13180.5843,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 11585.85064635213,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.0052986049814553885,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0.057684782224960124,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 13.271137033641805,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 11,
+      "Fills": 84,
+      "ExecutionDigest": "D6F6B3547B1162133C06C65FAC1AE2B96658082517B53AC83F4F6D1C969600E9"
+    },
+    {
+      "Model": "ResearchCandidate",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "FrozenDevelopmentCalibration-5-5-5-35-35-15",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "2F00BB2CBA5019AB60FCF7A86329300CF90B91E08EBBD36F0EA3F98490ABC6AA",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.29094161652301187,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0.014957367935641027,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.053533557539493154,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0.0611852441481178,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0023515050479930933,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": 4.98702066722923,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": 7.311789177901779,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": 26.01960995165064,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0.5238095238095238,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 2.179700264849816,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": 235.2621676060085,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 9.689802972307971,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 13809.7546575,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 13180.5843,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 11585.85064635213,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.0052986049814553885,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0.057684782224960124,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 13.271137033641805,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 11,
+      "Fills": 84,
+      "ExecutionDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+    },
+    {
+      "Model": "LegacyRadar",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "E672FF98DC02F890CFD24248F91E61029C968F1A8528BD8793B182B94613DF21",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.16109224675370898,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "E6B975484728C881E13BA01B2E747BE92BB13C44B76F0DE7E92AB9A34DE4C964"
+    },
+    {
+      "Model": "LegacyRadar",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "E672FF98DC02F890CFD24248F91E61029C968F1A8528BD8793B182B94613DF21",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.16109224675370898,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "ABD6EF2A13B813B226079F32A4E6DEB751F3865309C2AA0EC103E71A5600C560"
+    },
+    {
+      "Model": "LegacySwing",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "A44F7EDBBCDB3BA933BF7F51C3DCBA61D00C32D8204248592536B45AF8994932",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwing",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "A44F7EDBBCDB3BA933BF7F51C3DCBA61D00C32D8204248592536B45AF8994932",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "03D7F327DD3D297DC523B3F502F0618B6AC8FDD4F9FF330BAE1759280B03BDF0"
+    },
+    {
+      "Model": "LegacySwingStrategy1",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "5CD970DCA73A66E74EA4D1C9E55CE7EC94C658631C358B8B4A16371B478C7192",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy1",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "5CD970DCA73A66E74EA4D1C9E55CE7EC94C658631C358B8B4A16371B478C7192",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+    },
+    {
+      "Model": "LegacySwingStrategy2",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy2",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+    },
+    {
+      "Model": "LegacySwingStrategy3",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy3",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+    },
+    {
+      "Model": "LegacySwingStrategy4",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy4",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+    },
+    {
+      "Model": "LegacySwingStrategy5",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "04695DFC2465E1EF9FD79BE1924D29BBF8D5E4BFA4F4A2D3F0B5233BCA53F99B",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy5",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "04695DFC2465E1EF9FD79BE1924D29BBF8D5E4BFA4F4A2D3F0B5233BCA53F99B",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+    },
+    {
+      "Model": "LegacySwingStrategy6",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy6",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "D939C01935B9951B0C6226E4EB2CCE6CC34D4A9A87E1CC3A34806F2B8785A0EC",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": 0,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "SortinoRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "CalmarRatio": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "WinRate": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "ProfitFactor": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Expectancy": {
+            "Value": null,
+            "Reason": "INSUFFICIENT_SAMPLES_OR_ZERO_DENOMINATOR"
+          },
+          "Turnover": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 0,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": 0,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.368609780922528,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "COMPLETED_NO_TRADES",
+      "ClosedCycles": 0,
+      "Fills": 0,
+      "ExecutionDigest": "A8D2D535C3D770A04F262A83B1023F2C439E81618EC05F07114F22A55C9ECD36"
+    },
+    {
+      "Model": "LegacySwingStrategy7",
+      "Mode": "ScoreOnlyCommonThreshold70",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "3246A37559741845A8886AC5ACD87244DD57FE394F70D689AA2741C0F9C743F0",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "131C8ECED575783F908683F878D9AA531B9C28351F0E25CFF55B6B5C1BA6A47F"
+    },
+    {
+      "Model": "LegacySwingStrategy7",
+      "Mode": "EndToEnd",
+      "FormulaIdentity": "UnchangedLegacyCalculator-v1",
+      "UniverseDigest": "D3702ABE567B00608A65555128924FD63EFC6C7E0826A5FF5AF34C10731E7EA2",
+      "SignalDigest": "3246A37559741845A8886AC5ACD87244DD57FE394F70D689AA2741C0F9C743F0",
+      "Observations": 756,
+      "Complete": 756,
+      "Coverage": 1,
+      "CommonEligible": 756,
+      "RankIc": {
+        "Value": 0.1740452587711457,
+        "Reason": null
+      },
+      "Performance": {
+        "Metrics": {
+          "TotalReturn": {
+            "Value": -0.000544079196347661,
+            "Reason": null
+          },
+          "GrossReturn": {
+            "Value": 0.00221225297111774,
+            "Reason": null
+          },
+          "CAGR": {
+            "Value": -0.00217454129650974,
+            "Reason": null
+          },
+          "MaximumDrawdown": {
+            "Value": 0.0014272077514549005,
+            "Reason": null
+          },
+          "SharpeRatio": {
+            "Value": -0.628626929489878,
+            "Reason": null
+          },
+          "SortinoRatio": {
+            "Value": -0.7442118626035218,
+            "Reason": null
+          },
+          "CalmarRatio": {
+            "Value": -1.5236333282894556,
+            "Reason": null
+          },
+          "WinRate": {
+            "Value": 0,
+            "Reason": null
+          },
+          "ProfitFactor": {
+            "Value": 0,
+            "Reason": null
+          },
+          "Expectancy": {
+            "Value": -570.8943225,
+            "Reason": null
+          },
+          "Turnover": {
+            "Value": 0.7008554364576312,
+            "Reason": null
+          },
+          "TotalCommission": {
+            "Value": 998.916165,
+            "Reason": null
+          },
+          "TotalTax": {
+            "Value": 902.5992,
+            "Reason": null
+          },
+          "TotalSlippage": {
+            "Value": 854.8168024654013,
+            "Reason": null
+          },
+          "Beta": {
+            "Value": -0.005324758972639897,
+            "Reason": null
+          },
+          "Alpha": {
+            "Value": -0.0039594830472764,
+            "Reason": null
+          },
+          "InformationRatio": {
+            "Value": 12.127115444445595,
+            "Reason": null
+          }
+        },
+        "Observations": 63,
+        "Policy": "Daily simple returns; 252 sessions/year default; population SD; downside RMS over all sessions; annual arithmetic alpha; partial sell fills are trade observations; gross is net plus explicit cost addback on identical fills, not a separate frictionless simulation"
+      },
+      "EvidenceClass": "Synthetic",
+      "Status": "INSUFFICIENT_TRADES",
+      "ClosedCycles": 1,
+      "Fills": 4,
+      "ExecutionDigest": "2DF845D32E4D742977DA01766415D527888D790C52FBF71A494F6BB811A71E10"
+    }
+  ],
+  "Protocol": "Same saved development fold selected by date, common eligible instrument/date intersection, initial capital, costs, fill/risk policy and benchmark. Native completeness and common sample counts disclosed. Score-only uses common threshold70; end-to-end keeps Radar70/Top10 and Swing75/seven actual predicates.",
+  "SyntheticSources": "Saved Phase4W OHLCV; flow generator regenerated for the exact source digest; separate clearly synthetic revenue/events for Radar. Legacy scores are computed by unchanged calculators, not placeholders.",
+  "Limitation": "One development-fold engineering comparison, not real baseline or OOS and not sufficient statistical samples."
+}

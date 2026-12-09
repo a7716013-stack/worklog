@@ -33,7 +33,7 @@ public sealed record PortfolioResult(string PolicyDigest,string CostDigest,Trade
     decimal Commission,decimal Tax,decimal Slippage,decimal Turnover,decimal? NetReturn,decimal? GrossReturn,int OpenPositions,string Digest);
 
 // Separate research ledger: never references production orders, users or DbContext.
-public static class ResearchPortfolio
+public static partial class ResearchPortfolio
 {
     public static PortfolioResult Run(PortfolioPolicy policy,ExecutionCostPolicy costs,DateOnly[] sessions,ResearchBar[] bars,ModelSignal[] signals)
     {

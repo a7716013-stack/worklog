@@ -1,0 +1,2775 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Policy": {
+    "Version": "PortfolioRebalance-v2",
+    "Allocation": "EqualWeight",
+    "AllowOddLots": true,
+    "OrderExpirySessions": 3,
+    "SettlementSessions": 2,
+    "ReuseUnsettledProceeds": false,
+    "VolatilityLookback": 60,
+    "WeightTolerance": 0.005,
+    "CashReserve": 0.02,
+    "FillPolicy": "ConservativeDailyOpen-v1",
+    "RiskBudgets": {}
+  },
+  "Status": "INSUFFICIENT_TRADES",
+  "Daily": [
+    {
+      "Date": "2020-09-22",
+      "SettledCash": 1000000,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 0,
+      "Equity": 1000000,
+      "EquityReconciliationDifference": 0
+    },
+    {
+      "Date": "2020-09-23",
+      "SettledCash": 599292.804775,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 400983.75608998426,
+      "Equity": 1000276.5608649843,
+      "EquityReconciliationDifference": 0.0
+    },
+    {
+      "Date": "2020-09-24",
+      "SettledCash": 599292.804775,
+      "UnsettledSaleProceeds": 199755.75207,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 201044.10812046772,
+      "Equity": 1000092.6649654678,
+      "EquityReconciliationDifference": 0.0
+    },
+    {
+      "Date": "2020-09-25",
+      "SettledCash": 599292.804775,
+      "UnsettledSaleProceeds": 199755.75207,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 201794.33540362387,
+      "Equity": 1000842.8922486239,
+      "EquityReconciliationDifference": 0.0
+    },
+    {
+      "Date": "2020-09-28",
+      "SettledCash": 799048.556845,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202540.7551316423,
+      "Equity": 1001589.3119766423,
+      "EquityReconciliationDifference": 0.0
+    },
+    {
+      "Date": "2020-09-29",
+      "SettledCash": 799048.556845,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 203280.5499771992,
+      "Equity": 1002329.1068221992,
+      "EquityReconciliationDifference": 0.0
+    },
+    {
+      "Date": "2020-09-30",
+      "SettledCash": 700184.87657,
+      "UnsettledSaleProceeds": 101155.19876,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 201245.0114426903,
+      "Equity": 1002585.0867726903,
+      "EquityReconciliationDifference": -5.7e-24
+    },
+    {
+      "Date": "2020-10-01",
+      "SettledCash": 649858.86405,
+      "UnsettledSaleProceeds": 251060.51943,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 100941.84955987283,
+      "Equity": 1001861.2330398728,
+      "EquityReconciliationDifference": -1.06e-23
+    },
+    {
+      "Date": "2020-10-02",
+      "SettledCash": 751014.06281,
+      "UnsettledSaleProceeds": 149905.32067,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 101338.41260272912,
+      "Equity": 1002257.7960827291,
+      "EquityReconciliationDifference": -1.06e-23
+    },
+    {
+      "Date": "2020-10-05",
+      "SettledCash": 900919.38348,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 101719.35796811793,
+      "Equity": 1002638.7414481179,
+      "EquityReconciliationDifference": -1.06e-23
+    },
+    {
+      "Date": "2020-10-06",
+      "SettledCash": 900919.38348,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 102083.34567704234,
+      "Equity": 1003002.7291570423,
+      "EquityReconciliationDifference": -1.06e-23
+    },
+    {
+      "Date": "2020-10-07",
+      "SettledCash": 400600.443505,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 603542.7791491835,
+      "Equity": 1004143.2226541835,
+      "EquityReconciliationDifference": -8.6e-24
+    },
+    {
+      "Date": "2020-10-08",
+      "SettledCash": 324990.65287,
+      "UnsettledSaleProceeds": 374851.75851375,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 302554.7765849779,
+      "Equity": 1002397.1879687279,
+      "EquityReconciliationDifference": -5e-25
+    },
+    {
+      "Date": "2020-10-09",
+      "SettledCash": 324990.65287,
+      "UnsettledSaleProceeds": 374851.75851375,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 303622.70112707594,
+      "Equity": 1003465.112510826,
+      "EquityReconciliationDifference": -5e-25
+    },
+    {
+      "Date": "2020-10-12",
+      "SettledCash": 699842.41138375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 304662.288987259,
+      "Equity": 1004504.700371009,
+      "EquityReconciliationDifference": -5e-25
+    },
+    {
+      "Date": "2020-10-13",
+      "SettledCash": 699842.41138375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 305668.4463197448,
+      "Equity": 1005510.8577034948,
+      "EquityReconciliationDifference": -5e-25
+    },
+    {
+      "Date": "2020-10-14",
+      "SettledCash": 450100.73590625,
+      "UnsettledSaleProceeds": 152629.16409125,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 401982.2441702757,
+      "Equity": 1004712.1441677756,
+      "EquityReconciliationDifference": -2.6e-24
+    },
+    {
+      "Date": "2020-10-15",
+      "SettledCash": 349300.9506075,
+      "UnsettledSaleProceeds": 452688.2511725,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 201157.19206579318,
+      "Equity": 1003146.3938457932,
+      "EquityReconciliationDifference": -8.74e-24
+    },
+    {
+      "Date": "2020-10-16",
+      "SettledCash": 501930.11469875,
+      "UnsettledSaleProceeds": 300059.08708125,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 201675.34834823586,
+      "Equity": 1003664.5501282358,
+      "EquityReconciliationDifference": -8.8e-24
+    },
+    {
+      "Date": "2020-10-19",
+      "SettledCash": 801989.20178,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202182.43041725844,
+      "Equity": 1004171.6321972584,
+      "EquityReconciliationDifference": -8.8e-24
+    },
+    {
+      "Date": "2020-10-20",
+      "SettledCash": 801989.20178,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202675.22890623176,
+      "Equity": 1004664.4306862317,
+      "EquityReconciliationDifference": -8.8e-24
+    },
+    {
+      "Date": "2020-10-21",
+      "SettledCash": 300206.52895375,
+      "UnsettledSaleProceeds": 100883.1081125,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 603766.537014225,
+      "Equity": 1004856.1740804751,
+      "EquityReconciliationDifference": -1.2e-24
+    },
+    {
+      "Date": "2020-10-22",
+      "SettledCash": 300206.52895375,
+      "UnsettledSaleProceeds": 401450.5855675,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 302461.32886904257,
+      "Equity": 1004118.4433902926,
+      "EquityReconciliationDifference": -4.2e-24
+    },
+    {
+      "Date": "2020-10-23",
+      "SettledCash": 401089.63706625,
+      "UnsettledSaleProceeds": 300567.477455,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 303227.2862047433,
+      "Equity": 1004884.4007259933,
+      "EquityReconciliationDifference": -4.2e-24
+    },
+    {
+      "Date": "2020-10-26",
+      "SettledCash": 701657.11452125,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 303904.7183284507,
+      "Equity": 1005561.8328497007,
+      "EquityReconciliationDifference": -4.2e-24
+    },
+    {
+      "Date": "2020-10-27",
+      "SettledCash": 701657.11452125,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 304487.56188239495,
+      "Equity": 1006144.676403645,
+      "EquityReconciliationDifference": -4.2e-24
+    },
+    {
+      "Date": "2020-10-28",
+      "SettledCash": 200356.4275475,
+      "UnsettledSaleProceeds": 200919.0814575,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 604365.1441731513,
+      "Equity": 1005640.6531781513,
+      "EquityReconciliationDifference": -4.3e-24
+    },
+    {
+      "Date": "2020-10-29",
+      "SettledCash": 200356.4275475,
+      "UnsettledSaleProceeds": 501404.62309,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 303149.66764390917,
+      "Equity": 1004910.7182814091,
+      "EquityReconciliationDifference": -6e-24
+    },
+    {
+      "Date": "2020-10-30",
+      "SettledCash": 401275.509005,
+      "UnsettledSaleProceeds": 300485.5416325,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 304252.2515426995,
+      "Equity": 1006013.3021801995,
+      "EquityReconciliationDifference": -6e-24
+    },
+    {
+      "Date": "2020-11-02",
+      "SettledCash": 701761.0506375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 305291.3799501653,
+      "Equity": 1007052.4305876653,
+      "EquityReconciliationDifference": -6e-24
+    },
+    {
+      "Date": "2020-11-03",
+      "SettledCash": 701761.0506375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 306262.50802464836,
+      "Equity": 1008023.5586621483,
+      "EquityReconciliationDifference": -6e-24
+    },
+    {
+      "Date": "2020-11-04",
+      "SettledCash": 604913.18881625,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 404168.98498152295,
+      "Equity": 1009082.173797773,
+      "EquityReconciliationDifference": -1.43e-23
+    },
+    {
+      "Date": "2020-11-05",
+      "SettledCash": 604913.18881625,
+      "UnsettledSaleProceeds": 200914.1035825,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202479.07461920413,
+      "Equity": 1008306.3670179541,
+      "EquityReconciliationDifference": -1.64e-23
+    },
+    {
+      "Date": "2020-11-06",
+      "SettledCash": 604913.18881625,
+      "UnsettledSaleProceeds": 200914.1035825,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202969.5280393943,
+      "Equity": 1008796.8204381443,
+      "EquityReconciliationDifference": -1.64e-23
+    },
+    {
+      "Date": "2020-11-09",
+      "SettledCash": 805827.29239875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 203407.39342139396,
+      "Equity": 1009234.6858201439,
+      "EquityReconciliationDifference": -1.64e-23
+    },
+    {
+      "Date": "2020-11-10",
+      "SettledCash": 805827.29239875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 203791.76263507202,
+      "Equity": 1009619.0550338221,
+      "EquityReconciliationDifference": -1.64e-23
+    },
+    {
+      "Date": "2020-11-11",
+      "SettledCash": 301820.15422,
+      "UnsettledSaleProceeds": 101141.459825,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 606443.8521699214,
+      "Equity": 1009405.4662149214,
+      "EquityReconciliationDifference": -1.44e-23
+    },
+    {
+      "Date": "2020-11-12",
+      "SettledCash": 301820.15422,
+      "UnsettledSaleProceeds": 402910.6958625,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 303914.5556240805,
+      "Equity": 1008645.4057065805,
+      "EquityReconciliationDifference": -1.16e-23
+    },
+    {
+      "Date": "2020-11-13",
+      "SettledCash": 402961.614045,
+      "UnsettledSaleProceeds": 301769.2360375,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 304648.78845291125,
+      "Equity": 1009379.6385354112,
+      "EquityReconciliationDifference": -1.16e-23
+    },
+    {
+      "Date": "2020-11-16",
+      "SettledCash": 704730.8500825,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 305305.3240489685,
+      "Equity": 1010036.1741314685,
+      "EquityReconciliationDifference": -1.16e-23
+    },
+    {
+      "Date": "2020-11-17",
+      "SettledCash": 704730.8500825,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 305881.6327645086,
+      "Equity": 1010612.4828470086,
+      "EquityReconciliationDifference": -1.16e-23
+    },
+    {
+      "Date": "2020-11-18",
+      "SettledCash": 505099.7806075,
+      "UnsettledSaleProceeds": 100844.380245,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 404804.11025290145,
+      "Equity": 1010748.2711054015,
+      "EquityReconciliationDifference": -9e-24
+    },
+    {
+      "Date": "2020-11-19",
+      "SettledCash": 505099.7806075,
+      "UnsettledSaleProceeds": 302164.2801975,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 202731.38940929162,
+      "Equity": 1009995.4502142916,
+      "EquityReconciliationDifference": -1.14e-23
+    },
+    {
+      "Date": "2020-11-20",
+      "SettledCash": 605944.1608525,
+      "UnsettledSaleProceeds": 201319.8999525,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 203248.0405233186,
+      "Equity": 1010512.1013283186,
+      "EquityReconciliationDifference": -1.14e-23
+    },
+    {
+      "Date": "2020-11-23",
+      "SettledCash": 807264.060805,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 203740.30920446286,
+      "Equity": 1011004.3700094628,
+      "EquityReconciliationDifference": -1.14e-23
+    },
+    {
+      "Date": "2020-11-24",
+      "SettledCash": 807264.060805,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 204206.2417885114,
+      "Equity": 1011470.3025935114,
+      "EquityReconciliationDifference": -1.14e-23
+    },
+    {
+      "Date": "2020-11-25",
+      "SettledCash": 404199.56120125,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 608386.0447220046,
+      "Equity": 1012585.6059232546,
+      "EquityReconciliationDifference": -2.16e-23
+    },
+    {
+      "Date": "2020-11-26",
+      "SettledCash": 328139.12931625,
+      "UnsettledSaleProceeds": 378036.4536025,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 304859.7659866786,
+      "Equity": 1011035.3489054285,
+      "EquityReconciliationDifference": -2.36e-23
+    },
+    {
+      "Date": "2020-11-27",
+      "SettledCash": 328139.12931625,
+      "UnsettledSaleProceeds": 378036.4536025,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 305777.91218132497,
+      "Equity": 1011953.4951000749,
+      "EquityReconciliationDifference": -2.36e-23
+    },
+    {
+      "Date": "2020-11-30",
+      "SettledCash": 706175.58291875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 306642.4374648468,
+      "Equity": 1012818.0203835969,
+      "EquityReconciliationDifference": -2.36e-23
+    },
+    {
+      "Date": "2020-12-01",
+      "SettledCash": 706175.58291875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 307443.7948541781,
+      "Equity": 1013619.3777729281,
+      "EquityReconciliationDifference": -2.36e-23
+    },
+    {
+      "Date": "2020-12-02",
+      "SettledCash": 202374.2375775,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 811473.2910716846,
+      "Equity": 1013847.5286491846,
+      "EquityReconciliationDifference": -5.1e-23
+    },
+    {
+      "Date": "2020-12-03",
+      "SettledCash": 202374.2375775,
+      "UnsettledSaleProceeds": 403571.01098125,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 406471.37050421856,
+      "Equity": 1012416.6190629685,
+      "EquityReconciliationDifference": -4.14e-23
+    },
+    {
+      "Date": "2020-12-04",
+      "SettledCash": 202374.2375775,
+      "UnsettledSaleProceeds": 403571.01098125,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 407212.9238418849,
+      "Equity": 1013158.172400635,
+      "EquityReconciliationDifference": -4.14e-23
+    },
+    {
+      "Date": "2020-12-07",
+      "SettledCash": 605945.24855875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 407835.93261987856,
+      "Equity": 1013781.1811786286,
+      "EquityReconciliationDifference": -4.14e-23
+    },
+    {
+      "Date": "2020-12-08",
+      "SettledCash": 605945.24855875,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 408335.2498027527,
+      "Equity": 1014280.4983615027,
+      "EquityReconciliationDifference": -4.14e-23
+    },
+    {
+      "Date": "2020-12-09",
+      "SettledCash": 101081.54150625,
+      "UnsettledSaleProceeds": 101543.87124,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 811205.812133981,
+      "Equity": 1013831.2248802311,
+      "EquityReconciliationDifference": -4.69e-23
+    },
+    {
+      "Date": "2020-12-10",
+      "SettledCash": 101081.54150625,
+      "UnsettledSaleProceeds": 505278.7040875,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 405936.59392214345,
+      "Equity": 1012296.8395158935,
+      "EquityReconciliationDifference": -4.87e-23
+    },
+    {
+      "Date": "2020-12-11",
+      "SettledCash": 202625.41274625,
+      "UnsettledSaleProceeds": 403734.8328475,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 406428.8724920714,
+      "Equity": 1012789.1180858214,
+      "EquityReconciliationDifference": -4.87e-23
+    },
+    {
+      "Date": "2020-12-14",
+      "SettledCash": 606360.24559375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 406860.230758336,
+      "Equity": 1013220.476352086,
+      "EquityReconciliationDifference": -4.87e-23
+    },
+    {
+      "Date": "2020-12-15",
+      "SettledCash": 606360.24559375,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 407228.8345100941,
+      "Equity": 1013589.080103844,
+      "EquityReconciliationDifference": -4.87e-23
+    },
+    {
+      "Date": "2020-12-16",
+      "SettledCash": 69009.9610425,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 944683.1501690386,
+      "Equity": 1013693.1112115385,
+      "EquityReconciliationDifference": -5.14e-23
+    },
+    {
+      "Date": "2020-12-17",
+      "SettledCash": 69009.9610425,
+      "UnsettledSaleProceeds": 0,
+      "CashReceivables": 0,
+      "StockReceivableValue": 0,
+      "StockReceivableBasis": 0,
+      "MarketValue": 945947.406893141,
+      "Equity": 1014957.367935641,
+      "EquityReconciliationDifference": -5.14e-23
+    }
+  ],
+  "Settlements": [
+    {
+      "TradeDate": "2020-09-24",
+      "SettlementDate": "2020-09-28",
+      "Amount": 99689.71236,
+      "Reference": "order-3"
+    },
+    {
+      "TradeDate": "2020-09-24",
+      "SettlementDate": "2020-09-28",
+      "Amount": 100066.03971,
+      "Reference": "order-4"
+    },
+    {
+      "TradeDate": "2020-09-30",
+      "SettlementDate": "2020-10-02",
+      "Amount": 101155.19876,
+      "Reference": "order-5"
+    },
+    {
+      "TradeDate": "2020-10-01",
+      "SettlementDate": "2020-10-05",
+      "Amount": 149905.32067,
+      "Reference": "order-7"
+    },
+    {
+      "TradeDate": "2020-10-08",
+      "SettlementDate": "2020-10-12",
+      "Amount": 125327.75976,
+      "Reference": "order-12"
+    },
+    {
+      "TradeDate": "2020-10-08",
+      "SettlementDate": "2020-10-12",
+      "Amount": 124935.90144,
+      "Reference": "order-13"
+    },
+    {
+      "TradeDate": "2020-10-08",
+      "SettlementDate": "2020-10-12",
+      "Amount": 124588.09731375,
+      "Reference": "order-15"
+    },
+    {
+      "TradeDate": "2020-10-14",
+      "SettlementDate": "2020-10-16",
+      "Amount": 77167.01825,
+      "Reference": "order-16"
+    },
+    {
+      "TradeDate": "2020-10-14",
+      "SettlementDate": "2020-10-16",
+      "Amount": 75462.14584125,
+      "Reference": "order-18"
+    },
+    {
+      "TradeDate": "2020-10-15",
+      "SettlementDate": "2020-10-19",
+      "Amount": 150409.87808,
+      "Reference": "order-20"
+    },
+    {
+      "TradeDate": "2020-10-15",
+      "SettlementDate": "2020-10-19",
+      "Amount": 149649.20900125,
+      "Reference": "order-22"
+    },
+    {
+      "TradeDate": "2020-10-21",
+      "SettlementDate": "2020-10-23",
+      "Amount": 49801.5486675,
+      "Reference": "order-27"
+    },
+    {
+      "TradeDate": "2020-10-21",
+      "SettlementDate": "2020-10-23",
+      "Amount": 51081.559445,
+      "Reference": "order-28"
+    },
+    {
+      "TradeDate": "2020-10-22",
+      "SettlementDate": "2020-10-26",
+      "Amount": 100614.999765,
+      "Reference": "order-29"
+    },
+    {
+      "TradeDate": "2020-10-22",
+      "SettlementDate": "2020-10-26",
+      "Amount": 100284.26975,
+      "Reference": "order-30"
+    },
+    {
+      "TradeDate": "2020-10-22",
+      "SettlementDate": "2020-10-26",
+      "Amount": 99668.20794,
+      "Reference": "order-31"
+    },
+    {
+      "TradeDate": "2020-10-28",
+      "SettlementDate": "2020-10-30",
+      "Amount": 101324.04828,
+      "Reference": "order-35"
+    },
+    {
+      "TradeDate": "2020-10-28",
+      "SettlementDate": "2020-10-30",
+      "Amount": 99595.0331775,
+      "Reference": "order-36"
+    },
+    {
+      "TradeDate": "2020-10-29",
+      "SettlementDate": "2020-11-02",
+      "Amount": 50057.8096725,
+      "Reference": "order-37"
+    },
+    {
+      "TradeDate": "2020-10-29",
+      "SettlementDate": "2020-11-02",
+      "Amount": 199731.06181,
+      "Reference": "order-38"
+    },
+    {
+      "TradeDate": "2020-10-29",
+      "SettlementDate": "2020-11-02",
+      "Amount": 50696.67015,
+      "Reference": "order-39"
+    },
+    {
+      "TradeDate": "2020-11-05",
+      "SettlementDate": "2020-11-09",
+      "Amount": 100654.22542,
+      "Reference": "order-42"
+    },
+    {
+      "TradeDate": "2020-11-05",
+      "SettlementDate": "2020-11-09",
+      "Amount": 100259.8781625,
+      "Reference": "order-43"
+    },
+    {
+      "TradeDate": "2020-11-11",
+      "SettlementDate": "2020-11-13",
+      "Amount": 101141.459825,
+      "Reference": "order-45"
+    },
+    {
+      "TradeDate": "2020-11-12",
+      "SettlementDate": "2020-11-16",
+      "Amount": 100723.318325,
+      "Reference": "order-48"
+    },
+    {
+      "TradeDate": "2020-11-12",
+      "SettlementDate": "2020-11-16",
+      "Amount": 100889.18112,
+      "Reference": "order-49"
+    },
+    {
+      "TradeDate": "2020-11-12",
+      "SettlementDate": "2020-11-16",
+      "Amount": 100156.7365925,
+      "Reference": "order-50"
+    },
+    {
+      "TradeDate": "2020-11-18",
+      "SettlementDate": "2020-11-20",
+      "Amount": 100844.380245,
+      "Reference": "order-53"
+    },
+    {
+      "TradeDate": "2020-11-19",
+      "SettlementDate": "2020-11-23",
+      "Amount": 100536.946685,
+      "Reference": "order-54"
+    },
+    {
+      "TradeDate": "2020-11-19",
+      "SettlementDate": "2020-11-23",
+      "Amount": 100782.9532675,
+      "Reference": "order-55"
+    },
+    {
+      "TradeDate": "2020-11-26",
+      "SettlementDate": "2020-11-30",
+      "Amount": 125823.2574375,
+      "Reference": "order-59"
+    },
+    {
+      "TradeDate": "2020-11-26",
+      "SettlementDate": "2020-11-30",
+      "Amount": 125661.07827,
+      "Reference": "order-61"
+    },
+    {
+      "TradeDate": "2020-11-26",
+      "SettlementDate": "2020-11-30",
+      "Amount": 126552.117895,
+      "Reference": "order-62"
+    },
+    {
+      "TradeDate": "2020-12-03",
+      "SettlementDate": "2020-12-07",
+      "Amount": 101181.88017,
+      "Reference": "order-67"
+    },
+    {
+      "TradeDate": "2020-12-03",
+      "SettlementDate": "2020-12-07",
+      "Amount": 101025.0771075,
+      "Reference": "order-68"
+    },
+    {
+      "TradeDate": "2020-12-03",
+      "SettlementDate": "2020-12-07",
+      "Amount": 100391.592735,
+      "Reference": "order-69"
+    },
+    {
+      "TradeDate": "2020-12-03",
+      "SettlementDate": "2020-12-07",
+      "Amount": 100972.46096875,
+      "Reference": "order-70"
+    },
+    {
+      "TradeDate": "2020-12-09",
+      "SettlementDate": "2020-12-11",
+      "Amount": 101543.87124,
+      "Reference": "order-74"
+    },
+    {
+      "TradeDate": "2020-12-10",
+      "SettlementDate": "2020-12-14",
+      "Amount": 101080.72975,
+      "Reference": "order-76"
+    },
+    {
+      "TradeDate": "2020-12-10",
+      "SettlementDate": "2020-12-14",
+      "Amount": 101055.840375,
+      "Reference": "order-77"
+    },
+    {
+      "TradeDate": "2020-12-10",
+      "SettlementDate": "2020-12-14",
+      "Amount": 100415.68565,
+      "Reference": "order-78"
+    },
+    {
+      "TradeDate": "2020-12-10",
+      "SettlementDate": "2020-12-14",
+      "Amount": 101182.5770725,
+      "Reference": "order-79"
+    }
+  ],
+  "Orders": [
+    {
+      "Id": "order-2",
+      "DecisionDate": "2020-09-22",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "BUY",
+      "RequestedShares": 1513,
+      "FilledShares": 1513,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-1",
+      "DecisionDate": "2020-09-22",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Side": "BUY",
+      "RequestedShares": 1475,
+      "FilledShares": 1472,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-3",
+      "DecisionDate": "2020-09-23",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Side": "SELL",
+      "RequestedShares": 736,
+      "FilledShares": 736,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-4",
+      "DecisionDate": "2020-09-23",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 758,
+      "FilledShares": 758,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-5",
+      "DecisionDate": "2020-09-29",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "Side": "SELL",
+      "RequestedShares": 736,
+      "FilledShares": 736,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-6",
+      "DecisionDate": "2020-09-29",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "BUY",
+      "RequestedShares": 734,
+      "FilledShares": 734,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-7",
+      "DecisionDate": "2020-09-30",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 1117,
+      "FilledShares": 1117,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-8",
+      "DecisionDate": "2020-09-30",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "BUY",
+      "RequestedShares": 392,
+      "FilledShares": 392,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-9",
+      "DecisionDate": "2020-10-06",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "BUY",
+      "RequestedShares": 1805,
+      "FilledShares": 1802,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-10",
+      "DecisionDate": "2020-10-06",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "BUY",
+      "RequestedShares": 1088,
+      "FilledShares": 1086,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-11",
+      "DecisionDate": "2020-10-06",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "BUY",
+      "RequestedShares": 1150,
+      "FilledShares": 1149,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-12",
+      "DecisionDate": "2020-10-07",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "SELL",
+      "RequestedShares": 1128,
+      "FilledShares": 1128,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-13",
+      "DecisionDate": "2020-10-07",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 912,
+      "FilledShares": 912,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-15",
+      "DecisionDate": "2020-10-07",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "SELL",
+      "RequestedShares": 963,
+      "FilledShares": 963,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-14",
+      "DecisionDate": "2020-10-07",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "BUY",
+      "RequestedShares": 537,
+      "FilledShares": 537,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-16",
+      "DecisionDate": "2020-10-13",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "SELL",
+      "RequestedShares": 674,
+      "FilledShares": 674,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-18",
+      "DecisionDate": "2020-10-13",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "SELL",
+      "RequestedShares": 537,
+      "FilledShares": 537,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-17",
+      "DecisionDate": "2020-10-13",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "BUY",
+      "RequestedShares": 887,
+      "FilledShares": 883,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-19",
+      "DecisionDate": "2020-10-13",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "BUY",
+      "RequestedShares": 955,
+      "FilledShares": 951,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-20",
+      "DecisionDate": "2020-10-14",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 1073,
+      "FilledShares": 1073,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-22",
+      "DecisionDate": "2020-10-14",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "SELL",
+      "RequestedShares": 1147,
+      "FilledShares": 1147,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-21",
+      "DecisionDate": "2020-10-14",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "BUY",
+      "RequestedShares": 355,
+      "FilledShares": 355,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-23",
+      "DecisionDate": "2020-10-14",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Side": "BUY",
+      "RequestedShares": 469,
+      "FilledShares": 469,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-27",
+      "DecisionDate": "2020-10-20",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "SELL",
+      "RequestedShares": 382,
+      "FilledShares": 382,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-28",
+      "DecisionDate": "2020-10-20",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Side": "SELL",
+      "RequestedShares": 469,
+      "FilledShares": 469,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-24",
+      "DecisionDate": "2020-10-20",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Side": "BUY",
+      "RequestedShares": 1725,
+      "FilledShares": 1725,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-25",
+      "DecisionDate": "2020-10-20",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "BUY",
+      "RequestedShares": 1046,
+      "FilledShares": 1043,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-26",
+      "DecisionDate": "2020-10-20",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "BUY",
+      "RequestedShares": 1065,
+      "FilledShares": 1064,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-29",
+      "DecisionDate": "2020-10-21",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Side": "SELL",
+      "RequestedShares": 866,
+      "FilledShares": 866,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-30",
+      "DecisionDate": "2020-10-21",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 700,
+      "FilledShares": 700,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-31",
+      "DecisionDate": "2020-10-21",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "SELL",
+      "RequestedShares": 708,
+      "FilledShares": 708,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-35",
+      "DecisionDate": "2020-10-27",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "Side": "SELL",
+      "RequestedShares": 699,
+      "FilledShares": 699,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-36",
+      "DecisionDate": "2020-10-27",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "Side": "SELL",
+      "RequestedShares": 711,
+      "FilledShares": 711,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-32",
+      "DecisionDate": "2020-10-27",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 1394,
+      "FilledShares": 1390,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-33",
+      "DecisionDate": "2020-10-27",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Side": "BUY",
+      "RequestedShares": 833,
+      "FilledShares": 829,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-34",
+      "DecisionDate": "2020-10-27",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "BUY",
+      "RequestedShares": 1640,
+      "FilledShares": 1639,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-37",
+      "DecisionDate": "2020-10-28",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 347,
+      "FilledShares": 347,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-38",
+      "DecisionDate": "2020-10-28",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "Side": "SELL",
+      "RequestedShares": 1688,
+      "FilledShares": 1688,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-39",
+      "DecisionDate": "2020-10-28",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "SELL",
+      "RequestedShares": 414,
+      "FilledShares": 414,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-40",
+      "DecisionDate": "2020-11-03",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 331,
+      "FilledShares": 331,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-41",
+      "DecisionDate": "2020-11-03",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "BUY",
+      "RequestedShares": 385,
+      "FilledShares": 385,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-42",
+      "DecisionDate": "2020-11-04",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 688,
+      "FilledShares": 688,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-43",
+      "DecisionDate": "2020-11-04",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "SELL",
+      "RequestedShares": 805,
+      "FilledShares": 805,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-45",
+      "DecisionDate": "2020-11-10",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "Side": "SELL",
+      "RequestedShares": 805,
+      "FilledShares": 805,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-44",
+      "DecisionDate": "2020-11-10",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 669,
+      "FilledShares": 669,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-46",
+      "DecisionDate": "2020-11-10",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 1536,
+      "FilledShares": 1534,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-47",
+      "DecisionDate": "2020-11-10",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Side": "BUY",
+      "RequestedShares": 1686,
+      "FilledShares": 1680,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-48",
+      "DecisionDate": "2020-11-11",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 679,
+      "FilledShares": 679,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-49",
+      "DecisionDate": "2020-11-11",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "SELL",
+      "RequestedShares": 768,
+      "FilledShares": 768,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-50",
+      "DecisionDate": "2020-11-11",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Side": "SELL",
+      "RequestedShares": 838,
+      "FilledShares": 838,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-53",
+      "DecisionDate": "2020-11-17",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "Side": "SELL",
+      "RequestedShares": 842,
+      "FilledShares": 842,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-52",
+      "DecisionDate": "2020-11-17",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 748,
+      "FilledShares": 748,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-51",
+      "DecisionDate": "2020-11-17",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 659,
+      "FilledShares": 657,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-54",
+      "DecisionDate": "2020-11-18",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 667,
+      "FilledShares": 667,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-55",
+      "DecisionDate": "2020-11-18",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "SELL",
+      "RequestedShares": 758,
+      "FilledShares": 758,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-57",
+      "DecisionDate": "2020-11-24",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 742,
+      "FilledShares": 742,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-56",
+      "DecisionDate": "2020-11-24",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 653,
+      "FilledShares": 650,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-58",
+      "DecisionDate": "2020-11-24",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Side": "BUY",
+      "RequestedShares": 1785,
+      "FilledShares": 1783,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-59",
+      "DecisionDate": "2020-11-25",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 822,
+      "FilledShares": 822,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-61",
+      "DecisionDate": "2020-11-25",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "SELL",
+      "RequestedShares": 936,
+      "FilledShares": 936,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-62",
+      "DecisionDate": "2020-11-25",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Side": "SELL",
+      "RequestedShares": 1117,
+      "FilledShares": 1117,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-60",
+      "DecisionDate": "2020-11-25",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "BUY",
+      "RequestedShares": 618,
+      "FilledShares": 618,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-63",
+      "DecisionDate": "2020-12-01",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 813,
+      "FilledShares": 813,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-64",
+      "DecisionDate": "2020-12-01",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "BUY",
+      "RequestedShares": 1017,
+      "FilledShares": 1017,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-65",
+      "DecisionDate": "2020-12-01",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 928,
+      "FilledShares": 925,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-66",
+      "DecisionDate": "2020-12-01",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Side": "BUY",
+      "RequestedShares": 1069,
+      "FilledShares": 1063,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-67",
+      "DecisionDate": "2020-12-02",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 654,
+      "FilledShares": 654,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-68",
+      "DecisionDate": "2020-12-02",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "SELL",
+      "RequestedShares": 819,
+      "FilledShares": 819,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-69",
+      "DecisionDate": "2020-12-02",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "SELL",
+      "RequestedShares": 742,
+      "FilledShares": 742,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-70",
+      "DecisionDate": "2020-12-02",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Side": "SELL",
+      "RequestedShares": 865,
+      "FilledShares": 865,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-74",
+      "DecisionDate": "2020-12-08",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "Side": "SELL",
+      "RequestedShares": 864,
+      "FilledShares": 864,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-71",
+      "DecisionDate": "2020-12-08",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 645,
+      "FilledShares": 645,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-72",
+      "DecisionDate": "2020-12-08",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "BUY",
+      "RequestedShares": 794,
+      "FilledShares": 790,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-73",
+      "DecisionDate": "2020-12-08",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 743,
+      "FilledShares": 739,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-75",
+      "DecisionDate": "2020-12-08",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Side": "BUY",
+      "RequestedShares": 1472,
+      "FilledShares": 1471,
+      "Status": "CANCELLED",
+      "Reason": "SUPERSEDED_TARGET"
+    },
+    {
+      "Id": "order-76",
+      "DecisionDate": "2020-12-09",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "SELL",
+      "RequestedShares": 650,
+      "FilledShares": 650,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-77",
+      "DecisionDate": "2020-12-09",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "SELL",
+      "RequestedShares": 804,
+      "FilledShares": 804,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-78",
+      "DecisionDate": "2020-12-09",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "SELL",
+      "RequestedShares": 740,
+      "FilledShares": 740,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-79",
+      "DecisionDate": "2020-12-09",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Side": "SELL",
+      "RequestedShares": 737,
+      "FilledShares": 737,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-80",
+      "DecisionDate": "2020-12-15",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "Side": "BUY",
+      "RequestedShares": 555,
+      "FilledShares": 555,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-81",
+      "DecisionDate": "2020-12-15",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "Side": "BUY",
+      "RequestedShares": 666,
+      "FilledShares": 666,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-82",
+      "DecisionDate": "2020-12-15",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "Side": "BUY",
+      "RequestedShares": 646,
+      "FilledShares": 646,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-83",
+      "DecisionDate": "2020-12-15",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "Side": "BUY",
+      "RequestedShares": 1543,
+      "FilledShares": 1543,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    },
+    {
+      "Id": "order-84",
+      "DecisionDate": "2020-12-15",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "Side": "BUY",
+      "RequestedShares": 630,
+      "FilledShares": 630,
+      "Status": "FILLED",
+      "Reason": "COMPLETED"
+    }
+  ],
+  "Rebalance": [
+    {
+      "Date": "2020-09-22",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1475,
+      "ActualShares": 0,
+      "RebalanceDelta": 1475,
+      "ResidualCash": 1000000,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-09-22",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1513,
+      "ActualShares": 0,
+      "RebalanceDelta": 1513,
+      "ResidualCash": 1000000,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-09-23",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "TargetWeight": 0.100218222584171,
+      "ActualWeight": 0.20025195347698216,
+      "TargetShares": 736,
+      "ActualShares": 1472,
+      "RebalanceDelta": -736,
+      "ResidualCash": 599292.804775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-09-23",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.100218222584171,
+      "ActualWeight": 0.20062093685970184,
+      "TargetShares": 755,
+      "ActualShares": 1513,
+      "RebalanceDelta": -758,
+      "ResidualCash": 599292.804775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-09-29",
+      "Instrument": "0129e1de-6340-c2cb-e559-a52a5bc39b8b",
+      "TargetWeight": 0,
+      "ActualWeight": 0.10140519356470468,
+      "TargetShares": 0,
+      "ActualShares": 736,
+      "RebalanceDelta": -736,
+      "ResidualCash": 799048.556845,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-09-29",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10140299447812612,
+      "TargetShares": 1489,
+      "ActualShares": 755,
+      "RebalanceDelta": 734,
+      "ResidualCash": 799048.556845,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-09-30",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.050181529253166844,
+      "ActualWeight": 0.20072611701266738,
+      "TargetShares": 372,
+      "ActualShares": 1489,
+      "RebalanceDelta": -1117,
+      "ResidualCash": 700184.87657,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-09-30",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.050181529253166844,
+      "ActualWeight": 0,
+      "TargetShares": 392,
+      "ActualShares": 0,
+      "RebalanceDelta": 392,
+      "ResidualCash": 700184.87657,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-06",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1805,
+      "ActualShares": 0,
+      "RebalanceDelta": 1805,
+      "ResidualCash": 900919.38348,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-06",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.05095713711161921,
+      "TargetShares": 1460,
+      "ActualShares": 372,
+      "RebalanceDelta": 1088,
+      "ResidualCash": 900919.38348,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-06",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.050820597593885186,
+      "TargetShares": 1542,
+      "ActualShares": 392,
+      "RebalanceDelta": 1150,
+      "ResidualCash": 900919.38348,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-07",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.07513156060968573,
+      "ActualWeight": 0.20065380841629718,
+      "TargetShares": 674,
+      "ActualShares": 1802,
+      "RebalanceDelta": -1128,
+      "ResidualCash": 400600.443505,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-07",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.07513156060968573,
+      "ActualWeight": 0.20033324996069057,
+      "TargetShares": 546,
+      "ActualShares": 1458,
+      "RebalanceDelta": -912,
+      "ResidualCash": 400600.443505,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-07",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0.07513156060968573,
+      "ActualWeight": 0,
+      "TargetShares": 537,
+      "ActualShares": 0,
+      "RebalanceDelta": 537,
+      "ResidualCash": 400600.443505,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-07",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.07513156060968573,
+      "ActualWeight": 0.20006542650049808,
+      "TargetShares": 578,
+      "ActualShares": 1541,
+      "RebalanceDelta": -963,
+      "ResidualCash": 400600.443505,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-13",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0,
+      "ActualWeight": 0.07704026912009089,
+      "TargetShares": 0,
+      "ActualShares": 674,
+      "RebalanceDelta": -674,
+      "ResidualCash": 699842.41138375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-13",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.07619706333722899,
+      "TargetShares": 1433,
+      "ActualShares": 546,
+      "RebalanceDelta": 887,
+      "ResidualCash": 699842.41138375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-13",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0,
+      "ActualWeight": 0.07536642158025117,
+      "TargetShares": 0,
+      "ActualShares": 537,
+      "RebalanceDelta": -537,
+      "ResidualCash": 699842.41138375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-13",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.0753894291070314,
+      "TargetShares": 1533,
+      "ActualShares": 578,
+      "RebalanceDelta": 955,
+      "ResidualCash": 699842.41138375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-14",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.05001211621952252,
+      "ActualWeight": 0.20042119017844767,
+      "TargetShares": 356,
+      "ActualShares": 1429,
+      "RebalanceDelta": -1073,
+      "ResidualCash": 450100.73590625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-14",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0.05001211621952252,
+      "ActualWeight": 0,
+      "TargetShares": 355,
+      "ActualShares": 0,
+      "RebalanceDelta": 355,
+      "ResidualCash": 450100.73590625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-14",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.05001211621952252,
+      "ActualWeight": 0.19967573957773246,
+      "TargetShares": 382,
+      "ActualShares": 1529,
+      "RebalanceDelta": -1147,
+      "ResidualCash": 450100.73590625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-14",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "TargetWeight": 0.05001211621952252,
+      "ActualWeight": 0,
+      "TargetShares": 469,
+      "ActualShares": 0,
+      "RebalanceDelta": 469,
+      "ResidualCash": 450100.73590625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-20",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1725,
+      "ActualShares": 0,
+      "RebalanceDelta": 1725,
+      "ResidualCash": 801989.20178,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-20",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.05075456762025146,
+      "TargetShares": 1402,
+      "ActualShares": 356,
+      "RebalanceDelta": 1046,
+      "ResidualCash": 801989.20178,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-20",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.04997407132936859,
+      "TargetShares": 1420,
+      "ActualShares": 355,
+      "RebalanceDelta": 1065,
+      "ResidualCash": 801989.20178,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-20",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0,
+      "ActualWeight": 0.04977130917645411,
+      "TargetShares": 0,
+      "ActualShares": 382,
+      "RebalanceDelta": -382,
+      "ResidualCash": 801989.20178,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-20",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "TargetWeight": 0,
+      "ActualWeight": 0.051234305337836475,
+      "TargetShares": 0,
+      "ActualShares": 469,
+      "RebalanceDelta": -469,
+      "ResidualCash": 801989.20178,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-21",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "TargetWeight": 0.10014145184620085,
+      "ActualWeight": 0.20094632027550455,
+      "TargetShares": 859,
+      "ActualShares": 1725,
+      "RebalanceDelta": -866,
+      "ResidualCash": 300206.52895375,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-21",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0.10014145184620085,
+      "ActualWeight": 0.20020053666976428,
+      "TargetShares": 699,
+      "ActualShares": 1399,
+      "RebalanceDelta": -700,
+      "ResidualCash": 300206.52895375,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-21",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0.10014145184620085,
+      "ActualWeight": 0.19970185413193628,
+      "TargetShares": 711,
+      "ActualShares": 1419,
+      "RebalanceDelta": -708,
+      "ResidualCash": 300206.52895375,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-27",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1394,
+      "ActualShares": 0,
+      "RebalanceDelta": 1394,
+      "ResidualCash": 701657.11452125,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-27",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10149866126652624,
+      "TargetShares": 1692,
+      "ActualShares": 859,
+      "RebalanceDelta": 833,
+      "ResidualCash": 701657.11452125,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-27",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1640,
+      "ActualShares": 0,
+      "RebalanceDelta": 1640,
+      "ResidualCash": 701657.11452125,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-27",
+      "Instrument": "71e3776f-cf0d-9ad6-aaeb-6e372e0e0ec0",
+      "TargetWeight": 0,
+      "ActualWeight": 0.10139194495037124,
+      "TargetShares": 0,
+      "ActualShares": 699,
+      "RebalanceDelta": -699,
+      "ResidualCash": 701657.11452125,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-27",
+      "Instrument": "79e28765-345c-e85e-a6a8-290e0993251c",
+      "TargetWeight": 0,
+      "ActualWeight": 0.09973740446915288,
+      "TargetShares": 0,
+      "ActualShares": 711,
+      "RebalanceDelta": -711,
+      "ResidualCash": 701657.11452125,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-10-28",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.15024381280310245,
+      "ActualWeight": 0.20012120119991225,
+      "TargetShares": 1043,
+      "ActualShares": 1390,
+      "RebalanceDelta": -347,
+      "ResidualCash": 200356.4275475,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-28",
+      "Instrument": "2fdf4b87-62bc-8c82-cf7c-85f3ec977022",
+      "TargetWeight": 0,
+      "ActualWeight": 0.19998357559627636,
+      "TargetShares": 0,
+      "ActualShares": 1688,
+      "RebalanceDelta": -1688,
+      "ResidualCash": 200356.4275475,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-10-28",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.15024381280310245,
+      "ActualWeight": 0.20087047441622116,
+      "TargetShares": 1225,
+      "ActualShares": 1639,
+      "RebalanceDelta": -414,
+      "ResidualCash": 200356.4275475,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-03",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.15173084761454997,
+      "TargetShares": 1374,
+      "ActualShares": 1043,
+      "RebalanceDelta": 331,
+      "ResidualCash": 701761.0506375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-03",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.15209390468699424,
+      "TargetShares": 1610,
+      "ActualShares": 1225,
+      "RebalanceDelta": 385,
+      "ResidualCash": 701761.0506375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-04",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.100132822548137,
+      "ActualWeight": 0.20031833208428496,
+      "TargetShares": 686,
+      "ActualShares": 1374,
+      "RebalanceDelta": -688,
+      "ResidualCash": 604913.18881625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-04",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0.100132822548137,
+      "ActualWeight": 0.20021295810826306,
+      "TargetShares": 805,
+      "ActualShares": 1610,
+      "RebalanceDelta": -805,
+      "ResidualCash": 604913.18881625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-10",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10124782603689333,
+      "TargetShares": 1355,
+      "ActualShares": 686,
+      "RebalanceDelta": 669,
+      "ResidualCash": 805827.29239875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-10",
+      "Instrument": "3a1b0ab9-640f-03db-b4e2-b20df40dbda3",
+      "TargetWeight": 0,
+      "ActualWeight": 0.10060232884973867,
+      "TargetShares": 0,
+      "ActualShares": 805,
+      "RebalanceDelta": -805,
+      "ResidualCash": 805827.29239875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-10",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1536,
+      "ActualShares": 0,
+      "RebalanceDelta": 1536,
+      "ResidualCash": 805827.29239875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-10",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1686,
+      "ActualShares": 0,
+      "RebalanceDelta": 1686,
+      "ResidualCash": 805827.29239875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-11",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.1001321854741502,
+      "ActualWeight": 0.20065719265088866,
+      "TargetShares": 676,
+      "ActualShares": 1355,
+      "RebalanceDelta": -679,
+      "ResidualCash": 301820.15422,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-11",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.1001321854741502,
+      "ActualWeight": 0.20038945439198796,
+      "TargetShares": 766,
+      "ActualShares": 1534,
+      "RebalanceDelta": -768,
+      "ResidualCash": 301820.15422,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-11",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "TargetWeight": 0.1001321854741502,
+      "ActualWeight": 0.1997464658020246,
+      "TargetShares": 842,
+      "ActualShares": 1680,
+      "RebalanceDelta": -838,
+      "ResidualCash": 301820.15422,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-17",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10120004725034705,
+      "TargetShares": 1335,
+      "ActualShares": 676,
+      "RebalanceDelta": 659,
+      "ResidualCash": 704730.8500825,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-17",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10113313686657244,
+      "TargetShares": 1514,
+      "ActualShares": 766,
+      "RebalanceDelta": 748,
+      "ResidualCash": 704730.8500825,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-17",
+      "Instrument": "ed9ad251-bc27-2a51-19cd-40da1cde5192",
+      "TargetWeight": 0,
+      "ActualWeight": 0.10033637316264803,
+      "TargetShares": 0,
+      "ActualShares": 842,
+      "RebalanceDelta": -842,
+      "ResidualCash": 704730.8500825,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-18",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.10012485844031886,
+      "ActualWeight": 0.20009988311007798,
+      "TargetShares": 666,
+      "ActualShares": 1333,
+      "RebalanceDelta": -667,
+      "ResidualCash": 505099.7806075,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-18",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.10012485844031886,
+      "ActualWeight": 0.2003995506511975,
+      "TargetShares": 756,
+      "ActualShares": 1514,
+      "RebalanceDelta": -758,
+      "ResidualCash": 505099.7806075,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-24",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10096766733005114,
+      "TargetShares": 1319,
+      "ActualShares": 666,
+      "RebalanceDelta": 653,
+      "ResidualCash": 807264.060805,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-24",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10092282937055005,
+      "TargetShares": 1498,
+      "ActualShares": 756,
+      "RebalanceDelta": 742,
+      "ResidualCash": 807264.060805,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-24",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1785,
+      "ActualShares": 0,
+      "RebalanceDelta": 1785,
+      "ResidualCash": 807264.060805,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-11-25",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.07510303834598887,
+      "ActualWeight": 0.19977053546676607,
+      "TargetShares": 494,
+      "ActualShares": 1316,
+      "RebalanceDelta": -822,
+      "ResidualCash": 404199.56120125,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-25",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.07510303834598887,
+      "ActualWeight": 0,
+      "TargetShares": 618,
+      "ActualShares": 0,
+      "RebalanceDelta": 618,
+      "ResidualCash": 404199.56120125,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-25",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.07510303834598887,
+      "ActualWeight": 0.2001311223215528,
+      "TargetShares": 562,
+      "ActualShares": 1498,
+      "RebalanceDelta": -936,
+      "ResidualCash": 404199.56120125,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-11-25",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "TargetWeight": 0.07510303834598887,
+      "ActualWeight": 0.20092264897959217,
+      "TargetShares": 666,
+      "ActualShares": 1783,
+      "RebalanceDelta": -1117,
+      "ResidualCash": 404199.56120125,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-01",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.07555305469662225,
+      "TargetShares": 1307,
+      "ActualShares": 494,
+      "RebalanceDelta": 813,
+      "ResidualCash": 706175.58291875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-01",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.07557618226257215,
+      "TargetShares": 1635,
+      "ActualShares": 618,
+      "RebalanceDelta": 1017,
+      "ResidualCash": 706175.58291875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-01",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.07541814684765318,
+      "TargetShares": 1490,
+      "ActualShares": 562,
+      "RebalanceDelta": 928,
+      "ResidualCash": 706175.58291875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-01",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.07676547859094679,
+      "TargetShares": 1735,
+      "ActualShares": 666,
+      "RebalanceDelta": 1069,
+      "ResidualCash": 706175.58291875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-02",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.10004873367803929,
+      "ActualWeight": 0.20021298389965012,
+      "TargetShares": 653,
+      "ActualShares": 1307,
+      "RebalanceDelta": -654,
+      "ResidualCash": 202374.2375775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-02",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.10004873367803929,
+      "ActualWeight": 0.2004574183566901,
+      "TargetShares": 816,
+      "ActualShares": 1635,
+      "RebalanceDelta": -819,
+      "ResidualCash": 202374.2375775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-02",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.10004873367803929,
+      "ActualWeight": 0.19967010895537465,
+      "TargetShares": 745,
+      "ActualShares": 1487,
+      "RebalanceDelta": -742,
+      "ResidualCash": 202374.2375775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-02",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "TargetWeight": 0.10004873367803929,
+      "ActualWeight": 0.20004935821259942,
+      "TargetShares": 864,
+      "ActualShares": 1729,
+      "RebalanceDelta": -865,
+      "ResidualCash": 202374.2375775,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-08",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10057952093419009,
+      "TargetShares": 1298,
+      "ActualShares": 653,
+      "RebalanceDelta": 645,
+      "ResidualCash": 605945.24855875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-08",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10132892635777709,
+      "TargetShares": 1610,
+      "ActualShares": 816,
+      "RebalanceDelta": 794,
+      "ResidualCash": 605945.24855875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-08",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0.10009454688418709,
+      "TargetShares": 1488,
+      "ActualShares": 745,
+      "RebalanceDelta": 743,
+      "ResidualCash": 605945.24855875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-08",
+      "Instrument": "e08db3a6-c1a4-b8a8-ba4b-b24820010a8d",
+      "TargetWeight": 0,
+      "ActualWeight": 0.10058312520836409,
+      "TargetShares": 0,
+      "ActualShares": 864,
+      "RebalanceDelta": -864,
+      "ResidualCash": 605945.24855875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-08",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "TargetWeight": 0.2,
+      "ActualWeight": 0,
+      "TargetShares": 1472,
+      "ActualShares": 0,
+      "RebalanceDelta": 1472,
+      "ResidualCash": 605945.24855875,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-09",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.10001736386520016,
+      "ActualWeight": 0.20023910684256305,
+      "TargetShares": 648,
+      "ActualShares": 1298,
+      "RebalanceDelta": -650,
+      "ResidualCash": 101081.54150625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-09",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.10001736386520016,
+      "ActualWeight": 0.200266960396675,
+      "TargetShares": 802,
+      "ActualShares": 1606,
+      "RebalanceDelta": -804,
+      "ResidualCash": 101081.54150625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-09",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.10001736386520016,
+      "ActualWeight": 0.19940371389327963,
+      "TargetShares": 744,
+      "ActualShares": 1484,
+      "RebalanceDelta": -740,
+      "ResidualCash": 101081.54150625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-09",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "TargetWeight": 0.10001736386520016,
+      "ActualWeight": 0.20022912978908353,
+      "TargetShares": 734,
+      "ActualShares": 1471,
+      "RebalanceDelta": -737,
+      "ResidualCash": 101081.54150625,
+      "Reason": "RISK_REDUCTION_TARGET"
+    },
+    {
+      "Date": "2020-12-15",
+      "Instrument": "0bc61a62-d9e8-76f6-f945-a2de6e204f87",
+      "TargetWeight": 0.1862,
+      "ActualWeight": 0.10028452742467492,
+      "TargetShares": 1203,
+      "ActualShares": 648,
+      "RebalanceDelta": 555,
+      "ResidualCash": 606360.24559375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-15",
+      "Instrument": "3e817e1f-7330-beb3-e4d1-bc8b1dfaf017",
+      "TargetWeight": 0.1862,
+      "ActualWeight": 0.10168412570989717,
+      "TargetShares": 1468,
+      "ActualShares": 802,
+      "RebalanceDelta": 666,
+      "ResidualCash": 606360.24559375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-15",
+      "Instrument": "94388d89-68f2-2141-d184-9e17d3db2454",
+      "TargetWeight": 0.1862,
+      "ActualWeight": 0.09962269140071814,
+      "TargetShares": 1390,
+      "ActualShares": 744,
+      "RebalanceDelta": 646,
+      "ResidualCash": 606360.24559375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-15",
+      "Instrument": "a71dca05-0c3e-2b55-f648-a41fd29ab305",
+      "TargetWeight": 0.1862,
+      "ActualWeight": 0,
+      "TargetShares": 1543,
+      "ActualShares": 0,
+      "RebalanceDelta": 1543,
+      "ResidualCash": 606360.24559375,
+      "Reason": "SCHEDULED_TARGET"
+    },
+    {
+      "Date": "2020-12-15",
+      "Instrument": "f6ed726f-f634-ec0b-4fb1-e2fbc14321ab",
+      "TargetWeight": 0.1862,
+      "ActualWeight": 0.1001778166600659,
+      "TargetShares": 1364,
+      "ActualShares": 734,
+      "RebalanceDelta": 630,
+      "ResidualCash": 606360.24559375,
+      "Reason": "SCHEDULED_TARGET"
+    }
+  ],
+  "PortfolioDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269",
+  "Reconciled": true,
+  "CoreChecks": [
+    "partial fills do not inflate cycles",
+    "exact initial allocation",
+    "flat zero-cost equity accounting",
+    "open holdings do not count closed cycle",
+    "one fully closed position cycle",
+    "T+2 sale settlement",
+    "unsettled cash not spendable",
+    "unsettled receivable remains equity",
+    "volume partial fill",
+    "persistent order expiry",
+    "partial fill cash never negative",
+    "whole lot allocation blocks insufficient capital",
+    "inline dividend double count blocked",
+    "dividend entitlement before payment",
+    "dividend actual payment and income once",
+    "cash dividend no duplicate payment",
+    "stock dividend receivable valuation",
+    "stock dividend basis conservation",
+    "sell before stock dividend payment preserves receivable basis",
+    "stock receivable keeps position cycle open",
+    "split quantity and basis",
+    "stock entitlement basis ledger",
+    "allocation executable EqualWeight",
+    "allocation executable ScoreWeighted",
+    "allocation executable RankWeighted",
+    "allocation executable InverseVolatility",
+    "volatility allocation fails closed before lookback",
+    "allocation executable RiskBudget",
+    "volatility allocation fails closed before lookback"
+  ]
+}

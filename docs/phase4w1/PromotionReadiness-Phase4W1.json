@@ -1,0 +1,88 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Gates": [
+    {
+      "Name": "FormulaIntegrity",
+      "Status": "REVIEW_REQUIRED",
+      "Reason": "Unchanged Candidate-v1 formula identity; same-SHA regression receipt required",
+      "EvidenceDigest": "81C788B359568B2B058EC92EDFE2F30A3593D7C2A23B3BE8C126BA026D06CBFB"
+    },
+    {
+      "Name": "ProviderRights",
+      "Status": "BLOCKED",
+      "Reason": "No independent current ACQUIRE/STORE/RESEARCH/REDISTRIBUTE approvals for this research scope",
+      "EvidenceDigest": "F5137C23266597C3E78C4C19BB980D4A3064328AA11D998FA8C51F332BF1AC28"
+    },
+    {
+      "Name": "HistoricalPITDataset",
+      "Status": "BLOCKED",
+      "Reason": "Synthetic fixture is not real historical constituent and publication evidence",
+      "EvidenceDigest": "F5137C23266597C3E78C4C19BB980D4A3064328AA11D998FA8C51F332BF1AC28"
+    },
+    {
+      "Name": "FullComponentCoverage",
+      "Status": "NOT_RUN",
+      "Reason": "Real component dataset remains unapproved; original blocked calibrations retained",
+      "EvidenceDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419"
+    },
+    {
+      "Name": "RealBaseline",
+      "Status": "NOT_RUN",
+      "Reason": "Synthetic Legacy comparison does not establish a real baseline",
+      "EvidenceDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419"
+    },
+    {
+      "Name": "WeightAndParameterStability",
+      "Status": "REVIEW_REQUIRED",
+      "Reason": "Post-hoc development diagnostics do not establish generalization",
+      "EvidenceDigest": "1F707958EC9AAD6DFC46A4B4808119CEA88E94F44272B4397584BE1B58BAFA56"
+    },
+    {
+      "Name": "ValidTradeSamples",
+      "Status": "BLOCKED",
+      "Reason": "INSUFFICIENT_TRADES",
+      "EvidenceDigest": "B8AC4647DC84C52240E99E6F31478E50C9FDFB18A55C1B306DA0F14B7A8EF269"
+    },
+    {
+      "Name": "PortfolioAccountingAndCorporateActions",
+      "Status": "BLOCKED",
+      "Reason": "Synthetic accounting only; independent real archive unavailable",
+      "EvidenceDigest": "C89A93E7818BA18F95762B796674DE37DAF425847734CC085BF8FF8621575355"
+    },
+    {
+      "Name": "ChampionChallenger",
+      "Status": "SYNTHETIC_ONLY",
+      "Reason": "Actual unchanged legacy calculators; one preregistered development fold, not real OOS",
+      "EvidenceDigest": "E51B7F647D240BE299B82A7F21F93C0DF1E1A5B296F1650FD5218B3358E1785A"
+    },
+    {
+      "Name": "IndependentOOS",
+      "Status": "NOT_RUN",
+      "Reason": "Real OOS not authorized; historical 126-day synthetic result not rerun",
+      "EvidenceDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C"
+    },
+    {
+      "Name": "ShadowAndProductAcceptance",
+      "Status": "NOT_RUN",
+      "Reason": "No real shadow execution or product acceptance evidence",
+      "EvidenceDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419"
+    },
+    {
+      "Name": "IndependentPromotionApprovalAndRollback",
+      "Status": "BLOCKED",
+      "Reason": "No independent promotion approval; Legacy remains active",
+      "EvidenceDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419"
+    }
+  ],
+  "CandidatePrimary": "DENIED_NOT_PROMOTED",
+  "Phase5": "LOCKED",
+  "Decision": "DENIED; synthetic engineering and successful tests cannot satisfy independent real-data/research/promotion gates"
+}

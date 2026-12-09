@@ -19,7 +19,7 @@ with sync_playwright() as pw:
  page.goto(base+'/Account/Login');page.get_by_role('button',name='開啟本機合成研究預覽').click();page.wait_for_url('**/StockAnalysis/ScoringExecution')
  check(any(c['name']=='WorkJournal.LocalGuest.335' and c['httpOnly'] for c in ctx.cookies()),'isolated 335 HttpOnly cookie')
  page.goto(base+'/StockAnalysis/ModelResearch');panel=page.locator('[data-model-research]')
- check(panel.get_by_role('tab').count()==8,'eight research tabs')
+ check(panel.get_by_role('tablist',name='模型研究工作台').get_by_role('tab').count()==8,'eight research tabs')
  for tab in ['overview','weights','backtests','folds','regimes','thresholds','comparison','oos']:
   panel.locator('[data-model-tab="'+tab+'"]').click()
   page.wait_for_function('document.querySelector("[data-model-status]").textContent.startsWith("已讀取")',timeout=120000)

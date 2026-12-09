@@ -1,0 +1,2412 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Weights": [
+    {
+      "WeightSetId": "weight-0E407BCD13B2612EB965605E",
+      "Weights": [
+        20,
+        10,
+        15,
+        30,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.71827460524638,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.041722088513498,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.08177244267360546,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22830338266384778,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-1AA0E9E92DA64B54256CABBE",
+      "Weights": [
+        5,
+        5,
+        5,
+        15,
+        35,
+        35
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.9447545206798,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.5234916991569434,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.275,
+      "EffectiveComponentCount": 3.6363636363636362,
+      "BootstrapLower": {
+        "Value": 0.15979834119369002,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.3529120588713612,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-1D871964E120370DA560F514",
+      "Weights": [
+        20,
+        25,
+        20,
+        15,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.46566186640193,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9155884334660604,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.19,
+      "EffectiveComponentCount": 5.2631578947368425,
+      "BootstrapLower": {
+        "Value": 0.13107314197430475,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2894047812652464,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-2BE5AC830B0015BD67C7EB62",
+      "Weights": [
+        25,
+        20,
+        10,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.81259888561718,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9071070245948163,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.185,
+      "EffectiveComponentCount": 5.405405405405405,
+      "BootstrapLower": {
+        "Value": 0.07319381200195153,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22942653276955602,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-3078F79AD4B393F4320360A2",
+      "Weights": [
+        25,
+        10,
+        10,
+        35,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 73.7509044044963,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.7783425813314793,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.225,
+      "EffectiveComponentCount": 4.444444444444445,
+      "BootstrapLower": {
+        "Value": 0.016911286388030574,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.17280248820946495,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-35944DEBA2FAC3EE6484F210",
+      "Weights": [
+        25,
+        15,
+        20,
+        15,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.57390153645471,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.6816996989507578,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.18,
+      "EffectiveComponentCount": 5.555555555555555,
+      "BootstrapLower": {
+        "Value": 0.09812977719954465,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2598583102943568,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-4515C2A4713528CA40A18099",
+      "Weights": [
+        25,
+        20,
+        15,
+        15,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.71071240000975,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.773864479260557,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.18,
+      "EffectiveComponentCount": 5.555555555555555,
+      "BootstrapLower": {
+        "Value": 0.09364327532932185,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.25512075134168155,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-47A7024F78454EC4AC2AAB7B",
+      "Weights": [
+        30,
+        15,
+        15,
+        15,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.56245658605627,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.29617293864885,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.19,
+      "EffectiveComponentCount": 5.2631578947368425,
+      "BootstrapLower": {
+        "Value": 0.06624146202634575,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2250538705480566,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-494A189D15CE9F3283BF04E9",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.54263629007319,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.7440977794830372,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.185,
+      "EffectiveComponentCount": 5.405405405405405,
+      "BootstrapLower": {
+        "Value": 0.06583997397950886,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22055517157261342,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-5EE002F10E0FA1560B1886D3",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        35,
+        20
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 78.27260201927233,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.423222627211283,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.1827573589201496,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.32908196454708083,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-64F79F2FA5876F99F687E8D1",
+      "Weights": [
+        25,
+        20,
+        10,
+        25,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.18871695359572,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.951073575335427,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.2,
+      "EffectiveComponentCount": 5,
+      "BootstrapLower": {
+        "Value": 0.06871340868433892,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2183922182468694,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-67A0F1A33638E511322FC8E0",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        25,
+        25
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.62982780667551,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.1183881016102086,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.255,
+      "EffectiveComponentCount": 3.9215686274509802,
+      "BootstrapLower": {
+        "Value": 0.12021975117905351,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2763142380874939,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-6FCCFB9D97660D1B8F8BEFDD",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        30,
+        25
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.50535380511629,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.278841763221186,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.25,
+      "EffectiveComponentCount": 4,
+      "BootstrapLower": {
+        "Value": 0.1565610261831192,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.3135164254350301,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-70B4311045DB00C239F9981F",
+      "Weights": [
+        20,
+        15,
+        20,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.83725736667101,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8893005542583285,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.175,
+      "EffectiveComponentCount": 5.714285714285714,
+      "BootstrapLower": {
+        "Value": 0.11168076109936576,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.26179256789721905,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-7253E6FEE4FA0F17B21B30EF",
+      "Weights": [
+        5,
+        5,
+        5,
+        25,
+        25,
+        35
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.62767044196781,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.887471967550003,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.255,
+      "EffectiveComponentCount": 3.9215686274509802,
+      "BootstrapLower": {
+        "Value": 0.09881789721906001,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.29284538136282323,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-72A95E91B12204CD9A96E8FC",
+      "Weights": [
+        30,
+        15,
+        10,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.91245252035453,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.4061553981718384,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.0510743616848268,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.20539721906000977,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-7412F0241419BD557EA1C0B4",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.7691975195414,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.7601183589838008,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.2,
+      "EffectiveComponentCount": 5,
+      "BootstrapLower": {
+        "Value": 0.06761160351276631,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.21361400227679297,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-78AB55D3EFC8A0FF038951D9",
+      "Weights": [
+        25,
+        10,
+        15,
+        30,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.45648407020003,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8316068550146747,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.205,
+      "EffectiveComponentCount": 4.878048780487805,
+      "BootstrapLower": {
+        "Value": 0.033533907952512605,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.1852435355342332,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-797A620176B62C70C82885AF",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        20,
+        30
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.92859589904825,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.4655065697111014,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.07608655879004717,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.24995731013172873,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-79FA8C09A5B22656BBF609E9",
+      "Weights": [
+        30,
+        10,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.95615881406083,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.2754317091118512,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.05627439421044072,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.20690762725646447,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-7AA42EC3E1F285C0D0963DE3",
+      "Weights": [
+        25,
+        10,
+        20,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.45579290090421,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.5427878300945745,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.185,
+      "EffectiveComponentCount": 5.405405405405405,
+      "BootstrapLower": {
+        "Value": 0.08721031875101642,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.23673259879655228,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-7CA906E489B7035953DAF31C",
+      "Weights": [
+        25,
+        15,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.15960652913645,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9125004318987755,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.18,
+      "EffectiveComponentCount": 5.555555555555555,
+      "BootstrapLower": {
+        "Value": 0.08444767441860465,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2342199951211579,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-8399EE28EA3DB28359DE456A",
+      "Weights": [
+        30,
+        15,
+        15,
+        20,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.59573435479916,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.3881287121413846,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.03851642543503009,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.19295718816067653,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-83A351CBF495CC4406EAFEAC",
+      "Weights": [
+        20,
+        15,
+        5,
+        30,
+        15,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.91550179665963,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8685262798878546,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.2,
+      "EffectiveComponentCount": 5,
+      "BootstrapLower": {
+        "Value": 0.05270165880630997,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.20810497641892992,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-8714A484B58D03A20438AAB6",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        20,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.88171581519921,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.170778766459932,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.2,
+      "EffectiveComponentCount": 5,
+      "BootstrapLower": {
+        "Value": 0.0868718490811514,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2299154334038055,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-8913B9C6AF221A62FF8C36ED",
+      "Weights": [
+        30,
+        10,
+        5,
+        35,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 73.08473917437757,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.6602478560629492,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.245,
+      "EffectiveComponentCount": 4.081632653061225,
+      "BootstrapLower": {
+        "Value": -0.017662424784517808,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.13726317287363798,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-8A84902127F7C131F12D20AC",
+      "Weights": [
+        5,
+        5,
+        5,
+        20,
+        35,
+        30
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 78.16948618436494,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.337873880840752,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.16958245243128964,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.3498475361847455,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-9006832E1B9593AE377F5166",
+      "Weights": [
+        30,
+        5,
+        10,
+        35,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 73.01755345312209,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.4793112632834027,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.245,
+      "EffectiveComponentCount": 4.081632653061225,
+      "BootstrapLower": {
+        "Value": -0.008161896243291592,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.14678402992356482,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-920A377CD68713F08486BDBC",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.81951057857538,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.751662604665314,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.185,
+      "EffectiveComponentCount": 5.405405405405405,
+      "BootstrapLower": {
+        "Value": 0.06772341031061961,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22231968612782566,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-953EBCEAAC790DCE22735E0E",
+      "Weights": [
+        5,
+        5,
+        5,
+        25,
+        35,
+        25
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 78.44412433691006,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.5889331782488414,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.255,
+      "EffectiveComponentCount": 3.9215686274509802,
+      "BootstrapLower": {
+        "Value": 0.17931269312083264,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.33946068466417306,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-9787566EF7F314639E677EF5",
+      "Weights": [
+        20,
+        15,
+        10,
+        30,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.15517491423972,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8498967253717329,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.06938323304602374,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.21956822247519922,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-99F997847FEB2B4BFCAF6A78",
+      "Weights": [
+        20,
+        15,
+        10,
+        25,
+        15,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.73758668851195,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.006085054336237,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.18,
+      "EffectiveComponentCount": 5.555555555555555,
+      "BootstrapLower": {
+        "Value": 0.07298036266059522,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.23062693120832656,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-99FD28D6E2963B615FC39D5B",
+      "Weights": [
+        25,
+        15,
+        20,
+        20,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.52490983048627,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.760521824659211,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.19,
+      "EffectiveComponentCount": 5.2631578947368425,
+      "BootstrapLower": {
+        "Value": 0.09515266710034152,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.23966600260204912,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-9B613B210F6649EED0556613",
+      "Weights": [
+        25,
+        10,
+        10,
+        30,
+        10,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.30452846766303,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.7218696020517281,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.205,
+      "EffectiveComponentCount": 4.878048780487805,
+      "BootstrapLower": {
+        "Value": 0.015026833631484795,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.1758202553260693,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-9E9B6BA580A65FFDE04FBB1D",
+      "Weights": [
+        25,
+        15,
+        10,
+        25,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 74.88267125510815,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.7571244728559032,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.19,
+      "EffectiveComponentCount": 5.2631578947368425,
+      "BootstrapLower": {
+        "Value": 0.05588307041795414,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.20866502683363147,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-A50B025E0E176432423A6E72",
+      "Weights": [
+        25,
+        15,
+        10,
+        20,
+        15,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.25508953450317,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8233964508062084,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.18,
+      "EffectiveComponentCount": 5.555555555555555,
+      "BootstrapLower": {
+        "Value": 0.055495812327207676,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22286957228817694,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-A6A8C0D1FD83F8090FD17F06",
+      "Weights": [
+        20,
+        15,
+        15,
+        20,
+        15,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.43688738781266,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.259034353429698,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.17,
+      "EffectiveComponentCount": 5.882352941176471,
+      "BootstrapLower": {
+        "Value": 0.08995771670190275,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.25314278744511304,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-A80608B528846CA068A1DC55",
+      "Weights": [
+        25,
+        15,
+        15,
+        25,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.61683534683038,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9517544931527953,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.077804317775248,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.22396121320539925,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-B23499E4CD98B57CE631ADB6",
+      "Weights": [
+        20,
+        10,
+        10,
+        15,
+        15,
+        30
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.23648894904213,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.366412052278798,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.195,
+      "EffectiveComponentCount": 5.128205128205129,
+      "BootstrapLower": {
+        "Value": 0.04044458448528216,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2456995039843877,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-B25F80A467340B02F5EA4F73",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        15,
+        35
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.05447002492238,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.832381307772562,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.275,
+      "EffectiveComponentCount": 3.6363636363636362,
+      "BootstrapLower": {
+        "Value": 0.025042689868271264,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.225372011709221,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-BD94C2E0C32934CB4C06C614",
+      "Weights": [
+        20,
+        20,
+        15,
+        20,
+        15,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.72717849205725,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9572877912558804,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.175,
+      "EffectiveComponentCount": 5.714285714285714,
+      "BootstrapLower": {
+        "Value": 0.1067165392746788,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2594802000325256,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-CA9488B009C3486DC19BBAD8",
+      "Weights": [
+        5,
+        5,
+        5,
+        25,
+        30,
+        30
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.61543267973003,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.7334968768957593,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.25,
+      "EffectiveComponentCount": 4,
+      "BootstrapLower": {
+        "Value": 0.14559989429175477,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.31609611318913644,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-DC47937C8585686BAA26109D",
+      "Weights": [
+        5,
+        5,
+        5,
+        20,
+        30,
+        35
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.16210693570662,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.6803582235679144,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.13720726947471135,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.3232669946332737,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-E356149CD17E2E0700E23C62",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        30,
+        20
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 77.49557784364993,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.9772689903535414,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.1596519759310457,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.304527158887624,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-F02776862FFA4B0608FE2D86",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        20,
+        35
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 75.68595227641242,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.99629649459756,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.26,
+      "EffectiveComponentCount": 3.8461538461538463,
+      "BootstrapLower": {
+        "Value": 0.056290657017401206,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2565752561392096,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-F1260E810AA8F1ACA995FD1F",
+      "Weights": [
+        5,
+        5,
+        5,
+        35,
+        35,
+        15
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 78.45091611003471,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.8948055823697891,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.275,
+      "EffectiveComponentCount": 3.6363636363636362,
+      "BootstrapLower": {
+        "Value": 0.1811046511627907,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.3226388437144251,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-F8564FC2CCBD7EF7D25ACC87",
+      "Weights": [
+        25,
+        20,
+        15,
+        20,
+        15,
+        5
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.10949675518947,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.5808744148269098,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.19,
+      "EffectiveComponentCount": 5.2631578947368425,
+      "BootstrapLower": {
+        "Value": 0.08840766791348187,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2341966173361522,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-FA849163F7808B2A5ED1C69C",
+      "Weights": [
+        30,
+        10,
+        10,
+        30,
+        10,
+        10
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 73.45367873599935,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 1.70487615553973,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.22,
+      "EffectiveComponentCount": 4.545454545454546,
+      "BootstrapLower": {
+        "Value": -0.002061310782241015,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.15318039518620913,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    },
+    {
+      "WeightSetId": "weight-FD8A3EF218E194C173DD0E00",
+      "Weights": [
+        5,
+        5,
+        5,
+        30,
+        25,
+        30
+      ],
+      "Folds": 4,
+      "FoldMean": {
+        "Value": 76.99886901084079,
+        "Reason": null
+      },
+      "FoldDeviation": {
+        "Value": 2.6437709638818143,
+        "Reason": null
+      },
+      "WorstFoldReturn": {
+        "Value": 0,
+        "Reason": null
+      },
+      "Concentration": 0.25,
+      "EffectiveComponentCount": 4,
+      "BootstrapLower": {
+        "Value": 0.1116350219547894,
+        "Reason": null
+      },
+      "BootstrapUpper": {
+        "Value": 0.2865161001788909,
+        "Reason": null
+      },
+      "RobustObjective": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_VALID_TRADE_FOLDS"
+      },
+      "ValidTradeFolds": 0,
+      "SampleReasons": [
+        "F1:INSUFFICIENT_TRADES",
+        "F2:INSUFFICIENT_TRADES",
+        "F3:COMPLETED_NO_TRADES",
+        "F4:COMPLETED_NO_TRADES"
+      ],
+      "Status": "INSUFFICIENT_TRADES",
+      "ProtocolDigest": "3A324F51C8D13607569A6574FF1AECADEE63ED7150C7860A4D01F2A55439A33F"
+    }
+  ],
+  "Regimes": [
+    {
+      "WeightSetId": "weight-953EBCEAAC790DCE22735E0E",
+      "Regime": "Sideways/LowVolatility",
+      "Samples": 300,
+      "MeanRankIc": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_REGIME_DATA"
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-953EBCEAAC790DCE22735E0E",
+      "Regime": "Bull/LowVolatility",
+      "Samples": 1212,
+      "MeanRankIc": {
+        "Value": 0.2548652897490107,
+        "Reason": null
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-5EE002F10E0FA1560B1886D3",
+      "Regime": "Sideways/LowVolatility",
+      "Samples": 168,
+      "MeanRankIc": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_REGIME_DATA"
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-5EE002F10E0FA1560B1886D3",
+      "Regime": "Bear/LowVolatility",
+      "Samples": 528,
+      "MeanRankIc": {
+        "Value": 0.23844448234692137,
+        "Reason": null
+      },
+      "WorstConditionalReturn": {
+        "Value": 0.01600653375,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-5EE002F10E0FA1560B1886D3",
+      "Regime": "Bull/LowVolatility",
+      "Samples": 60,
+      "MeanRankIc": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_REGIME_DATA"
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-1D871964E120370DA560F514",
+      "Regime": "Sideways/LowVolatility",
+      "Samples": 108,
+      "MeanRankIc": {
+        "Value": null,
+        "Reason": "INSUFFICIENT_REGIME_DATA"
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    },
+    {
+      "WeightSetId": "weight-1D871964E120370DA560F514",
+      "Regime": "Bear/LowVolatility",
+      "Samples": 648,
+      "MeanRankIc": {
+        "Value": 0.29638009049773756,
+        "Reason": null
+      },
+      "WorstConditionalReturn": {
+        "Value": 0,
+        "Reason": null
+      }
+    }
+  ],
+  "EligiblePareto": [],
+  "Digest": "1F707958EC9AAD6DFC46A4B4808119CEA88E94F44272B4397584BE1B58BAFA56",
+  "Interpretation": "Development diagnostics only; legacy quality values remain descriptive. Inadequate trade folds cannot produce a valid robust objective."
+}

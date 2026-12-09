@@ -1,0 +1,32 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Policy": {
+    "Version": "DailyHistoricalRisk-v1",
+    "Lookback": 60,
+    "MinimumObservations": 40,
+    "Confidence": 0.95,
+    "MaxExposure": 0.95,
+    "MaxPosition": 0.2,
+    "MaxSector": 0.4,
+    "MaxDrawdown": 0.2,
+    "MaxParticipation": 0.01,
+    "ReduceOnBreach": true
+  },
+  "RegisteredAt": "2026-12-08T16:25:38.3381884+00:00",
+  "Stages": [
+    "Order-time cash/position/exposure checks",
+    "Target allocation position/sector/exposure caps",
+    "Daily market-value breaches",
+    "Next-session reduction target",
+    "Actual order attempts and fills"
+  ],
+  "Definitions": "Portfolio simple daily returns; population SD annualized sqrt(252); historical loss quantile and tail mean; zero floors for loss measures; null plus reason for incomplete valuation/history. CashRatio is settled spendable cash, not unsettled proceeds. LiquidityRisk is liquidation sessions at registered participation."
+}

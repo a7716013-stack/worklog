@@ -1,0 +1,21 @@
+{
+  "Version": "3.3.6",
+  "CodeCommitSha": "0000000000000000000000000000000000000000",
+  "SourceStatus": "UNCOMMITTED_WORKING_TREE",
+  "RunId": "61587933-ad40-4432-b6cb-07120a4de77e",
+  "EvidenceClass": "Synthetic engineering; no real market validation",
+  "OutputDigest": "A64BD66B9628E43B24738B2FF52FC7AC7D6D71FD711825CB933192C604B4AE75",
+  "OriginalReportDigest": "935DE9E3472F092EC27388778CB479A0E36EAAF297970351C1F65F656BFA4419",
+  "OriginalOosDigest": "79E552DBA8E91E312F4F0E0919FBC79F692A83B51CDBC8C4F0EC35C41DD2C84C",
+  "ExportedAt": "2026-12-09T17:44:54.423991+00:00",
+  "Status": "IMPLEMENTED_LOCAL_VERIFIED_EXTERNAL_GATES_BLOCKED",
+  "CorePassed": 77,
+  "ApiSqlPassed": 883,
+  "ResearchBrowser": 40,
+  "OriginalEvidenceUnchanged": true,
+  "RealResearch": "NOT_RUN",
+  "CandidatePrimary": "DENIED_NOT_PROMOTED",
+  "Phase5": "LOCKED",
+  "Git": "Feature branch phase4w1-research-hardening-336; actual commit/release receipt recorded separately",
+  "Deployment": "Authorized by user; requires same-SHA CI and live version verification"
+}

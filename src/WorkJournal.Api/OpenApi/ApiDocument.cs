@@ -79,6 +79,8 @@ public static class ApiDocument
                 // Correct numeric shape for the newly exposed scope without rewriting legacy published schemas.
                 if(type==typeof(WorkJournal.Application.Research.PilotScope)&&p.PropertyType==typeof(long))field=new JsonObject {["type"]="integer",["format"]="int64"};
                 if((type==typeof(WorkJournal.Domain.Research.ResearchPosition)||type==typeof(WorkJournal.Domain.Research.TradeLedgerEntry))&&p.PropertyType==typeof(long))field=new JsonObject {["type"]="integer",["format"]="int64"};
+                if(type==typeof(WorkJournal.Domain.Research.RebalanceRow)&&p.PropertyType==typeof(long))field=new JsonObject {["type"]="integer",["format"]="int64"};
+                if(type==typeof(WorkJournal.Domain.Research.DailyRisk)&&p.Name=="Sectors")field=new JsonObject {["type"]="object",["additionalProperties"]=Schema(typeof(decimal?),schemas)};
                 if(new NullabilityInfoContext().Create(p).ReadState==NullabilityState.Nullable)field["nullable"]=true;
                 var optional=p.GetCustomAttribute<WorkJournal.Api.Contracts.ApiOptionalAttribute>() is not null ||
                     p.GetCustomAttribute<System.Text.Json.Serialization.JsonIgnoreAttribute>()?.Condition == System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull;
