@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -88,6 +88,14 @@
       "sourceStatus": "UNCOMMITTED_WORKING_TREE",
       "logSha256": "09d0e8903a09db10e28ba3d4eac4f59e3016cc1c8747b83037f4b9949e786f17",
       "passed": 98
+    },
+    "phase4w2-exact-integration.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T14:20:31.291044+00:00",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+      "sourceStatus": "EXACT_GITHUB_ARCHIVE",
+      "logSha256": "edfc4768f3e9b15797d05ee59e7032997d5b2407153ea04f468beef8f50582c6",
+      "passed": 122
     },
     "phase4w2-historical-hardening-replay.exit.json": {
       "exitCode": 0,
@@ -518,7 +526,7 @@
       "evidenceFiles": [
         "Phase4W1Prerequisite-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -533,7 +541,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -548,7 +556,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -563,7 +571,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -577,7 +585,7 @@
       "evidenceFiles": [
         "Phase4W1Prerequisite-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -592,7 +600,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -607,7 +615,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -622,7 +630,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -637,7 +645,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -652,7 +660,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -667,7 +675,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -682,7 +690,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -697,7 +705,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -712,7 +720,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -727,7 +735,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -742,7 +750,7 @@
         "RegressionReport-Phase4W2.json",
         "OperatorAuthorizationContract-Phase4W2.md"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -757,7 +765,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -772,7 +780,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -787,7 +795,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -802,7 +810,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -817,7 +825,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -832,7 +840,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -847,7 +855,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -862,7 +870,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -877,7 +885,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -892,7 +900,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -907,7 +915,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -922,7 +930,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -937,7 +945,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -952,7 +960,7 @@
         "RegressionReport-Phase4W2.json",
         "CorporateActionVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -967,7 +975,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -982,7 +990,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -997,7 +1005,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1012,7 +1020,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1027,7 +1035,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1042,7 +1050,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1057,7 +1065,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1072,7 +1080,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1087,7 +1095,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1102,7 +1110,7 @@
         "RegressionReport-Phase4W2.json",
         "StatisticalValidity-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1118,7 +1126,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1134,7 +1142,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1150,7 +1158,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1166,7 +1174,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1182,7 +1190,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1198,7 +1206,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1214,7 +1222,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1230,7 +1238,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1246,7 +1254,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1262,7 +1270,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1278,7 +1286,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1294,7 +1302,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1310,7 +1318,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1326,7 +1334,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1340,7 +1348,7 @@
       "evidenceFiles": [
         "Phase4W1Prerequisite-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1354,7 +1362,7 @@
       "evidenceFiles": [
         "Phase4W1Prerequisite-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1368,7 +1376,7 @@
       "evidenceFiles": [
         "Phase4W1Prerequisite-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1384,7 +1392,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1400,7 +1408,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1416,7 +1424,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1432,7 +1440,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1448,7 +1456,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1464,7 +1472,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1480,7 +1488,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1496,7 +1504,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1512,7 +1520,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1528,7 +1536,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1544,7 +1552,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1560,7 +1568,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1576,7 +1584,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1592,7 +1600,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1608,7 +1616,7 @@
         "HoldoutOverlapVerification-Phase4W2.json",
         "RegressionReport-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1624,7 +1632,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1640,7 +1648,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1656,7 +1664,7 @@
         "LocalGuestAcceptance-Phase4W2.json",
         "FinalReleaseVerification-Phase4W2.json"
       ],
-      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
       "executedAt": "2026-12-13T03:43:39.500364+00:00",
       "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
       "realMarketValidation": "NOT_RUN"
@@ -1725,5 +1733,5 @@
     "status": "PASS"
   },
   "realResearchExecuted": false,
-  "documentDigest": "2CCEF5603479F3415DFE5B8CC28BDFB3CDD430B369403D1629A244E8F766C2AD"
+  "documentDigest": "3933D2E671164A0E6379C4DF5D309272E72E798A535F0307051BAF3E8FD8B82E"
 }

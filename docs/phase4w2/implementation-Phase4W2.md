@@ -1,6 +1,6 @@
 # implementation — Phase 4W.2
 
-Implementation identity: `UNCOMMITTED_WORKING_TREE`. Generated 2026-12-13T14:09:34.203897+00:00.
+Implementation identity: `37c7baf8f3d47761e16b45c07a3b86de7829b2af`. Generated 2026-12-13T14:20:31.396176+00:00.
 
 Implemented controlled development, independent review/freeze and one-shot OOS using existing V2 accounting, calibration, weight search and Legacy formulas. Current rights and immutable archive/manifest checks fail closed. Readiness is based on saved evidence/current trusted configuration rather than a mutable status flag. Development, Comparison and OOS retain the registered execution identity.
 

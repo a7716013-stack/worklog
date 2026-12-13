@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -42,5 +42,5 @@
     "successful OOS cannot be repeated",
     "OOS unseal callback executes exactly once"
   ],
-  "documentDigest": "AB544D1C28975A6E9AE2E517287C2A55A651D2E342EBC3283CB4D25E743EAA3E"
+  "documentDigest": "EDAC8EBF91BF86D2E33BC6E63AB0CB73E28BCB5EC21696D664DE4409709109CF"
 }

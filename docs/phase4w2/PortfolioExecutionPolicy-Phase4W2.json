@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -26,5 +26,5 @@
   },
   "settlement": "Versioned registration; no invented reuse of unsettled cash",
   "fractional": "Fail closed without independent settlement evidence",
-  "documentDigest": "A90ED38124F3DB159BAF0979D14D82A3A14BF0C843414D85B1AD05A478E4A5D5"
+  "documentDigest": "89D9A477A4E9A7B16C38F3795D548AB8512894E424A25FD465C5D0FEBBF2FEA4"
 }

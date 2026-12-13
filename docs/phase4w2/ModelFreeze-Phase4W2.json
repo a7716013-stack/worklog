@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -28,5 +28,5 @@
     "holdout reservation",
     "reviewer receipt"
   ],
-  "documentDigest": "CF05B55DCD4E74DF42CD8FCBF5668704CB541B6A2E6EAEDEF40ED1530F317C4F"
+  "documentDigest": "179E547AD4F384F75630BD1250AC2AC043DD115C7FC58A755DB1CB5A488F6F5C"
 }

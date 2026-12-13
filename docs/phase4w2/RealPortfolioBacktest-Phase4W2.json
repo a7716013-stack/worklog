@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -24,5 +24,5 @@
     "Approved historical PIT dataset, benchmark, universe and execution archives absent",
     "Independent corporate-action source approval absent"
   ],
-  "documentDigest": "7C974DEBA70703D132E17904F06270135EAAD45797455C5CFA0C45804D285BDB"
+  "documentDigest": "0476F21EAE636BE9706A575DEE4AD5170325B28C319C1098967E595E5E64B1F2"
 }

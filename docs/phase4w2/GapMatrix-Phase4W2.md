@@ -1,6 +1,6 @@
 # GapMatrix — Phase 4W.2
 
-Implementation identity: `UNCOMMITTED_WORKING_TREE`. Generated 2026-12-13T14:09:34.203897+00:00.
+Implementation identity: `37c7baf8f3d47761e16b45c07a3b86de7829b2af`. Generated 2026-12-13T14:20:31.396176+00:00.
 
 Implemented: policy floor; named evidence gates; pinned independent grants; PIT execution/universe/benchmark lineage; shared V2 development/comparison/OOS; global atomic holdout reservation; immutable replay; read APIs and UI.
 

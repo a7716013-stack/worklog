@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -63,5 +63,5 @@
     "RealApproved JSON cannot manufacture transient corporate action capability",
     "development cannot lower sample floor"
   ],
-  "documentDigest": "53DF112F0F530024A89A746CE589AB7846C80A1DAAE96D1A5650084B77958058"
+  "documentDigest": "E8AC0D13D0DA805507BD5DD45969A9F27C4A4E8F95A8AE57471035466D2532ED"
 }

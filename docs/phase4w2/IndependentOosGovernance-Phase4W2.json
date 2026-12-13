@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -27,5 +27,5 @@
     "Post-execution current rights",
     "No automatic promotion"
   ],
-  "documentDigest": "43A89629F449E0BFC5493FAF14C6179E3B630DE6D3B6A00C1C33450120D083BD"
+  "documentDigest": "4E46DBC4FCA31C0ACDBFEA07B0ACE43AF020B5FDDCC7C12B4AD3371EC51C61B6"
 }

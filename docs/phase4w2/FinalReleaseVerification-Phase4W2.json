@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -302,8 +302,116 @@
     "packageSha256": "b3674d64ad2e7930fab1111ef60db342f593c85972390602d7f22f27ec17fbac"
   },
   "currentRelease": {
-    "status": "PENDING_SAME_SHA_CI_AND_LIVE_DEPLOYMENT",
-    "deployed": false
+    "status": "EXACT_SOURCE_AND_CI_PASSED_DEPLOYMENT_PENDING",
+    "deployed": false,
+    "implementationSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+    "ci": {
+      "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+      "conclusion": "success",
+      "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201",
+      "id": 49119922201,
+      "jobs": [
+        {
+          "name": "v3-pit-dataset",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098645851"
+        },
+        {
+          "name": "v3-research",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646070"
+        },
+        {
+          "name": "v2-foundation",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646080"
+        },
+        {
+          "name": "legacy-fast",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646089"
+        },
+        {
+          "name": "v3-model",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646101"
+        },
+        {
+          "name": "legacy-sql",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646104"
+        },
+        {
+          "name": "v3-authority",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646117"
+        },
+        {
+          "name": "build",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646144"
+        },
+        {
+          "name": "v3-closure",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646170"
+        },
+        {
+          "name": "v3-authority-resolution",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646181"
+        },
+        {
+          "name": "v2-evidence",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646184"
+        },
+        {
+          "name": "api-contract",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646193"
+        },
+        {
+          "name": "v3-component-dataset",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646252"
+        },
+        {
+          "name": "v3-real-data-contract",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151098646260"
+        },
+        {
+          "name": "legacy-golden-master",
+          "conclusion": "success",
+          "head_sha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/49119922201/job/151100935783"
+        }
+      ]
+    },
+    "exactIntegration": {
+      "exitCode": 0,
+      "at": "2026-12-13T14:20:31.291044+00:00",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+      "sourceStatus": "EXACT_GITHUB_ARCHIVE",
+      "logSha256": "edfc4768f3e9b15797d05ee59e7032997d5b2407153ea04f468beef8f50582c6",
+      "passed": 122
+    },
+    "finalReceipt": "After publication, artifacts/release337-verification.json records final documentation commit, deployment and live checks. This committed snapshot precedes deployment."
   },
-  "documentDigest": "7D01A89ED75C168635B64EE57C4C8DCB25221869FC63B0C65B37B3C411B07535"
+  "documentDigest": "7D91134C2A765F99A44B40DD8FA4D92EC27006D6A9E4EAA82074C0FCAE8CF19B"
 }

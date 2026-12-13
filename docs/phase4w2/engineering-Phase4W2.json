@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -88,6 +88,14 @@
       "sourceStatus": "UNCOMMITTED_WORKING_TREE",
       "logSha256": "09d0e8903a09db10e28ba3d4eac4f59e3016cc1c8747b83037f4b9949e786f17",
       "passed": 98
+    },
+    "phase4w2-exact-integration.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T14:20:31.291044+00:00",
+      "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+      "sourceStatus": "EXACT_GITHUB_ARCHIVE",
+      "logSha256": "edfc4768f3e9b15797d05ee59e7032997d5b2407153ea04f468beef8f50582c6",
+      "passed": 122
     },
     "phase4w2-historical-hardening-replay.exit.json": {
       "exitCode": 0,
@@ -435,5 +443,5 @@
     "Approved historical PIT dataset, benchmark, universe and execution archives absent",
     "Independent corporate-action source approval absent"
   ],
-  "documentDigest": "A6665353324DFB97E9EC73ECB5F2DD13B8D1C4250CCA4CEB1F567B6B2087029D"
+  "documentDigest": "9859B54B0A99FB4FCBB5A2F6B27739F432B5FF28535818FC0353FE54BDD65F45"
 }

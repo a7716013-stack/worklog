@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -92,5 +92,5 @@
     "TradeSampleValidity",
     "ComparisonCohortIntegrity"
   ],
-  "documentDigest": "2184974F2ED7F03751DFB67502CB76601E5AC252D8C0D69493944ABBA7CE3574"
+  "documentDigest": "B7DFECB1BEF170FDBFDDD109A099D34198D4B24178ED74B7A5808F12139E2286"
 }

@@ -1,8 +1,8 @@
 {
   "version": "3.3.7",
   "phase": "4W.2",
-  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
-  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "codeCommitSha": "37c7baf8f3d47761e16b45c07a3b86de7829b2af",
+  "generatedAt": "2026-12-13T14:20:31.396176+00:00",
   "candidatePrimary": "DENIED_NOT_PROMOTED",
   "phase5": "LOCKED",
   "limitations": {
@@ -271,5 +271,5 @@
     }
   },
   "defaultSyntheticMarketData": false,
-  "documentDigest": "691BCF0603214914DB0BD6A13027166D969A21FEB992960B32E762B42F894A28"
+  "documentDigest": "E53EC840698E09D025E9F3089D9BEA51B9041E886D430011302FC0C70FAC58C9"
 }
