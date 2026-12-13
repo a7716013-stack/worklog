@@ -1,0 +1,388 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "VERIFIED",
+  "baseline": {
+    "at": "2026-12-11T17:57:08.042234+00:00",
+    "baseline": "f61df8de457ca9a284d102647c0759f53436d2ca",
+    "differences": [],
+    "gitMode": "Git executable unavailable; exact source archive comparison and GitHub APIs; local index not asserted",
+    "smoke": {
+      "at": "2026-12-09T18:06:33.560672+00:00",
+      "version": "3.3.6",
+      "sourceSha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+      "url": "https://worklog.ork-ournal.workers.dev",
+      "health": {
+        "status": "ok",
+        "version": "3.3.6",
+        "commitSha": "f61df8de457ca9a284d102647c0759f53436d2ca"
+      },
+      "checks": [
+        {
+          "name": "public version and exact same-CI SHA",
+          "passed": true
+        },
+        {
+          "name": "Google login page loads",
+          "passed": true
+        },
+        {
+          "name": "production has no local guest controls",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/scoring/execution/readiness",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/scoring/execution/snapshots",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/scoring/execution/research",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/component-runs/overview",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/component-runs",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/model-runs/overview",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/model-runs",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/model-runs/61587933-ad40-4432-b6cb-07120a4de77e/risk-exposure",
+          "passed": true
+        },
+        {
+          "name": "anonymous denied /api/v1/research/model-runs/61587933-ad40-4432-b6cb-07120a4de77e/promotion-readiness",
+          "passed": true
+        },
+        {
+          "name": "protected page ScoringExecution",
+          "passed": true
+        },
+        {
+          "name": "protected page ComponentResearch",
+          "passed": true
+        },
+        {
+          "name": "protected page ModelResearch",
+          "passed": true
+        },
+        {
+          "name": "deployed resource matches scoring-execution.js",
+          "passed": true
+        },
+        {
+          "name": "deployed resource matches component-research.js",
+          "passed": true
+        },
+        {
+          "name": "deployed resource matches model-research.js",
+          "passed": true
+        },
+        {
+          "name": "production OpenAPI remains disabled by existing configuration",
+          "passed": true
+        }
+      ],
+      "realGoogleLogin": "NOT_AUTOMATED",
+      "realResearch": "NOT_RUN",
+      "packageSha256": "b3674d64ad2e7930fab1111ef60db342f593c85972390602d7f22f27ec17fbac"
+    },
+    "sourceFiles": {
+      "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\manifest.json": "399c64ccc22fce2006161171e738bc08d13d1a8692821c11a0806c0785f4b298",
+      "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\report.json": "71e4f99fd8c983e252c6931c09518bf5d6772b542ff2e7d34bd3babac33667d8",
+      "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\request.json": "ed84a55d9b3ab7a212f6b59fb87ad6dfbe84048ba1522daa3a5a0472288bca8d",
+      "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\manifest.json": "817f5364eab6aba381f1f95f4fcb14c9d04c6e9255b0225e5b46f50b45bbf2f7",
+      "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\registration.json": "a167c2e9182e5bb9a9937a2a66413833a83343425346dacb2f1f533ea4149a54",
+      "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\report.json": "c5ad55e3e5fe111646db252d90265c8067603c8803fa9c0edd21bd00543e9757",
+      "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\freeze.json": "b818dbd5d9fb38769e7eb6991575981d1663a542d295500012d09acc0993d430",
+      "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\manifest.json": "1c420d800653086ee82ec3131f1746eba6c87ef0cdf44761aebb0848400dc93a",
+      "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\reservation.json": "de6d678062a09c6290e03485f4495bbb7c70256d89838ef1e2845230c5caee73",
+      "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\result.json": "ab8c54eef01b3aa6d0a3dcced52ee63548c76c907ae350a2a99736a6958397ac"
+    },
+    "documents": {
+      "docs\\phase4w\\APIContractChange-Phase4W.md": "57606be199d57a34b0d6f82a0e48d5c24bdcbbcf73126e8bac5f67b1f6d7c1b6",
+      "docs\\phase4w\\Audit-Phase4W.md": "a2f0ab27058b4b51eb700a099ea23f8ecd7c60260efdceeecb6b57b8ade8ddc5",
+      "docs\\phase4w\\CalibrationDiagnostics-Phase4W.json": "e060387409974e13c91aa4edd5dade67e0df9b8eac054110e98634ebcc302f81",
+      "docs\\phase4w\\CandidateSelection-Phase4W.json": "cea0ddd50e43cb07fa33722a8d852179fe9367c1f0daa1fc310e8d9297879cac",
+      "docs\\phase4w\\DataActivation-Phase4W.json": "4380dedc74478597d7721915d6ee577b16a387ebf5343bc6c58d8c96b3bda06b",
+      "docs\\phase4w\\engineering-Phase4W.json": "7356535ab69ed42d6361171333b26a5c68e54bc38fa1b60885180f65f662f8ff",
+      "docs\\phase4w\\ExecutionCostPolicy-Phase4W.json": "4cce681805c193066c2478de8d848199f62c7c83a9295b20138aeb725fdaddc4",
+      "docs\\phase4w\\GapMatrix-Phase4W.md": "87ca71a8da1c40bc85ba3e8ddcfb2f9bcc052ddaeee47d2bd8cf1d1089a56018",
+      "docs\\phase4w\\implementation-Phase4W.md": "d9450d1e6534ffbfd12a1eb5a981a31846e637dd1d0e732bf151ccea684d686c",
+      "docs\\phase4w\\IndependentOOS-Phase4W.json": "290ef090282963dbbe78fa74336abdff8687e8a773cae7423e67d40b921eba23",
+      "docs\\phase4w\\LocalGuestAcceptance-Phase4W.json": "f5f692c2a4dd8484e9f426403e2b78dc84cc47a786a5e25b943a655c957974a4",
+      "docs\\phase4w\\MarketRegimeAnalysis-Phase4W.json": "195ee6c44ab45852cfa2bda64bfe07f2d6b063d796b079b524df588bec8f80be",
+      "docs\\phase4w\\ModelComparison-Phase4W.json": "18a9c0ca1d76f3b6bc212db9f8274b26295f85a1af3529b3a915969e34b16581",
+      "docs\\phase4w\\ModelFreeze-Phase4W.json": "8dda3a9de2ab498270fa094de91b7d2ca58523089ca035c9ae4fc40191e7cb98",
+      "docs\\phase4w\\ModelRegistry-Phase4W.json": "883f23465b62c558d312e27f8dc9d08a9d11c2e4181a95d3f266691865cf8837",
+      "docs\\phase4w\\MultiObjectiveEvaluation-Phase4W.json": "1741ead36fd0d6382546a3f7c65a41ee6e4671bed0c744e5230ea6acb3ce0792",
+      "docs\\phase4w\\PortfolioAccountingVerification-Phase4W.json": "776f8857a3c22a58fc1abe090f9bc9bbc6e05dfb1947e6c602dcbaf6547afab7",
+      "docs\\phase4w\\PortfolioBacktestArchitecture-Phase4W.md": "6260710d3527df64cc9dbe4e13acd6d72817355a21c5704fa347215e8da2a2e0",
+      "docs\\phase4w\\PortfolioBacktestResults-Phase4W.json": "3e4a122a1e9b8aa189d7a063e77a2e66b69605f9c0283c62e84e00224252fd44",
+      "docs\\phase4w\\PromotionReadiness-Phase4W.json": "848392c2e27dc6a31990639b1eadab1b47427cce0441b59933d099e112ecfafe",
+      "docs\\phase4w\\RegressionReport-Phase4W.json": "0ea6e43a2b072759aac9a7f344875532e2eef306edddcbc20c2c7709ce2e5823",
+      "docs\\phase4w\\ReuseMatrix-Phase4W.md": "bc6878872adad3b30bfc7ac01278ec6790c5a10359256b5a69ae54aed4b16714",
+      "docs\\phase4w\\RollbackPlan-Phase4W.md": "dbff8795a12340cf68e34843f14c41d6c273abb0c088d8e2c152f61e96242f4e",
+      "docs\\phase4w\\SourceManifest-Phase4W.json": "1521055a98abd636b2da19d949775c55e787b9150bbc770d28a2e5a01c77adc1",
+      "docs\\phase4w\\Specification-Phase4W.md": "6fed03c5b672e0978d831f458d33862d8016ef43f950409da732980a2d8f5831",
+      "docs\\phase4w\\ThresholdResearch-Phase4W.json": "24d83b06a1faf0cf9fe8a0ef70cb451c6f26c0f68c47ed7aaae9f759205d2a4d",
+      "docs\\phase4w\\WalkForwardProtocol-Phase4W.md": "a8839154992de1dc6918b2145398a85e96f6ce75f3f24e4ad2161945dfac55fd",
+      "docs\\phase4w\\WalkForwardResults-Phase4W.json": "e7060022c5ea1e94b1c3287becfe9827e98fcbcb878fda41c9d6de7ed7891c77",
+      "docs\\phase4w\\WeightOptimization-Phase4W.json": "66b18f2ced16cdc2db5c3ea0dff403333401a358642d6fbb7d2b756b950f90c2",
+      "docs\\phase4w\\WeightSearchProtocol-Phase4W.md": "3ad70ebcbff62eb3ecbbf5da82460d02f18a67c5bfc85c3aa58c87363977fb0d",
+      "docs\\phase4w\\WeightSetManifest-Phase4W.json": "b8815d32c5ebfe8ba812df8c3bcb6cfdb90df81303f9e493ca8617527961b26e",
+      "docs\\phase4w1\\APIContractChange-Phase4W1.md": "dcd3069ad1306f276f170bac72fd28866157c9f0a689e5b6513eaa7604761413",
+      "docs\\phase4w1\\BoundarySensitivity-Phase4W1.json": "d4ac50778853913c7abc18784246199c6463f31d2858522e3cc653ac938ee3da",
+      "docs\\phase4w1\\ChampionChallenger-Phase4W1.json": "2dc24726ff57078edde38e15050234b95b3591dcbb70fef41ba0bb7ada00f196",
+      "docs\\phase4w1\\CorporateActionContract-Phase4W1.md": "023759f89ee8cf981e43a24f678601d087d3c0e928c74071aff540e316df7040",
+      "docs\\phase4w1\\CorporateActionVerification-Phase4W1.json": "b6bfa67203ba3cbc22970035a0c8a81856c00fff3a46b149ba413ae0cdef4dd7",
+      "docs\\phase4w1\\CostStress-Phase4W1.json": "ad8bc0ed1acd149c9489eb379e31ae98837ca2dc08dbe18ec14baf6b5833ebd5",
+      "docs\\phase4w1\\DataAuthority-Phase4W1.json": "577a27e8e9c95d5d5ec1a607cd511a5d8cbfc08541bfca74d7d5b40f32ca789d",
+      "docs\\phase4w1\\DatasetReadiness-Phase4W1.json": "cc2e93fad39aec511d2af9547ebdfbc86a5cfdd898b517b577f8a36d7dade2c4",
+      "docs\\phase4w1\\engineering-Phase4W1.json": "40570aadc8a30261529c4f8e832e1da6e402ede3bb434591bb5973c1908d622e",
+      "docs\\phase4w1\\ExecutionFunnel-Phase4W1.json": "88e720e039537429ad1ead1868f461c8bed894ec9456456ee10e5382e2567d68",
+      "docs\\phase4w1\\GapMatrix-Phase4W1.md": "e4fa8652d3908da237c4d1880f6912d793ddf3bd14062d0d5af8c87d7fb27570",
+      "docs\\phase4w1\\implementation-Phase4W1.md": "69fb22b5018db933d61e6a4a046292a93dec63ddaa9ce78f05d586bf21af2c8c",
+      "docs\\phase4w1\\LocalGuestAcceptance-Phase4W1.json": "a00580c59fb5b555b61eebc44662e818801bb574b16207d461ad9631958194f3",
+      "docs\\phase4w1\\OosGovernance-Phase4W1.json": "7e8a4eef8ea9fb1b6c2a5a7846c97b57ba8f135a1e44348934804d0a6117ff93",
+      "docs\\phase4w1\\PilotProposal-Phase4W1.json": "94bcc486d3412cff863f35635bdcdc05e3a44b29d372ae8ef017bcdce8371317",
+      "docs\\phase4w1\\PortfolioAccounting-Phase4W1.json": "15300dacb28f90a8d14343a92f985a83d0ee17de303c98592f0496ae17ea94db",
+      "docs\\phase4w1\\PortfolioRebalance-Phase4W1.md": "c297fd889af6e89832dd950fc58d9853f1ee605620487a1b9fa3960a0b18bded",
+      "docs\\phase4w1\\PromotionReadiness-Phase4W1.json": "7278495582b981d95f624ba06bdbf0e30522e5006ab94051848e2e0a98ba9960",
+      "docs\\phase4w1\\RegressionReport-Phase4W1.json": "491f084cdd2d4370634517e0e820e276153e4ca303930f2eb27e0443a39f8a67",
+      "docs\\phase4w1\\RejectionDiagnostics-Phase4W1.json": "1d55775fbf7a4282b99418beae9756024a276591e629d2ba2e32bf72eee312bf",
+      "docs\\phase4w1\\ReuseMatrix-Phase4W1.md": "87f8a0e8139967c7b4eb7b92b8c41c2ffdb63122d01276e4136d03b8ef4031dd",
+      "docs\\phase4w1\\RiskExposure-Phase4W1.json": "9ea9d4041a1c025aca77e472a37f2b9bfeebcf0be438a6e85ca7c58564bef21b",
+      "docs\\phase4w1\\RiskPolicy-Phase4W1.json": "8cbf8a7763899101e7a471a0005e83eecb251be26ca67c1cf11b7d64f9ad9585",
+      "docs\\phase4w1\\RobustObjective-Phase4W1.json": "acfc2381cbeb6bd28e6defaff9a641cea8575ddf6b376f2314b04ab2ae2f5cb4",
+      "docs\\phase4w1\\RollbackPlan-Phase4W1.md": "a501acef8caa57b0a6e78e66ee253003a24d1b0abb2812a53036d1566174b690",
+      "docs\\phase4w1\\ScoreDistribution-Phase4W1.json": "d7bd170bd6eb936f994e8c36c29b5f563915b59ad90942156f5e0ac3a9a313be",
+      "docs\\phase4w1\\SourceManifest-Phase4W1.json": "f7b73f77ae58dac48c01ede2ac281ba33223b96948792443e39b6ad3772a582c",
+      "docs\\phase4w1\\Specification-Phase4W1.md": "2fd1f393dc2166fe116389faea398008628311f42d61242aa3fb8469d4e8e92e",
+      "docs\\phase4w1\\TradeSamplePolicy-Phase4W1.json": "7d4c031aeda7bd5f720f28b370b77acfa8440ae11176d3cd5daad4ea5b567649",
+      "docs\\phase4w1\\WeightStability-Phase4W1.json": "ef0ca92a51c6a3b9cb94f15a27adb414b03ef7b5d8010144425e10cb0505ec9d",
+      "docs\\phase4w1\\ZeroTradeRootCause-Phase4W1.md": "1fd3c7339c3b58ae7fbe88889951b78de0451a4daf6a0fc0b8f113ce19b96e17"
+    }
+  },
+  "githubCi": [
+    {
+      "runId": 48366069654,
+      "total": 15,
+      "jobs": [
+        {
+          "name": "v3-model",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257393"
+        },
+        {
+          "name": "legacy-fast",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257738"
+        },
+        {
+          "name": "v3-closure",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257927"
+        },
+        {
+          "name": "v2-foundation",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257962"
+        },
+        {
+          "name": "build",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258012"
+        },
+        {
+          "name": "v3-pit-dataset",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258081"
+        },
+        {
+          "name": "v2-evidence",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258082"
+        },
+        {
+          "name": "api-contract",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258096"
+        },
+        {
+          "name": "legacy-sql",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258118"
+        },
+        {
+          "name": "v3-real-data-contract",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258251"
+        },
+        {
+          "name": "v3-authority",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258269"
+        },
+        {
+          "name": "v3-authority-resolution",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258305"
+        },
+        {
+          "name": "v3-component-dataset",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258307"
+        },
+        {
+          "name": "v3-research",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525259023"
+        },
+        {
+          "name": "legacy-golden-master",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148528229443"
+        }
+      ]
+    },
+    {
+      "runId": 48369029438,
+      "total": 15,
+      "jobs": [
+        {
+          "name": "v3-model",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535809662"
+        },
+        {
+          "name": "v2-foundation",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535809982"
+        },
+        {
+          "name": "legacy-sql",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810124"
+        },
+        {
+          "name": "v3-closure",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810218"
+        },
+        {
+          "name": "v2-evidence",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810224"
+        },
+        {
+          "name": "v3-authority",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810235"
+        },
+        {
+          "name": "v3-research",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810263"
+        },
+        {
+          "name": "build",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810298"
+        },
+        {
+          "name": "api-contract",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810308"
+        },
+        {
+          "name": "legacy-fast",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810312"
+        },
+        {
+          "name": "v3-component-dataset",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810324"
+        },
+        {
+          "name": "v3-real-data-contract",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810458"
+        },
+        {
+          "name": "v3-pit-dataset",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810479"
+        },
+        {
+          "name": "v3-authority-resolution",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810561"
+        },
+        {
+          "name": "legacy-golden-master",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148539458242"
+        }
+      ]
+    }
+  ],
+  "documentDigest": "C4314EBEB0BC806AE54037E2D6793229BF9D270E2A0B76055A4F7A9562476898"
+}

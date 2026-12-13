@@ -6,13 +6,20 @@ public sealed record CorporateActionRecord(string Id,string Instrument,string Ki
 public sealed record CorporateActionArchive(string Version,string EvidenceClass,CorporateActionRecord[] Actions,string Digest);
 public static class CorporateActionValidation
 {
+    private static readonly System.Runtime.CompilerServices.ConditionalWeakTable<CorporateActionArchive,object> ApprovedInstances=new();
+    // Only the trusted Application adapter may construct this transient capability after current authority and archive checks.
+    // Deserializing a RealApproved label cannot recreate it.
+    internal static CorporateActionArchive CreateApproved(CorporateActionRecord[] actions) {
+        Validate(actions);var archive=new CorporateActionArchive("CorporateActionArchive-v1","RealApproved",actions,"");
+        archive=archive with{Digest=ResearchMath.Digest(archive)};ApprovedInstances.Add(archive,new object());return archive;
+    }
     public static CorporateActionArchive Create(string evidenceClass,CorporateActionRecord[] actions) {
         if(evidenceClass!="Synthetic")throw new InvalidOperationException("INDEPENDENT_APPROVED_CORPORATE_ACTION_SOURCE_REQUIRED");
         Validate(actions);var archive=new CorporateActionArchive("CorporateActionArchive-v1",evidenceClass,actions,"");
         return archive with{Digest=ResearchMath.Digest(archive)};
     }
     public static void Require(CorporateActionArchive archive) {
-        if(archive.EvidenceClass!="Synthetic"||archive.Digest!=ResearchMath.Digest(archive with{Digest=""}))throw new InvalidDataException("CORPORATE_ACTION_ARCHIVE_NOT_APPROVED_OR_TAMPERED");
+        if((archive.EvidenceClass!="Synthetic"&&!ApprovedInstances.TryGetValue(archive,out _))||archive.Digest!=ResearchMath.Digest(archive with{Digest=""}))throw new InvalidDataException("CORPORATE_ACTION_ARCHIVE_NOT_APPROVED_OR_TAMPERED");
         Validate(archive.Actions);
     }
     private static void Validate(CorporateActionRecord[] actions) {

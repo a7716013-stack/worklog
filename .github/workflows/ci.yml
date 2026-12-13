@@ -218,6 +218,9 @@ jobs:
           dotnet run --project tests/Phase4VChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4v.log
           dotnet run --project tests/Phase4WChecks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4w.log
           dotnet run --project tests/Phase4W1Checks -c Release -p:SourceRevisionId="$EXPECTED_SHA" 2>&1 | tee evidence/phase4w1.log
+          dotnet run --project tests/Phase4W2Checks -c Release -p:SourceRevisionId="$EXPECTED_SHA" -- --integration 2>&1 | tee evidence/phase4w2.log
+          python3 scripts/verify-phase4w2.py Cli 2>&1 | tee evidence/phase4w2-cli.log
+          cp artifacts/phase4w2-cli.json evidence/phase4w2-cli.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:

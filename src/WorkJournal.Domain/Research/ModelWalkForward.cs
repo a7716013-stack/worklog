@@ -75,6 +75,21 @@ public static class ModelWalkForward
     }
     public static ModelResearchReport Run(ModelResearchInput input,bool currentRightsValidated=false,CancellationToken cancellationToken=default)
     {
+        if(input.EvidenceClass=="RealApproved")throw new InvalidOperationException("CONTROLLED_REAL_RESEARCH_WORKFLOW_REQUIRED");
+        return RunCore(input,currentRightsValidated,cancellationToken,null);
+    }
+    public static ModelResearchReport RunControlled(ModelResearchInput input,ControlledDevelopmentContext context,CancellationToken cancellationToken=default)
+    {
+        TradeSamplePolicyFloor.RequirePolicyFloor(context.Protocol.Samples);context.Protocol.Validate();
+        if(context.Partitions.Status!="READY"||context.Partitions.IndependentOos is null||context.Partitions.Folds.Length<input.Protocol.MinimumFolds)
+            throw new InvalidOperationException("INSUFFICIENT_REGISTERED_PARTITIONS");
+        var last=context.Partitions.Folds.Max(f=>f.Validation.End);
+        if(input.Observations.Any(r=>r.Date>last||r.LabelEnd>last&&r.Outcome.HasValue)||input.Bars.Any(b=>b.Date>last))
+            throw new InvalidOperationException("SEALED_OOS_MUST_NOT_ENTER_DEVELOPMENT");
+        return RunCore(input,true,cancellationToken,context);
+    }
+    private static ModelResearchReport RunCore(ModelResearchInput input,bool currentRightsValidated,CancellationToken cancellationToken,ControlledDevelopmentContext? context)
+    {
         cancellationToken.ThrowIfCancellationRequested();
         if(input.RunId==Guid.Empty||input.CodeCommitSha.Length!=40||!input.CodeCommitSha.All(Uri.IsHexDigit)||string.IsNullOrWhiteSpace(input.WorkingTreeDigest)||
             input.EvidenceClass is not ("Synthetic" or "RealApproved")||input.Protocol.RegisteredAt>=input.StartedAt||input.Hypothesis.CreatedAt>input.Protocol.RegisteredAt||
@@ -89,7 +104,7 @@ public static class ModelWalkForward
         if(input.Observations.Any(r=>!indexes.ContainsKey(r.Date)||r.Outcome.HasValue&&r.LabelEnd is null||
             r.LabelEnd is {} end&&(indexes[r.Date]+input.Protocol.Horizon>=input.Sessions.Length||input.Sessions[indexes[r.Date]+input.Protocol.Horizon]!=end)))
             throw new ArgumentException("OUTCOME_HORIZON_OR_CALENDAR_MISMATCH");
-        var partitions=Partition(input.Protocol,input.Sessions);var results=new List<ModelFoldResult>();
+        var partitions=context?.Partitions??Partition(input.Protocol,input.Sessions);var results=new List<ModelFoldResult>();
         foreach(var fold in partitions.Folds) {
             cancellationToken.ThrowIfCancellationRequested();
             var train=Rows(input.Observations,fold.Train);
@@ -105,15 +120,26 @@ public static class ModelWalkForward
                 var signals=validation.Select(r=>new ModelSignal(r.Date,r.Instrument,w.Score(r.Components),r.Components[5],r.SwingEligible,r.AvailableAt)).ToArray();
                 var sessions=input.Sessions.Where(d=>d>=fold.Validation.Start&&d<=fold.Validation.End).ToArray();
                 var bars=input.Bars.Where(b=>b.Date>=fold.Validation.Start&&b.Date<=fold.Validation.End).ToArray();
-                var backtest=ResearchPortfolio.Run(input.Strategy,input.Costs,sessions,bars,signals);
+                var hardened=context?.Execute(sessions,bars,signals);
+                var backtest=hardened?.Portfolio??ResearchPortfolio.Run(input.Strategy,input.Costs,sessions,bars,signals);
                 var perf=PortfolioAnalytics.Calculate(backtest,input.Benchmark,input.Strategy.InitialCapital);
                 var metrics=new Dictionary<string,NumericMetric>(perf.Metrics){["RankIC"]=new(predictive.RankIc,predictive.RankIc is null?"INSUFFICIENT":null),
                     ["Coverage"]=new(predictive.Coverage,null),["Stability"]=new(predictive.Stability,predictive.Stability is null?"INSUFFICIENT":null)};
                 var gates=MultiObjectiveEvaluation.RequiredGates.ToDictionary(g=>g,g=>g switch {
                     "ProviderRights" or "DatasetEligibility"=>input.EvidenceClass=="Synthetic"||currentRightsValidated,
                     "ComponentCompleteness"=>predictive.Coverage==1,"SampleSufficiency"=>predictive.PairCount>=input.Protocol.MinimumPairs&&predictive.ValidDates>=input.Protocol.MinimumDates,
-                    "ExecutionCostIntegrity"=>backtest.CostDigest==input.Costs.Digest,"ReplayIntegrity"=>backtest.Digest==ResearchPortfolio.Run(input.Strategy,input.Costs,sessions,bars,signals).Digest,_=>true});
+                    "ExecutionCostIntegrity"=>backtest.CostDigest==input.Costs.Digest,"ReplayIntegrity"=>context is null&&backtest.Digest==ResearchPortfolio.Run(input.Strategy,input.Costs,sessions,bars,signals).Digest,
+                    // Legacy report reproduction only. Controlled 4W2 eligibility uses ResearchGateVerifier instead.
+                    "PitIntegrity" or "PartitionIsolation"=>true,_=>false});
                 string id=fold.Id+"/"+w.Id;candidates.Add(new(id,fold.Id,entry.Method,w,predictive,backtest,perf,MultiObjectiveEvaluation.Evaluate(id,gates,metrics)));
+                if(context is not null) {
+                    var replay=context.Execute(sessions,bars,signals);
+                    var verified=context.Verify(id,fold,predictive,hardened!,replay);
+                    context.Gates.Add(id,verified);
+                    bool eligible=verified.Gates.All(g=>g.Status=="PASS");
+                    var mapped=MultiObjectiveEvaluation.RequiredGates.ToDictionary(g=>g,g=>eligible&&verified.Gates.Single(x=>x.GateCode==(g=="PitIntegrity"?"PITIntegrity":g)).Status=="PASS");
+                    candidates[^1]=candidates[^1] with{Quality=MultiObjectiveEvaluation.Evaluate(id,mapped,metrics)};
+                }
             }
             var selected=searches.SelectMany(s=>s.Attempts).Where(a=>a.Objective.HasValue).OrderByDescending(a=>a.Objective).ThenBy(a=>a.Weights.Id,StringComparer.Ordinal).FirstOrDefault();
             results.Add(new ModelFoldResult(fold,searches,ResearchMath.Digest(new{Train=train,Protocol=input.Protocol,Searches=input.Searches}),candidates.ToArray(),selected?.Weights.Id)
@@ -121,7 +147,9 @@ public static class ModelWalkForward
         }
         var report=new ModelResearchReport(input.RunId,input.EvidenceClass,input.CodeCommitSha,ResearchMath.Digest(input),"",partitions,results.ToArray(),
             MultiObjectiveEvaluation.Pareto(results.SelectMany(f=>f.Candidates).Select(c=>c.Quality).ToArray()),"INSUFFICIENT","NOT_RUN","DENIED_NOT_PROMOTED","LOCKED");
-        report=report with{Diagnostics=input.Diagnostics,Thresholds=ModelResearchAnalysis.Thresholds(input,report),Regimes=ModelResearchAnalysis.Regimes(input,report),Comparison=ModelResearchAnalysis.Compare(report)};
+        // Legacy threshold sweeps use v1 execution. Controlled research runs only its registered V2 policy;
+        // alternative threshold policies must be separately registered, not silently backtested with v1.
+        report=report with{Diagnostics=input.Diagnostics,Thresholds=context is null?ModelResearchAnalysis.Thresholds(input,report):[],Regimes=ModelResearchAnalysis.Regimes(input,report),Comparison=ModelResearchAnalysis.Compare(report)};
         return report with{OutputDigest=ResearchMath.Digest(report)};
     }
 }

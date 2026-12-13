@@ -1,0 +1,886 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "realStatus": "BLOCKED",
+  "realGates": [
+    {
+      "code": "ProviderRights",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "DatasetEligibility",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "PITIntegrity",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "ComponentCompleteness",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "SampleSufficiency",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "PartitionIsolation",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "ExecutionCostIntegrity",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "ReplayIntegrity",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "ExecutionMetadataEligibility",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "CorporateActionEligibility",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "TradeSampleValidity",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    },
+    {
+      "code": "ComparisonCohortIntegrity",
+      "status": "BLOCKED",
+      "reason": "Independent current provider rights and pinned reviewer grants absent"
+    }
+  ],
+  "engineeringEvidenceClass": "Synthetic",
+  "engineeringReportDigest": "B66B19AAB8890B3FA544B3783E5A0BEEEE2422C2174543E1B2F0F2FD80D8EF5E",
+  "engineeringGates": {
+    "F1/weight-7CA906E489B7035953DAF31C": {
+      "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+      "EvidenceClass": "Synthetic",
+      "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+      "Gates": [
+        {
+          "GateCode": "ProviderRights",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ProviderRights",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "59E60BD04403B9184AE3DBC36151DA724E5312BA7F6FB85BDD40D3BADDE2EBF3"
+        },
+        {
+          "GateCode": "DatasetEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/DatasetEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "222AC7A0A1BAEF511365F9DC22B9AEE1BBC8F3EFE81545491169D1090C57175C"
+        },
+        {
+          "GateCode": "PITIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PITIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "3E3E5F0D93CE8712191BFD46119C138DD9715E617474586247BB64CBC30C20B3"
+        },
+        {
+          "GateCode": "ComponentCompleteness",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComponentCompleteness",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "5A73B334E23FC251402CEC5FE7E1E880B3C1F02237555251BB181BD4B7604FD4"
+        },
+        {
+          "GateCode": "SampleSufficiency",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/SampleSufficiency",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "F856B40A7C4DA91A2B95D4821859FFB137DCF8622DB71FBD3E69E40C768220D0"
+        },
+        {
+          "GateCode": "PartitionIsolation",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PartitionIsolation",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "36E0A1312398C75B48A4062FC7F8867C09F53F81A5C3BB79DD8CE569DA104B0D"
+        },
+        {
+          "GateCode": "ExecutionCostIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionCostIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "DFA05D0CAA1FABD235DB82DAAAF52D27C958354C4ECED84E18B6FA6E4F1DF397"
+        },
+        {
+          "GateCode": "ReplayIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ReplayIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "974472A1C46C31E94D3A642BFA8B6BECD95B6167BE2544C90C9D2531C237838A"
+        },
+        {
+          "GateCode": "ExecutionMetadataEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionMetadataEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "B2EEC71766CD7C8E6115D4F7F9666800B08BEEF19B7D941E23CFCA657E7D1184"
+        },
+        {
+          "GateCode": "CorporateActionEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/CorporateActionEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "49E96F5CE1C24DB74F185C2406556906B0FA63270AA67B85ECA5B5A8DE9EBD5E"
+        },
+        {
+          "GateCode": "TradeSampleValidity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/TradeSampleValidity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "C696A01D9A491A14F65E16620526F6B6C47E91DF02EA92BDED6578FCBEDBBB31"
+        },
+        {
+          "GateCode": "ComparisonCohortIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComparisonCohortIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0",
+            "4B790DF39C8142E7EF156E4394EB9356116D6543C618917FD37C129E58D246F0"
+          ],
+          "Digest": "F180C9408E0F6D7D851F3FA4D0DA45DE44C081769D8AE2BDBA02FD7CF76517AE"
+        }
+      ],
+      "Digest": "70D61B4B3DA5EC467AD9245A90BFC254F7ED305E719D5E65BDAA5DE9980D5213"
+    },
+    "F2/weight-7CA906E489B7035953DAF31C": {
+      "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+      "EvidenceClass": "Synthetic",
+      "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+      "Gates": [
+        {
+          "GateCode": "ProviderRights",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ProviderRights",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "F97392D4846F0B6DDF948866109E587A950BC24317304854803C3C8ADED3BA9D"
+        },
+        {
+          "GateCode": "DatasetEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/DatasetEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "7A327D552A946FB9AAA6A9BC8810720BBCBAADDA30CA161FF36ADEEB65A8E918"
+        },
+        {
+          "GateCode": "PITIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PITIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "1EE09017D35D79FC2053F018583D45416B9C4758C445DD5FA68A66E7BF7B6F85"
+        },
+        {
+          "GateCode": "ComponentCompleteness",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComponentCompleteness",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "4E0D70D202E42D37EC721632CE10260ABDA16BED64A0A09DE034FB413DE98BA6"
+        },
+        {
+          "GateCode": "SampleSufficiency",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/SampleSufficiency",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "8A2453EE59C7CBC08995C80AC8FAFB928A5F89A02202D1A7855FA1FBD383985A"
+        },
+        {
+          "GateCode": "PartitionIsolation",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PartitionIsolation",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "2548F7C52F2F869AF1AB14AA8199BB8A7F145B8B6CFD7402076F62C163FAE029"
+        },
+        {
+          "GateCode": "ExecutionCostIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionCostIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "966F2E334715D4C9569AE4A53BA62EDC4F241C4A53D77542F0B9259DFF1EC66E"
+        },
+        {
+          "GateCode": "ReplayIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ReplayIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "33A438BB0D7C311179C68A351F80BDED7C82734773D623307047D4A834DDB067"
+        },
+        {
+          "GateCode": "ExecutionMetadataEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionMetadataEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "675A2DF235F600792EF8E0C3EE8B727F5DCA51EFF1D0ABB2CDC1AE61095C9208"
+        },
+        {
+          "GateCode": "CorporateActionEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/CorporateActionEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "6224E0768562C613B4D75A61674D3049BC5951973D54FCAD90F07AB0E6961CC2"
+        },
+        {
+          "GateCode": "TradeSampleValidity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/TradeSampleValidity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "AABBC5575BBDF63B7D43D4337C1CF3426309B4C8417167A25CDDFBB9E6ED025D"
+        },
+        {
+          "GateCode": "ComparisonCohortIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComparisonCohortIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452",
+            "5CF2680A71F2BD7BCE500AE00A9CD029917FD724E0C2D2FE31747A1825B2D452"
+          ],
+          "Digest": "6F48AE6C33562B260DEC085F4B05749ED43B376B75F2F21FFA4F075EAA6C4FF3"
+        }
+      ],
+      "Digest": "4CD7246F016A3E47987D1EC50DD3A7D075B8E4BE7C71FE8FA1DFFC248F258230"
+    },
+    "F3/weight-7CA906E489B7035953DAF31C": {
+      "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+      "EvidenceClass": "Synthetic",
+      "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+      "Gates": [
+        {
+          "GateCode": "ProviderRights",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ProviderRights",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "DD3A7CA2D023FC6E4063A211429E187881DA564AB48687ED096135F4A4AB838E"
+        },
+        {
+          "GateCode": "DatasetEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/DatasetEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "ECCC5950F5E9D2C25D799224683CCBDDBCD637F22EE82A70046139BF371AA534"
+        },
+        {
+          "GateCode": "PITIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PITIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "DAF046EBC647BD0F536F07E50AA7457B68D5452F3FFCA4CF7AEA3C4F85AA6131"
+        },
+        {
+          "GateCode": "ComponentCompleteness",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComponentCompleteness",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "4CF2F1FADD611D25D71FF0F35B9C456972C1077626B904612A186B0A8BD685D8"
+        },
+        {
+          "GateCode": "SampleSufficiency",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/SampleSufficiency",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "8AAB6A2DD660E7311C256EC9AB3BE5A807ACDA8C66E5D311D47802812954B2FC"
+        },
+        {
+          "GateCode": "PartitionIsolation",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PartitionIsolation",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "FE7B6374CE81E667B1C1631EF6C0C6EDBFBEE2332D9F6C3D9B18B98CDC8B27BD"
+        },
+        {
+          "GateCode": "ExecutionCostIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionCostIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "0B68E5E51E38EB80459B3F9305370D8A3D764FF72AEE7C351C6A87C099547AB1"
+        },
+        {
+          "GateCode": "ReplayIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ReplayIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "B6C264BC7DA6A55F47D807EB5FD8464475DF47698E199C6F41B08BF5AA7FB6D7"
+        },
+        {
+          "GateCode": "ExecutionMetadataEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionMetadataEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "31198F13AB19FC3898384F1A1A85E7B7BE62E4C5A7263BC053C7CBD1564254E0"
+        },
+        {
+          "GateCode": "CorporateActionEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/CorporateActionEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "E78B88B7A234FF9CDA205352B10C220A4372C564DEFF28E24BBBE98B6EC01A0B"
+        },
+        {
+          "GateCode": "TradeSampleValidity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/TradeSampleValidity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "CAB1C92823AF55737B93A5B6E60B7B6C9675ABCF1E17A27E3F13CA146903CF7A"
+        },
+        {
+          "GateCode": "ComparisonCohortIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComparisonCohortIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA",
+            "99D3E9C6BC4AF4BD66B8DDAE4176289164ADDF3E54ECE76C52D5C4B34C6EFEEA"
+          ],
+          "Digest": "383D730D5BD03DA1BDDA5E089A6906BEF2A6B5B99C81882C2AF55B0F4F2F1204"
+        }
+      ],
+      "Digest": "7CCD127412A2BA3F4FF4FFB84A7C9111EC8230767C456D2360D5B2D1D2F95241"
+    },
+    "F4/weight-7CA906E489B7035953DAF31C": {
+      "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+      "EvidenceClass": "Synthetic",
+      "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+      "Gates": [
+        {
+          "GateCode": "ProviderRights",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ProviderRights",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "49D3715A1E47E588F81094012AFE2ABC667B03A7D91334C45EB149A99AA42683"
+        },
+        {
+          "GateCode": "DatasetEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/DatasetEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "DEB0090F5FB53405BDAB622D5ABDBAEAD19AE64AE1177E0752D94BE6887996FE"
+        },
+        {
+          "GateCode": "PITIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PITIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "64C9427A08B2DDB350610FE37DE6E98C97C4E2FBD40E4EAFCA2211F3A78BCA17"
+        },
+        {
+          "GateCode": "ComponentCompleteness",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComponentCompleteness",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "24393477F27D4F7F2322B2B09C4912B7419BD7E07B1A6FAC345B1136F8CE9D71"
+        },
+        {
+          "GateCode": "SampleSufficiency",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/SampleSufficiency",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "C58A9B873B8CBD593AA2129A616747FD3C12B896E645D91B0C116A855B0522CD"
+        },
+        {
+          "GateCode": "PartitionIsolation",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/PartitionIsolation",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "67F76E9D9A0DDB796CCF782A878885AF70640B940F10F38B4AE3B6BBCB4D50CA"
+        },
+        {
+          "GateCode": "ExecutionCostIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionCostIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "98F24E2509EE1218E28CA87948A5BDA6DCC6BD99BED017EC87A842071CD4D367"
+        },
+        {
+          "GateCode": "ReplayIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ReplayIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "ECDBBBEB7AA70EB9CB353551E83A1D56E865F99E22C9EB69633C17E9FBCF9606"
+        },
+        {
+          "GateCode": "ExecutionMetadataEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ExecutionMetadataEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "985C6051A24F8DF1B3485E3D7281C9947C3CDECC1736FE3AECD97D191BFCCC05"
+        },
+        {
+          "GateCode": "CorporateActionEligibility",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/CorporateActionEligibility",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "F5EC5D8FA3C72C3705DBFA46BC02DB3EED3E5FB66A2F1142ACDD92A348E5BE7B"
+        },
+        {
+          "GateCode": "TradeSampleValidity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/TradeSampleValidity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "494075BC7CE7EA730B017A4B22C9CB38E6577BA9BC23C787C1F5143C1DF96836"
+        },
+        {
+          "GateCode": "ComparisonCohortIntegrity",
+          "RunId": "235e41f0-405c-4b03-b772-84314d651353",
+          "EvidenceClass": "Synthetic",
+          "SourceDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+          "VerifierVersion": "EvidenceVerifier-4W2-v1/ComparisonCohortIntegrity",
+          "VerifiedAt": "2026-12-12T00:02:00+00:00",
+          "Status": "PASS",
+          "ReasonCodes": [],
+          "SupportingReceipts": [
+            "A7EB18B97E46440E7EAD14DF3FF4C813DA2FD5DD5E2E04013EF5505E839527D0",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030",
+            "5F4A054B2393FC780766F7DEC6C6CB2E1CC2128A42E62C373FD88AD0FEF6D030"
+          ],
+          "Digest": "1DFA05F4CD9F97F164B619BC12D83B52FE780EC7841CDD6ACEC9EEBA0FC3768D"
+        }
+      ],
+      "Digest": "68C541933D79FDBB58BFF13A61664048D257096E09804352B314198E932CBD24"
+    }
+  },
+  "documentDigest": "7E8064BDE880303A97C4503F48965CD55340BDB11FBE099CD8C93BC136496F6C"
+}

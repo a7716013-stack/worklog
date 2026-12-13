@@ -44,6 +44,7 @@ public static class ApiHost
         builder.Services.AddSingleton<ComponentResearchReadService>();
         builder.Services.AddSingleton<ModelResearchReadService>();
         builder.Services.AddSingleton<HardeningReadService>();
+        builder.Services.AddSingleton<ControlledResearchReadService>();
         builder.Services.AddAuthorization(options => {
             foreach (var policy in new[] { "ApiAuthenticatedUser", "ApiResearchRead", "ApiPaperTrade", "ApiAuthorityRead" })
                 options.AddPolicy(policy, p => p.RequireAuthenticatedUser().RequireClaim(ClaimTypes.NameIdentifier));

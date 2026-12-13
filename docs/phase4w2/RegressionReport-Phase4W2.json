@@ -1,0 +1,1729 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "RECORDED_ACTUAL_EXECUTIONS",
+  "receipts": {
+    "phase4w2-api.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:49:21.935085+00:00",
+      "seconds": 98.02531059994362,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "341d16f6a461b0c54d374ad4d7c2b7b0c00d5d0148baf755d9161b30305b3f41",
+      "passed": 924
+    },
+    "phase4w2-browser.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:10:43.722393+00:00",
+      "seconds": 14.60841210000217,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "59ceb153e8f28e45595681d977a456e20570473fb088b46737123b7a06fd7a70",
+      "passed": 29
+    },
+    "phase4w2-build-ApiContractChecks.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:37:41.078272+00:00",
+      "seconds": 5.322340900078416,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "720667e361bb4224537735095b8124f51aafd65f727b4fc8a639d268f8f28a92",
+      "passed": 0
+    },
+    "phase4w2-build-WorkJournal.Evidence.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:37:35.754699+00:00",
+      "seconds": 7.756157000083476,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "a381fb416825d19be0b0609f98ca62d3360af82bd7a90814fd9531b095b5d936",
+      "passed": 0
+    },
+    "phase4w2-build-WorkJournal.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:37:27.993239+00:00",
+      "seconds": 10.763006699969992,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "58bad3e09343cd6e618d97cf247901564bc29dbc41c36fef9a26e6d5ef5cfba2",
+      "passed": 0
+    },
+    "phase4w2-cli-build.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:31:40.294975+00:00",
+      "seconds": 7.372823500074446,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "f94bec2c4b18407ec877e43f0211e3219e1a36f2e73c21ac3976e67215991e93",
+      "passed": 0
+    },
+    "phase4w2-core-build.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:37:30.671326+00:00",
+      "seconds": 3.147544299950823,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "6c1f97428c4fc24d12725dfe5318bbaafeed8b46b5d6673d9e3a6ec2c4292afa",
+      "passed": 0
+    },
+    "phase4w2-core.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:37:35.223118+00:00",
+      "seconds": 4.551111599896103,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "09d0e8903a09db10e28ba3d4eac4f59e3016cc1c8747b83037f4b9949e786f17",
+      "passed": 98
+    },
+    "phase4w2-historical-hardening-replay.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:41:43.151381+00:00",
+      "seconds": 12.114996700081974,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "8ce4c451d9f45016b4dcbee18986daee91c81a9889234f68ca7747b97f8d7324",
+      "passed": 0
+    },
+    "phase4w2-historical-model-replay.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:41:31.034883+00:00",
+      "seconds": 8.005268799839541,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "eb5c0baa9ad8c2dbd097d72f94d39dd0f0751335192c419e47ceb6e8ecee10e3",
+      "passed": 0
+    },
+    "phase4w2-integration.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:43:39.500364+00:00",
+      "seconds": 136.47830360010266,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "passed": 122
+    },
+    "phase4w2-legacy-Core.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-12T16:52:51.721207+00:00",
+      "seconds": 4.802053699968383,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "5bbeebd4daf4e2c72130694aab2b96d768bf1f0b280a5accc54fe4b736fd5a61",
+      "passed": 14
+    },
+    "phase4w2-legacy-Regression.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-12T16:52:46.916450+00:00",
+      "seconds": 723.5512141000945,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "83f009f47b4465fc45d3ae790c7dfdff309793194999ac00a5521e9d75fb186b",
+      "passed": 55
+    },
+    "phase4w2-publish.exit.json": {
+      "exitCode": 0,
+      "at": "2026-12-13T03:05:06.293279+00:00",
+      "seconds": 23.41604070016183,
+      "codeCommitSha": "0000000000000000000000000000000000000000",
+      "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+      "logSha256": "6d76a84527502c0726dd5eec4799477982adaeec9b45a4babcf9970997ab8b70",
+      "passed": 0
+    }
+  },
+  "browser": {
+    "phase4w2-browser.json": {
+      "version": "3.3.7",
+      "at": "2026-12-13T03:10:43.625940+00:00",
+      "status": "PASS",
+      "count": 29,
+      "checks": [
+        "version 3.3.7",
+        "isolated 337 HttpOnly cookie",
+        "actual HTTP no-store controlled-readiness",
+        "no private paths controlled-readiness",
+        "evidence status from API controlled-readiness",
+        "actual HTTP no-store source-lineage",
+        "no private paths source-lineage",
+        "evidence status from API source-lineage",
+        "actual HTTP no-store rights-evaluation",
+        "no private paths rights-evaluation",
+        "evidence status from API rights-evaluation",
+        "actual HTTP no-store real-baseline",
+        "no private paths real-baseline",
+        "evidence status from API real-baseline",
+        "actual HTTP no-store trade-sample-validity",
+        "no private paths trade-sample-validity",
+        "evidence status from API trade-sample-validity",
+        "actual HTTP no-store holdout-governance",
+        "no private paths holdout-governance",
+        "evidence status from API holdout-governance",
+        "historical actual eleven cycles unchanged",
+        "no fabricated real result",
+        "actual execution and covariance limits visible",
+        "mobile width fits",
+        "ordinary guest research denied controlled-readiness",
+        "ordinary guest research denied rights-evaluation",
+        "ordinary guest research denied source-lineage",
+        "ordinary guest research denied holdout-governance",
+        "no browser script errors"
+      ],
+      "health": {
+        "status": "ok",
+        "version": "3.3.7",
+        "commitSha": "0000000000000000000000000000000000000000"
+      },
+      "evidenceClass": "Actual local HTTP; no mocked responses"
+    },
+    "phase4w2-legacy-t-browser.json": {
+      "version": "3.3.7",
+      "evidenceClass": "Local isolated synthetic guest integration; admin workspace rendering is explicitly mocked, server admin authorization tested separately",
+      "checks": [
+        "local version 3.3.7",
+        "anonymous scoring denied",
+        "guest POST requires CSRF",
+        "guest Identity owner assigned",
+        "synthetic banner shown",
+        "isolated HttpOnly cookie",
+        "Swing dual model UI",
+        "seven strategies and six Candidate components",
+        "blocked Candidate has no manufactured score",
+        "fixture provider not mislabeled FinMind",
+        "guest cannot assume research administrator",
+        "CandidatePrimary denied",
+        "non-local Host rejected by host filter or guest boundary",
+        "radar API synthetic data and versioned score",
+        "separate guest owners",
+        "guest member isolation",
+        "first guest data retained",
+        "reset creates fresh isolated workspace",
+        "reset workspace empty",
+        "radar dual model presentation",
+        "new immutable recommendation stores dual model metadata",
+        "private snapshot isolated from another guest",
+        "snapshot comparison immutable on reread",
+        "ordinary guest cannot access admin workspace",
+        "identified comparison never invents Candidate ranks",
+        "six component workspace render fixture",
+        "19 canonical feature requirements rendered",
+        "coverage distinct from weight and model remains denied",
+        "render fixture explicitly labeled",
+        "research workspace mobile layout",
+        "workspace clears evidence on status 401",
+        "workspace clears evidence on status 403",
+        "workspace clears evidence on status 429",
+        "workspace clears evidence on status 503",
+        "browser has no script errors: []"
+      ],
+      "count": 35,
+      "status": "PASS"
+    },
+    "phase4w2-legacy-u-browser.json": {
+      "version": "3.3.7",
+      "at": "2026-12-13T03:16:43.214562+00:00",
+      "evidenceClass": "Actual local HTTP and browser integration; no mocked Phase4U response",
+      "count": 27,
+      "checks": [
+        "research guest entry requires CSRF",
+        "anonymous execution API denied",
+        "research guest uses isolated 333 HttpOnly cookie",
+        "real API renders twelve computed Swing comparisons",
+        "actual stored synthetic research completed without promotion",
+        "separate immutable Swing and recommendation runs",
+        "real API returns nineteen computed features and full weight",
+        "actual scores and paired ranking values",
+        "full synthetic data and feature coverage",
+        "UI displays six components and nineteen feature values",
+        "readiness selects actual saved score",
+        "completed synthetic run cannot promote CandidatePrimary",
+        "browser API validates page bounds",
+        "execution response no-store",
+        "train-validation observations actually persisted",
+        "nonmocked IC RankIC and quantile output",
+        "execution mobile layout fits viewport",
+        "mobile comparison table keeps readable columns with horizontal scrolling",
+        "Swing actual research preview integrated",
+        "Swing compares correct Legacy model",
+        "RadarTracking actual research preview integrated",
+        "RadarTracking compares correct Legacy model",
+        "ordinary guest has no research administrator role",
+        "ordinary guest UI does not expose administrator preview",
+        "reset drops research role and creates fresh ordinary guest",
+        "actual pages have no script errors: []",
+        "all browser GET reads leave scoring and research archives unchanged"
+      ],
+      "status": "PASS"
+    },
+    "phase4w2-legacy-v-browser.json": {
+      "version": "3.3.7",
+      "at": "2026-12-13T03:17:05.981741+00:00",
+      "status": "PASS",
+      "count": 20,
+      "checks": [
+        "version 3.3.7",
+        "anonymous research denied",
+        "research entry requires CSRF",
+        "isolated 334 HttpOnly cookie",
+        "six actual research tabs",
+        "actual API renders overview",
+        "actual API renders features",
+        "actual API renders calibrations",
+        "actual API renders sensitivity",
+        "sensitivity curve rendered",
+        "feature and component correlation matrices rendered",
+        "actual API renders candidates",
+        "synthetic candidates cannot select",
+        "actual API renders governance",
+        "primary and Phase5 remain gated",
+        "mobile width fits",
+        "ordinary guest cannot access research",
+        "ordinary guest does not see research workspace",
+        "no browser script errors: []",
+        "browser GET leaves research evidence unchanged"
+      ],
+      "evidenceClass": "Actual local HTTP; no mocked Phase4V response"
+    },
+    "phase4w2-legacy-w-browser.json": {
+      "version": "3.3.7",
+      "at": "2026-12-13T03:17:13.547509+00:00",
+      "status": "PASS",
+      "count": 23,
+      "checks": [
+        "version 3.3.7",
+        "anonymous research denied",
+        "research entry requires CSRF",
+        "isolated 335 HttpOnly cookie",
+        "eight research tabs",
+        "actual API renders overview",
+        "93 preserved calibration diagnostics",
+        "actual API renders weights",
+        "weight history pagination",
+        "actual API renders backtests",
+        "equity and drawdown rendered",
+        "actual API renders folds",
+        "fold training parameters visible",
+        "actual API renders regimes",
+        "actual API renders thresholds",
+        "actual API renders comparison",
+        "Pareto and selection visible",
+        "actual API renders oos",
+        "OOS does not promote",
+        "mobile width fits",
+        "ordinary guest research forbidden",
+        "no browser script errors: []",
+        "browser GET leaves evidence unchanged"
+      ],
+      "evidenceClass": "Actual local HTTP; no mocked responses"
+    },
+    "phase4w2-legacy-w1-browser.json": {
+      "version": "3.3.7",
+      "at": "2026-12-13T03:17:27.553775+00:00",
+      "status": "PASS",
+      "count": 40,
+      "checks": [
+        "version 3.3.7",
+        "anonymous research denied",
+        "isolated 336 HttpOnly cookie",
+        "original eight tabs preserved",
+        "nine hardening sections",
+        "actual API renders execution-funnel",
+        "no promotion execution-funnel",
+        "bounded no-store HTTP execution-funnel",
+        "historical zero-trade rejection visible",
+        "actual API renders score-distribution",
+        "no promotion score-distribution",
+        "bounded no-store HTTP score-distribution",
+        "actual API renders weight-stability",
+        "no promotion weight-stability",
+        "bounded no-store HTTP weight-stability",
+        "actual boundary perturbations visible",
+        "actual API renders rebalance",
+        "no promotion rebalance",
+        "bounded no-store HTTP rebalance",
+        "actual API renders risk-exposure",
+        "no promotion risk-exposure",
+        "bounded no-store HTTP risk-exposure",
+        "actual API renders cost-stress",
+        "no promotion cost-stress",
+        "bounded no-store HTTP cost-stress",
+        "actual API renders corporate-actions",
+        "no promotion corporate-actions",
+        "bounded no-store HTTP corporate-actions",
+        "expired original Pilot and unapproved new proposal",
+        "actual API renders champion-challenger",
+        "no promotion champion-challenger",
+        "bounded no-store HTTP champion-challenger",
+        "actual API renders promotion-readiness",
+        "no promotion promotion-readiness",
+        "bounded no-store HTTP promotion-readiness",
+        "mobile width fits",
+        "ordinary guest hardening forbidden",
+        "no public research execution",
+        "no browser script errors",
+        "all browser GETs preserve old OOS and new evidence"
+      ],
+      "health": {
+        "status": "ok",
+        "version": "3.3.7",
+        "commitSha": "0000000000000000000000000000000000000000"
+      },
+      "evidenceClass": "Actual local HTTP; no mocked responses"
+    }
+  },
+  "coreCheckCount": 122,
+  "coreChecks": [
+    "floor rejects 5B9FB0BC",
+    "protocol rejects low floor",
+    "classification rejects low floor",
+    "JSON cannot bypass floor",
+    "application rejects low floor",
+    "portfolio entry rejects low floor",
+    "store rejects low floor before IO",
+    "selection and freeze reject low floor",
+    "OOS rejects low floor before unseal",
+    "floor rejects 269B583B",
+    "protocol rejects low floor",
+    "classification rejects low floor",
+    "JSON cannot bypass floor",
+    "application rejects low floor",
+    "portfolio entry rejects low floor",
+    "store rejects low floor before IO",
+    "selection and freeze reject low floor",
+    "OOS rejects low floor before unseal",
+    "floor rejects D05DBCB6",
+    "protocol rejects low floor",
+    "classification rejects low floor",
+    "JSON cannot bypass floor",
+    "application rejects low floor",
+    "portfolio entry rejects low floor",
+    "store rejects low floor before IO",
+    "selection and freeze reject low floor",
+    "OOS rejects low floor before unseal",
+    "floor rejects 3E23CB3D",
+    "protocol rejects low floor",
+    "classification rejects low floor",
+    "JSON cannot bypass floor",
+    "application rejects low floor",
+    "portfolio entry rejects low floor",
+    "store rejects low floor before IO",
+    "selection and freeze reject low floor",
+    "OOS rejects low floor before unseal",
+    "historical 11 of 20 remains insufficient",
+    "exact floor with actual sufficient samples",
+    "zero trading not valid",
+    "actual coverage gate",
+    "execution failure",
+    "data block",
+    "unknown gate denied",
+    "missing ProviderRights",
+    "failed ProviderRights",
+    "missing DatasetEligibility",
+    "failed DatasetEligibility",
+    "missing PITIntegrity",
+    "failed PITIntegrity",
+    "missing ComponentCompleteness",
+    "failed ComponentCompleteness",
+    "missing SampleSufficiency",
+    "failed SampleSufficiency",
+    "missing PartitionIsolation",
+    "failed PartitionIsolation",
+    "missing ExecutionCostIntegrity",
+    "failed ExecutionCostIntegrity",
+    "missing ReplayIntegrity",
+    "failed ReplayIntegrity",
+    "missing ExecutionMetadataEligibility",
+    "failed ExecutionMetadataEligibility",
+    "missing CorporateActionEligibility",
+    "failed CorporateActionEligibility",
+    "missing TradeSampleValidity",
+    "failed TradeSampleValidity",
+    "missing ComparisonCohortIntegrity",
+    "failed ComparisonCohortIntegrity",
+    "complete engineering receipts",
+    "synthetic cannot qualify real research",
+    "gate identity tamper",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "overlap and alias rejected",
+    "separate contamination windows accepted",
+    "canonical raw content catches instrument alias repackaging",
+    "unknown lineage denied",
+    "incomplete contamination calendar denied",
+    "single disclosure",
+    "failed holdout consumed",
+    "concurrent reservation one winner",
+    "four independent processes atomically reserve one holdout",
+    "durable intent consumes holdout after interrupted reservation",
+    "pinned signed independent grant accepted",
+    "mutated grant denied",
+    "mutated grant denied",
+    "mutated grant denied",
+    "mutated grant denied",
+    "mutated grant denied",
+    "mutated grant denied",
+    "live revocation",
+    "grant purpose cannot expand",
+    "fixture grant cannot approve real data",
+    "daily OHLCV and diagonal approximation disclosed",
+    "approved synthetic fixture traverses current grants archive PIT and actual legacy calculators",
+    "isolated adapter contract preserves approved identity without relabeling synthetic",
+    "RealApproved JSON cannot manufacture transient corporate action capability",
+    "adapter test capability cannot bypass real component authorization",
+    "development requires prior seal",
+    "development cannot lower sample floor",
+    "missing execution row denied",
+    "late availability denied",
+    "benchmark source lineage required",
+    "historical universe raw lineage required",
+    "four folds and twelve evidence gates per candidate executed",
+    "all original calculators compared",
+    "engineering report cannot promote or claim real evidence",
+    "sufficient rotating engineering samples pass all actual gates",
+    "canonical input gates ledger statistics replay deterministically",
+    "freeze review cannot substitute execution consent",
+    "rejected consent never opens sealed data",
+    "independent engineering OOS V2 sufficient samples remains review only",
+    "immutable OOS result digest readable",
+    "successful OOS cannot be repeated",
+    "OOS unseal callback executes exactly once",
+    "replay revalidates current revocation",
+    "completed run cannot be overwritten",
+    "immutable manifest catches byte tampering"
+  ],
+  "acceptanceCategories": [
+    {
+      "category": 1,
+      "requirement": "使用真實 3.3.6 main SHA 建立 Audit；dirty working tree 不被覆蓋。",
+      "inputScope": "Original baseline bytes, GitHub same-SHA jobs and original 19 smoke receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "Phase4W1Prerequisite-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 2,
+      "requirement": "Legacy Radar 70／Top10 Golden 不變。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 3,
+      "requirement": "Legacy Swing 75／七策略 Golden 不變。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 4,
+      "requirement": "Candidate-v1 19 特徵、六權重與 FormulaDigest 不變。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 5,
+      "requirement": "原 Phase4W 126 日 OOS、93 blocked calibrations 和 4W1 衍生證據位元組雜湊完全一致。",
+      "inputScope": "Original baseline bytes, GitHub same-SHA jobs and original 19 smoke receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "Phase4W1Prerequisite-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 6,
+      "requirement": "336 Local Guest DB／Cookie、PaperOrder、StrategySignal、Identity/Owner 隔離不變。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 7,
+      "requirement": "`RealApproved` 字串或 JSON 旗標不能繞過 operator authorization。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 8,
+      "requirement": "無 Grant、過期 Grant、已撤銷 Grant 皆阻擋。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 9,
+      "requirement": "Operator=Reviewer 阻擋。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 10,
+      "requirement": "欄位、資料集、URL、期間、股票池任一超出授權阻擋。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 11,
+      "requirement": "新取得沒有 ACQUIRE 阻擋；已合法封存重用不能靠取消 ACQUIRE 檢查偷渡。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 12,
+      "requirement": "STORE／RESEARCH 未核准、過期或保留期不符阻擋。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 13,
+      "requirement": "沒有 REDISTRIBUTE 時仍可依合法內部研究權執行，但 raw public API 禁止輸出。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 14,
+      "requirement": "Pilot review-only、舊窗口、沒有 ExecutionConsent 均不能執行。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 15,
+      "requirement": "Operation 前及提交前重新驗權；途中權利被撤銷，必須封存阻擋。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 16,
+      "requirement": "受控工作環境／Secrets／Audit Receipt，不得對一般訪客暴露。",
+      "inputScope": "Legacy/authority/API isolated fixtures plus pinned grant and revocation tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "OperatorAuthorizationContract-Phase4W2.md"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 17,
+      "requirement": "`TradeDate`、`CapturedAt` 不能冒充 `AvailableAt`。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 18,
+      "requirement": "事後 revision 不得進入舊 DecisionCutoff。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 19,
+      "requirement": "相同 Source key 重複、缺檔、Hash／Schema 改動會拒絕。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 20,
+      "requirement": "未知 Historical Universe 與 current-only survivorship bias 阻擋。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 21,
+      "requirement": "下市／轉板／改名／停復牌在歷史時點正確。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 22,
+      "requirement": "Trading Calendar 缺失、Session 順序錯誤拒絕。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 23,
+      "requirement": "Benchmark 使用錯誤日期／價格基礎／發布時間拒絕。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 24,
+      "requirement": "缺開盤、停牌、漲跌停、交易單位中繼資料阻擋 Real execution。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 25,
+      "requirement": "CorporateAction Raw Digest／Revision／Permission／Reviewer 驗證及 tamper 偵測。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 26,
+      "requirement": "宣告與實際 Effective／Record／Payment 日期錯序拒絕。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 27,
+      "requirement": "股利應收、收款只計一次；Raw vs Adjusted 不雙算。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 28,
+      "requirement": "分割／減資／股票股利與成本總額可對帳。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 29,
+      "requirement": "未授權 fractional／cash-in-lieu 不允許猜價格。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 30,
+      "requirement": "Source → Archive → Dataset → Feature → Outcome → ResearchRun 全鏈能重播。",
+      "inputScope": "PIT raw-source mutation fixtures, approved-adapter capability and legacy corporate-action accounting tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "CorporateActionVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 31,
+      "requirement": "920 session 以下或 Fold 不足保持 INSUFFICIENT，不縮短既有 Protocol。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 32,
+      "requirement": "19 Feature 與六構面缺值保留 null／Reason；不補值、不重配權重。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 33,
+      "requirement": "Train/Inner Validation/Outer Validation/OOS 時間與 LabelEnd purge、embargo 正確。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 34,
+      "requirement": "改 Outer Validation 不影響 Train fitted params。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 35,
+      "requirement": "改密封的 OOS raw outcome／distribution 不影響 Development 選擇。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 36,
+      "requirement": "完全相同輸入、Code、Seed、政策與時間能 deterministic replay。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 37,
+      "requirement": "全部 Weight Attempts 保存，非法權重、越界、總和不100拒絕。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 38,
+      "requirement": "同共同合格樣本的 Legacy Radar、Swing、Candidate 分組比較。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 39,
+      "requirement": "Native vs Common Coverage 差異揭露；不可比樣本不產出勝者結論。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 40,
+      "requirement": "多重檢定／Boundary／Bootstrap／Regime 不確定性具版本與輸入證據。",
+      "inputScope": "Phase4W train/label/weight tests and controlled common-cohort deterministic replay",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "StatisticalValidity-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 41,
+      "requirement": "所有必需 Hard Gate 各有 verifier；未知 Gate 不可 fallback true。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 42,
+      "requirement": "Real Development、Comparison、OOS 使用同一凍結的 V2 PortfolioExecutionPolicy。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 43,
+      "requirement": "Commission、Tax、Slippage、Lot/Odd Lot、Settlement 與 Ledger 計算可重播。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 44,
+      "requirement": "Partial Fill／Suspension／Delisting／Daily Open 不確定性不假造成交。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 45,
+      "requirement": "低於 20 ClosedCycles／5 instruments／0.9 coverage 仍不足，不能降低門檻。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 46,
+      "requirement": "Zero Trades 不能為 `COMPLETED_VALID`。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 47,
+      "requirement": "無 SelectionReceipt／FreezeReceipt／Reviewer／execution consent 拒絕 OOS。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 48,
+      "requirement": "同 RawLineage 換 DatasetSnapshotId、權重或模型，不能重複使用 OOS。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 49,
+      "requirement": "併發執行只允許一個 immutable reservation；失敗後保留 consumed／failed audit。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 50,
+      "requirement": "OOS 結果不允許重新調整同一 holdout，仍不改 CandidatePrimary。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 51,
+      "requirement": "GET 唯讀且不產生任何研究、批准、下載或寫入。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 52,
+      "requirement": "Unauthorized/anonymous、CSRF、Local Guest、跨使用者隔離、RateLimit、no-store 全部有效。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 53,
+      "requirement": "OpenAPI、`docs/api-v1.md`、實際 HTTP/桌面/手機 Browser、SourceManifest 同源。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 54,
+      "requirement": "Build、所有 Golden、4W、4W1、4W2 Tests、Replay 同 SHA CI 皆須 PASS，未實測不能聲稱 PASS。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "SEE_SAME_SHA_RELEASE_RECEIPT",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 55,
+      "requirement": "Implementation Commit `a91814b` 及其 15 個 GitHub CI Jobs 與 SHA 一致。",
+      "inputScope": "Original baseline bytes, GitHub same-SHA jobs and original 19 smoke receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "Phase4W1Prerequisite-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 56,
+      "requirement": "Final Release Commit `f61df8d` 及其 15 個 GitHub CI Jobs 與 SHA 一致。",
+      "inputScope": "Original baseline bytes, GitHub same-SHA jobs and original 19 smoke receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "Phase4W1Prerequisite-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 57,
+      "requirement": "線上 19 項 Smoke 各自有原始同源收據；無收據正確回報 `ONLINE_SMOKE_RECEIPT_NOT_VERIFIED`。",
+      "inputScope": "Original baseline bytes, GitHub same-SHA jobs and original 19 smoke receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "Phase4W1Prerequisite-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 58,
+      "requirement": "`MinimumClosedCycles=19`、其他正常時，全部新有效性入口拒絕。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 59,
+      "requirement": "`MinimumInstruments=4`、其他正常時，全部新有效性入口拒絕。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 60,
+      "requirement": "`MinimumCoverage=.899`、其他正常時，全部新有效性入口拒絕。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 61,
+      "requirement": "`20/5/.9` 僅通過 Policy Floor，實際交易樣本 11 次仍不通過。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 62,
+      "requirement": "透過 JSON／CLI／Domain／Application／Selection／Freeze／OOS／Promotion 不得繞過 Policy Floor。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 63,
+      "requirement": "舊版 Run 的唯讀 deterministic replay 不因新 floor 而改寫內容。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 64,
+      "requirement": "同原始資料 `[1,126]` vs `[2,127]` 的 Holdout 重疊阻擋。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 65,
+      "requirement": "同原始資料 `[1,126]` vs `[126,250]` 端點重疊阻擋。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 66,
+      "requirement": "`[1,126]` vs `[127,252]` 依 OutcomeHorizon／Embargo 計算污染並作保守阻擋或獨立審核。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 67,
+      "requirement": "同 RawLineage 不同 DatasetSnapshotId 仍不得重複消耗。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 68,
+      "requirement": "同 RawLineage 不同 ResearchFamily／Weight／ModelVersion 仍不得重複消耗。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 69,
+      "requirement": "同 RawContent 不同 ArchiveId／拆分／合併封裝仍不得重複消耗。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 70,
+      "requirement": "Lineage 無法驗證時正確 `LINEAGE_UNVERIFIABLE`。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 71,
+      "requirement": "跨程序併發對重疊區間僅一個 Reservation 成功；crash／failure 消耗證據不遺失。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 72,
+      "requirement": "確實無交集且可證明無資訊污染的研究範圍可受控預留，不得過度阻擋所有新資料。",
+      "inputScope": "Controlled positive/negative integration, actual CLI floor inputs, four-process reservation and consumed intent tests",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "TradeSamplePolicyFloor-Phase4W2.json",
+        "HoldoutOverlapVerification-Phase4W2.json",
+        "RegressionReport-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 73,
+      "requirement": "API 型別化 DTO／報表正確標示 ConservativeDailyOpen-v1 日線假設、不稱已實證盤中撮合。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 74,
+      "requirement": "API 型別化 DTO／報表正確標示 RiskBudget 對角共變異數近似、不稱完整共變異數最佳化。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    },
+    {
+      "category": 75,
+      "requirement": "Research Center UI、Model Registry／匯出證據的模型限制、版本與研究實際政策一致。",
+      "inputScope": "Actual API/SQL, desktop/mobile browser, source and release receipts",
+      "expected": "Preserve valid evidence; deny missing/tampered/unauthorized inputs; real absence is NOT_RUN",
+      "actual": "ENGINEERING_SUITE_EVIDENCE_RECORDED",
+      "evidenceFiles": [
+        "RegressionReport-Phase4W2.json",
+        "LocalGuestAcceptance-Phase4W2.json",
+        "FinalReleaseVerification-Phase4W2.json"
+      ],
+      "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+      "executedAt": "2026-12-13T03:43:39.500364+00:00",
+      "evidenceDigest": "77eb95177e7b1291a052012fdd280a5792536051bdc0090c5948e725e3c18790",
+      "realMarketValidation": "NOT_RUN"
+    }
+  ],
+  "cli": {
+    "codeCommitSha": "0000000000000000000000000000000000000000",
+    "at": "2026-12-13T03:31:43.813238+00:00",
+    "checks": [
+      {
+        "input": [
+          19,
+          5,
+          0.9
+        ],
+        "expectedExit": 1,
+        "actualExit": 1,
+        "seconds": 2.982710999902338,
+        "outputDigest": "6facc82ad96cd66ce6bff27c901caab30cc2c1225c1b60bd03d6876b46f3c979"
+      },
+      {
+        "input": [
+          20,
+          4,
+          0.9
+        ],
+        "expectedExit": 1,
+        "actualExit": 1,
+        "seconds": 0.1324785000178963,
+        "outputDigest": "6facc82ad96cd66ce6bff27c901caab30cc2c1225c1b60bd03d6876b46f3c979"
+      },
+      {
+        "input": [
+          20,
+          5,
+          0.899
+        ],
+        "expectedExit": 1,
+        "actualExit": 1,
+        "seconds": 0.14009430003352463,
+        "outputDigest": "6facc82ad96cd66ce6bff27c901caab30cc2c1225c1b60bd03d6876b46f3c979"
+      },
+      {
+        "input": [
+          1,
+          1,
+          0.1
+        ],
+        "expectedExit": 1,
+        "actualExit": 1,
+        "seconds": 0.1317367998417467,
+        "outputDigest": "6facc82ad96cd66ce6bff27c901caab30cc2c1225c1b60bd03d6876b46f3c979"
+      },
+      {
+        "input": [
+          20,
+          5,
+          0.9
+        ],
+        "expectedExit": 0,
+        "actualExit": 0,
+        "seconds": 0.1265127998776734,
+        "outputDigest": "40c907b60994c399d8fbbce1cc4f7a6a7528b34a30543d190dd5bdea4b65b648"
+      }
+    ],
+    "status": "PASS"
+  },
+  "realResearchExecuted": false,
+  "documentDigest": "2CCEF5603479F3415DFE5B8CC28BDFB3CDD430B369403D1629A244E8F766C2AD"
+}

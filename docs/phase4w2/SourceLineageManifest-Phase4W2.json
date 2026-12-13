@@ -1,0 +1,36 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "NOT_RUN",
+  "realSources": [],
+  "rawDataRedistributed": false,
+  "engineeringDigest": "7D1732E611440F2A75E9632AAC4904E125A4CC24E1C1A8B3D6C249D661D3C242",
+  "sourceContract": "HistoricalExecutionEvidence.cs",
+  "originalEvidenceHashes": {
+    "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\manifest.json": "399c64ccc22fce2006161171e738bc08d13d1a8692821c11a0806c0785f4b298",
+    "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\report.json": "71e4f99fd8c983e252c6931c09518bf5d6772b542ff2e7d34bd3babac33667d8",
+    "artifacts\\phase4w-runtime-20261207222633\\61587933ad404432b6cb07120a4de77e\\request.json": "ed84a55d9b3ab7a212f6b59fb87ad6dfbe84048ba1522daa3a5a0472288bca8d",
+    "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\manifest.json": "817f5364eab6aba381f1f95f4fcb14c9d04c6e9255b0225e5b46f50b45bbf2f7",
+    "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\registration.json": "a167c2e9182e5bb9a9937a2a66413833a83343425346dacb2f1f533ea4149a54",
+    "artifacts\\phase4w1-runtime-20261210015820\\61587933ad404432b6cb07120a4de77e\\report.json": "c5ad55e3e5fe111646db252d90265c8067603c8803fa9c0edd21bd00543e9757",
+    "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\freeze.json": "b818dbd5d9fb38769e7eb6991575981d1663a542d295500012d09acc0993d430",
+    "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\manifest.json": "1c420d800653086ee82ec3131f1746eba6c87ef0cdf44761aebb0848400dc93a",
+    "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\reservation.json": "de6d678062a09c6290e03485f4495bbb7c70256d89838ef1e2845230c5caee73",
+    "artifacts\\phase4w-runtime-20261207222633-oos\\Synthetic\\CBB88B65E1E584FDBFCDFA40912BBFEE70347C6AA331E67A78B8870E38511B75\\result.json": "ab8c54eef01b3aa6d0a3dcced52ee63548c76c907ae350a2a99736a6958397ac"
+  },
+  "documentDigest": "61F665C54A194936EA38205ECC5EB4B946558EE050D27CC4EEAB3BE219BEF9BF"
+}

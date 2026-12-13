@@ -9,11 +9,19 @@
 }
 </div>
 <h3 class="mt-4">研究強化 · v3.3.6 Phase 4W.1</h3>
-<p>歷史零交易診斷與開發研究分開保存。公司行動與市場資料未取得獨立核准，真實研究維持 BLOCKED。</p>
+<p>歷史零交易診斷與開發研究分開保存。公司行動與市場資料取得獨立核准前，真實研究維持 BLOCKED；當次狀態以保存證據為準。</p>
 <div class="d-flex flex-wrap gap-2" role="tablist" aria-label="研究強化">
 @foreach(var tab in new[]{("execution-funnel","交易診斷"),("score-distribution","分數分布"),("weight-stability","權重穩定性"),("rebalance","資金配置及再平衡"),("risk-exposure","每日風險監控"),("cost-stress","成本壓力測試"),("corporate-actions","公司行動及資料就緒"),("champion-challenger","Champion–Challenger"),("promotion-readiness","Promotion Readiness")}) {
 <button type="button" class="btn btn-light" role="tab" aria-selected="false" data-model-tab="@tab.Item1">@tab.Item2</button>
 }
-</div><p data-model-status aria-live="polite">正在讀取研究紀錄。</p><div data-model-content role="tabpanel" style="overflow-wrap:anywhere"></div>
+</div>
+<details class="mt-3" data-controlled-research><summary>真實研究就緒 · v3.3.7 Phase 4W.2</summary>
+<p>日線 OHLCV 保守模擬不代表盤中撮合或券商成交；RiskBudget 使用對角共變異數近似，非完整共變異數最佳化。</p>
+<div class="d-flex flex-wrap gap-2" aria-label="真實研究就緒">
+@foreach(var tab in new[]{("controlled-readiness","就緒與限制"),("source-lineage","歷史來源與 PIT"),("rights-evaluation","資料權利"),("real-baseline","真實基準"),("trade-sample-validity","有效交易樣本"),("holdout-governance","獨立保留區間")}) {
+<button type="button" class="btn btn-light" data-model-tab="@tab.Item1">@tab.Item2</button>
+}
+</div></details>
+<p data-model-status aria-live="polite">正在讀取研究紀錄。</p><div data-model-content role="tabpanel" style="overflow-wrap:anywhere"></div>
 </section><script src="~/js/model-research.js" asp-append-version="true" defer></script>
 }

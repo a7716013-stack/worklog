@@ -23,6 +23,7 @@ public static class ModelRegistry
     }
     public static ModelFreezeReceipt Freeze(ModelResearchInput input,ModelResearchReport report,string candidateId,DateTimeOffset at,string rationale,bool syntheticRehearsal=false)
     {
+        if(input.EvidenceClass=="RealApproved")throw new InvalidOperationException("CONTROLLED_REAL_FREEZE_REQUIRED");
         if(report.InputDigest!=ResearchMath.Digest(input)||report.OutputDigest!=ResearchMath.Digest(report with{OutputDigest=""})||
             report.Partitions.Status!="READY"||report.Partitions.IndependentOos is null||at<input.StartedAt||DateOnly.FromDateTime(at.UtcDateTime)>=report.Partitions.IndependentOos.Start||
             string.IsNullOrWhiteSpace(rationale)||input.EvidenceClass=="Synthetic"&&!syntheticRehearsal||input.EvidenceClass!="Synthetic"&&syntheticRehearsal)

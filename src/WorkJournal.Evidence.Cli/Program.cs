@@ -5,6 +5,7 @@ using WorkJournal.Web.Models.Research;
 using WorkJournal.Web.Services.Research;
 
 if(args.Length>0&&args[0].StartsWith("--phase4w1-",StringComparison.Ordinal))return Phase4W1Commands.Run(args);
+if(args.Length>0&&args[0].StartsWith("--phase4w2-",StringComparison.Ordinal))return Phase4W2Commands.Run(args);
 if(args.Length>0&&args[0].StartsWith("--phase4w-",StringComparison.Ordinal))return Phase4WCommands.Run(args);
 if(args.Length>0&&args[0].StartsWith("--phase4v-",StringComparison.Ordinal))return Phase4VCommands.Run(args);
 if(args.Length>0&&args[0].StartsWith("--phase4r-",StringComparison.Ordinal))return Phase4RCommands.Run(args);

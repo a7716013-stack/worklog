@@ -1,0 +1,27 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "REVIEW_ONLY_NOT_EXECUTABLE",
+  "executionConsent": false,
+  "acquire": false,
+  "store": false,
+  "research": false,
+  "redistribute": false,
+  "originalWindow": "Expired; never extended automatically",
+  "proposal": "Obtain independent scoped provider and retention approval; provision isolated host trust separately",
+  "documentDigest": "2C7EA80F50F1957FB96C54DE99398E428E710498308FCD8B69213C1EFC624E3D"
+}

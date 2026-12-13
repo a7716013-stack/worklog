@@ -1,0 +1,41 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "realStatus": "NOT_RUN",
+  "engineeringChecks": [
+    "missing CorporateActionEligibility",
+    "failed CorporateActionEligibility",
+    "isolated adapter contract preserves approved identity without relabeling synthetic",
+    "RealApproved JSON cannot manufacture transient corporate action capability",
+    "adapter test capability cannot bypass real component authorization"
+  ],
+  "legacySuite": {
+    "exitCode": 0,
+    "at": "2026-12-12T16:52:51.721207+00:00",
+    "seconds": 4.802053699968383,
+    "codeCommitSha": "0000000000000000000000000000000000000000",
+    "sourceStatus": "UNCOMMITTED_WORKING_TREE",
+    "logSha256": "5bbeebd4daf4e2c72130694aab2b96d768bf1f0b280a5accc54fe4b736fd5a61",
+    "passed": 14
+  },
+  "reasons": [
+    "Independent current provider rights and pinned reviewer grants absent",
+    "Approved historical PIT dataset, benchmark, universe and execution archives absent",
+    "Independent corporate-action source approval absent"
+  ],
+  "documentDigest": "C532CF95101FC515857DB47B65F79C26E5731DBE933DB21B469C73A1B4CC3C03"
+}

@@ -7,8 +7,14 @@ using WorkJournal.Application.Research;
 using WorkJournal.Domain.Research;
 namespace WorkJournal.Api.Controllers;
 [ApiController,Route("api/v1/research/model-runs"),Authorize(Policy="ApiAuthorityAdmin"),EnableRateLimiting("ReadPolicy")]
-public sealed class HardeningResearchController(HardeningReadService reader):ControllerBase
+public sealed class HardeningResearchController(HardeningReadService reader,ControlledResearchReadService controlled):ControllerBase
 {
+    [HttpGet("{id}/controlled-readiness")]public ActionResult<ControlledReadinessSummary> Controlled(Guid id)=>controlled.Summary(id);
+    [HttpGet("{id}/source-lineage")]public ActionResult<SourceLineageSummary> Lineage(Guid id)=>controlled.Lineage(id);
+    [HttpGet("{id}/rights-evaluation")]public ActionResult<PageDto<RightsEvaluationSummary>> Rights(Guid id,[FromQuery]PageQuery query)=>PageDto<RightsEvaluationSummary>.From(controlled.Rights(id),query);
+    [HttpGet("{id}/real-baseline")]public ActionResult<PageDto<ChampionSummary>> RealBaseline(Guid id,[FromQuery]PageQuery query)=>PageDto<ChampionSummary>.From(controlled.Baseline(id),query);
+    [HttpGet("{id}/trade-sample-validity")]public ActionResult<PageDto<TradeSampleSummary>> Samples(Guid id,[FromQuery]PageQuery query)=>PageDto<TradeSampleSummary>.From(controlled.Samples(id),query);
+    [HttpGet("{id}/holdout-governance")]public ActionResult<HoldoutGovernanceSummary> Holdout(Guid id)=>controlled.Holdout(id);
     [HttpGet("{id}/hardening")]public ActionResult<HardeningSummary> Summary(Guid id)=>reader.Summary(id);
     [HttpGet("{id}/execution-funnel")]public ActionResult<PageDto<FunnelStage>> Funnel(Guid id,[FromQuery]PageQuery query,[FromQuery]string? modelIdentity)=>
         PageDto<FunnelStage>.From(Funnels(reader.Find(id)).SelectMany(f=>f.Stages).Where(s=>modelIdentity is null||s.ModelIdentity==modelIdentity),query);

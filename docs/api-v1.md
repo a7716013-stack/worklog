@@ -234,3 +234,7 @@ Administrator-only immutable model research routes at `/api/v1/research/model-ru
 ## Phase 4W.1 research hardening (3.3.6)
 
 Administrator-only additions under `/api/v1/research/model-runs/{id}` expose execution-funnel, score-distribution, rejections, weight-stability, boundary-sensitivity, rebalance, accounting, risk-exposure, cost-stress, corporate-actions, champion-challenger, promotion-readiness, hardening and data-readiness. [Typed contract, paging, null/error and source identity rules](phase4w1/APIContractChange-Phase4W1.md). GET reads immutable hash-verified evidence only; no calculation, acquisition, ETL or approval side effects. Original routes and eight tabs remain compatible.
+
+## Phase 4W.2 controlled research (3.3.7)
+
+Six administrator-only GET resources extend `/api/v1/research/model-runs/{id}`: `controlled-readiness`, `source-lineage`, `rights-evaluation`, `real-baseline`, `trade-sample-validity`, `holdout-governance`. Lists use PageDto/PageQuery (1–200 page size); no-store, ReadPolicy, 401/403/404 and sanitized 503 ProblemDetails apply. Typed summaries distinguish actual saved evidence from NOT_RUN and include daily OHLCV and diagonal covariance limitations. Current rights are re-evaluated from trusted host configuration; no GET acquires data, grants authority or runs research. [Complete contract](phase4w2/APIContractChange-Phase4W2.md). All old routes remain available.

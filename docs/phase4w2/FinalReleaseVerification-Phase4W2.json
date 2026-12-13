@@ -1,0 +1,309 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "prerequisiteCi": [
+    {
+      "runId": 48366069654,
+      "total": 15,
+      "jobs": [
+        {
+          "name": "v3-model",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257393"
+        },
+        {
+          "name": "legacy-fast",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257738"
+        },
+        {
+          "name": "v3-closure",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257927"
+        },
+        {
+          "name": "v2-foundation",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525257962"
+        },
+        {
+          "name": "build",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258012"
+        },
+        {
+          "name": "v3-pit-dataset",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258081"
+        },
+        {
+          "name": "v2-evidence",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258082"
+        },
+        {
+          "name": "api-contract",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258096"
+        },
+        {
+          "name": "legacy-sql",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258118"
+        },
+        {
+          "name": "v3-real-data-contract",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258251"
+        },
+        {
+          "name": "v3-authority",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258269"
+        },
+        {
+          "name": "v3-authority-resolution",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258305"
+        },
+        {
+          "name": "v3-component-dataset",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525258307"
+        },
+        {
+          "name": "v3-research",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148525259023"
+        },
+        {
+          "name": "legacy-golden-master",
+          "sha": "a91814b171aad3df08c7822c6c6257381e3b88f3",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48366069654/job/148528229443"
+        }
+      ]
+    },
+    {
+      "runId": 48369029438,
+      "total": 15,
+      "jobs": [
+        {
+          "name": "v3-model",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535809662"
+        },
+        {
+          "name": "v2-foundation",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535809982"
+        },
+        {
+          "name": "legacy-sql",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810124"
+        },
+        {
+          "name": "v3-closure",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810218"
+        },
+        {
+          "name": "v2-evidence",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810224"
+        },
+        {
+          "name": "v3-authority",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810235"
+        },
+        {
+          "name": "v3-research",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810263"
+        },
+        {
+          "name": "build",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810298"
+        },
+        {
+          "name": "api-contract",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810308"
+        },
+        {
+          "name": "legacy-fast",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810312"
+        },
+        {
+          "name": "v3-component-dataset",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810324"
+        },
+        {
+          "name": "v3-real-data-contract",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810458"
+        },
+        {
+          "name": "v3-pit-dataset",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810479"
+        },
+        {
+          "name": "v3-authority-resolution",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148535810561"
+        },
+        {
+          "name": "legacy-golden-master",
+          "sha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+          "conclusion": "success",
+          "url": "https://github.com/a7716013-stack/worklog/actions/runs/48369029438/job/148539458242"
+        }
+      ]
+    }
+  ],
+  "prerequisiteSmoke": {
+    "at": "2026-12-09T18:06:33.560672+00:00",
+    "version": "3.3.6",
+    "sourceSha": "f61df8de457ca9a284d102647c0759f53436d2ca",
+    "url": "https://worklog.ork-ournal.workers.dev",
+    "health": {
+      "status": "ok",
+      "version": "3.3.6",
+      "commitSha": "f61df8de457ca9a284d102647c0759f53436d2ca"
+    },
+    "checks": [
+      {
+        "name": "public version and exact same-CI SHA",
+        "passed": true
+      },
+      {
+        "name": "Google login page loads",
+        "passed": true
+      },
+      {
+        "name": "production has no local guest controls",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/scoring/execution/readiness",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/scoring/execution/snapshots",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/scoring/execution/research",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/component-runs/overview",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/component-runs",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/model-runs/overview",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/model-runs",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/model-runs/61587933-ad40-4432-b6cb-07120a4de77e/risk-exposure",
+        "passed": true
+      },
+      {
+        "name": "anonymous denied /api/v1/research/model-runs/61587933-ad40-4432-b6cb-07120a4de77e/promotion-readiness",
+        "passed": true
+      },
+      {
+        "name": "protected page ScoringExecution",
+        "passed": true
+      },
+      {
+        "name": "protected page ComponentResearch",
+        "passed": true
+      },
+      {
+        "name": "protected page ModelResearch",
+        "passed": true
+      },
+      {
+        "name": "deployed resource matches scoring-execution.js",
+        "passed": true
+      },
+      {
+        "name": "deployed resource matches component-research.js",
+        "passed": true
+      },
+      {
+        "name": "deployed resource matches model-research.js",
+        "passed": true
+      },
+      {
+        "name": "production OpenAPI remains disabled by existing configuration",
+        "passed": true
+      }
+    ],
+    "realGoogleLogin": "NOT_AUTOMATED",
+    "realResearch": "NOT_RUN",
+    "packageSha256": "b3674d64ad2e7930fab1111ef60db342f593c85972390602d7f22f27ec17fbac"
+  },
+  "currentRelease": {
+    "status": "PENDING_SAME_SHA_CI_AND_LIVE_DEPLOYMENT",
+    "deployed": false
+  },
+  "documentDigest": "7D01A89ED75C168635B64EE57C4C8DCB25221869FC63B0C65B37B3C411B07535"
+}

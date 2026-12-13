@@ -26,6 +26,7 @@ public sealed class IndependentOosService(string root)
         Action<ModelResearchInput,ModelFreezeReceipt>? executionAuthorization=null,ModelResearchAuthorization? dataAuthorization=null)
     {
         ModelRegistry.ValidateFreeze(input,frozen);ModelResearchStore.Require(input,dataAuthorization);
+        if(input.EvidenceClass=="RealApproved")throw new InvalidOperationException("CONTROLLED_REAL_OOS_REQUIRED");
         if(development.InputDigest!=ResearchMath.Digest(input)||development.OutputDigest!=ResearchMath.Digest(development with{OutputDigest=""})||
             frozen.Selection.DevelopmentDigest!=ResearchMath.Digest(new{input.Hypothesis,input.Protocol,Folds=development.Folds,development.Pareto})||
             development.Partitions.Status!="READY"||development.Partitions.IndependentOos is null)

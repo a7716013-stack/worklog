@@ -1,0 +1,28 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "BLOCKED",
+  "realSessions": 0,
+  "requiredSessions": "Registered 250 warmup / 252 train / 63 validation / 20 horizon / 20 embargo / >=4 folds / 126 OOS; no shortened protocol",
+  "approvedRealDataset": null,
+  "reasons": [
+    "Independent current provider rights and pinned reviewer grants absent",
+    "Approved historical PIT dataset, benchmark, universe and execution archives absent",
+    "Independent corporate-action source approval absent"
+  ],
+  "documentDigest": "190D3C7E021109D5AFB0C4747E627DD0BF37527072A26901A5E1BEE8E33018D5"
+}

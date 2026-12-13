@@ -19,6 +19,7 @@ public sealed record HardeningProtocol(string Version,DateTimeOffset RegisteredA
     [System.Text.Json.Serialization.JsonIgnore]
     public string Digest=>ResearchMath.Digest(this);
     public void Validate() {
+        if(Version.StartsWith("Phase4W2",StringComparison.Ordinal))TradeSamplePolicyFloor.RequirePolicyFloor(Samples);
         if(RegisteredAt>=StartedAt||Samples.MinimumClosedCycles<1||Samples.MinimumInstruments<1||Samples.MinimumCoverage is <=0 or >1||
            Rebalance.Allocation is not ("EqualWeight" or "ScoreWeighted" or "RankWeighted" or "InverseVolatility" or "RiskBudget")||
            Rebalance.OrderExpirySessions<1||Rebalance.SettlementSessions<0||Rebalance.VolatilityLookback<2||Rebalance.WeightTolerance is <0 or >=1||

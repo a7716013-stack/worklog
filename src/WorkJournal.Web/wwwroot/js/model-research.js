@@ -57,7 +57,10 @@
           content.append(node('h3', candidate), chart(equity.items, 'equity', '淨值曲線'), chart(equity.items, 'drawdown', '回撤曲線'), node('h4', '交易紀錄'), table(trades.items));
         }
       }
-      status.textContent = '已讀取保存結果。EvidenceClass：Synthetic；Real OOS：NOT_RUN。';
+      if (select.value) {
+        const readiness = await get('/' + select.value + '/controlled-readiness'); if (ticket !== sequence) return;
+        status.textContent = '已讀取保存結果。EvidenceClass：' + readiness.evidenceClass + '；Real OOS：' + readiness.realOos + '。日 OHLCV 模擬；未驗證券商成交。';
+      } else status.textContent = '尚無已保存研究。';
     } catch (e) { if (ticket === sequence) status.textContent = e.message; }
   }
   root.querySelectorAll('[data-model-tab]').forEach(b => b.addEventListener('click', () => load(b.dataset.modelTab)));

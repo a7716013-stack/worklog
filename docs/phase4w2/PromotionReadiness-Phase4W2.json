@@ -1,0 +1,96 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "DENIED_NOT_PROMOTED",
+  "gates": [
+    {
+      "name": "FormulaIntegrity",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "ProviderRights",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "HistoricalPITDataset",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "FullComponentCoverage",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "RealBaseline",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "WeightAndParameterStability",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "ValidTradeSamples",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "PortfolioAccountingAndCorporateActions",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "ChampionChallenger",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "IndependentOOS",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "ShadowAndProductAcceptance",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    },
+    {
+      "name": "IndependentPromotionApprovalAndRollback",
+      "status": "BLOCKED",
+      "reason": "Real independent evidence and explicit promotion authority absent"
+    }
+  ],
+  "researchGateNames": [
+    "ProviderRights",
+    "DatasetEligibility",
+    "PITIntegrity",
+    "ComponentCompleteness",
+    "SampleSufficiency",
+    "PartitionIsolation",
+    "ExecutionCostIntegrity",
+    "ReplayIntegrity",
+    "ExecutionMetadataEligibility",
+    "CorporateActionEligibility",
+    "TradeSampleValidity",
+    "ComparisonCohortIntegrity"
+  ],
+  "documentDigest": "2184974F2ED7F03751DFB67502CB76601E5AC252D8C0D69493944ABBA7CE3574"
+}

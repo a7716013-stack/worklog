@@ -4762,6 +4762,756 @@
         }
       }
     },
+    "/api/v1/research/model-runs/{id}/controlled-readiness": {
+      "get": {
+        "operationId": "HardeningResearchController_Controlled",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ControlledReadinessSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/model-runs/{id}/source-lineage": {
+      "get": {
+        "operationId": "HardeningResearchController_Lineage",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SourceLineageSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/model-runs/{id}/rights-evaluation": {
+      "get": {
+        "operationId": "HardeningResearchController_Rights",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfRightsEvaluationSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/model-runs/{id}/real-baseline": {
+      "get": {
+        "operationId": "HardeningResearchController_RealBaseline",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfChampionSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/model-runs/{id}/trade-sample-validity": {
+      "get": {
+        "operationId": "HardeningResearchController_Samples",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1,
+              "minimum": 1,
+              "maximum": 1000000
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 50,
+              "minimum": 1,
+              "maximum": 200
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PageOfTradeSampleSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
+    "/api/v1/research/model-runs/{id}/holdout-governance": {
+      "get": {
+        "operationId": "HardeningResearchController_Holdout",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HoldoutGovernanceSummary"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "ProblemDetails",
+            "content": {
+              "application/problem\u002Bjson": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiProblem"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ExistingUserSession": []
+          }
+        ]
+      }
+    },
     "/api/v1/research/model-runs/{id}/hardening": {
       "get": {
         "operationId": "HardeningResearchController_Summary",
@@ -18905,6 +19655,489 @@
           "evidence"
         ]
       },
+      "ControlledReadinessSummary": {
+        "type": "object",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "version": {
+            "type": "string"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "realBaseline": {
+            "type": "string"
+          },
+          "realOos": {
+            "type": "string"
+          },
+          "candidatePrimary": {
+            "type": "string"
+          },
+          "phase5": {
+            "type": "string"
+          },
+          "blockingReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "limitations": {
+            "$ref": "#/components/schemas/ResearchModelLimitations"
+          },
+          "evidenceDigest": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "runId",
+          "version",
+          "evidenceClass",
+          "status",
+          "realBaseline",
+          "realOos",
+          "candidatePrimary",
+          "phase5",
+          "blockingReasons",
+          "limitations",
+          "evidenceDigest"
+        ]
+      },
+      "ResearchModelLimitations": {
+        "type": "object",
+        "properties": {
+          "executionModel": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "intradayOrderBookValidated": {
+            "type": "boolean"
+          },
+          "brokerFillValidated": {
+            "type": "boolean"
+          },
+          "guaranteedExecution": {
+            "type": "boolean"
+          },
+          "riskBudgetModel": {
+            "type": "string"
+          },
+          "fullCovarianceValidated": {
+            "type": "boolean"
+          },
+          "crossAssetCovarianceOptimization": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "executionModel",
+          "evidence",
+          "intradayOrderBookValidated",
+          "brokerFillValidated",
+          "guaranteedExecution",
+          "riskBudgetModel",
+          "fullCovarianceValidated",
+          "crossAssetCovarianceOptimization"
+        ]
+      },
+      "SourceLineageSummary": {
+        "type": "object",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "sourceDigest": {
+            "type": "string"
+          },
+          "historicalEvidenceDigest": {
+            "type": "string",
+            "nullable": true
+          },
+          "sourceCount": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "executionRows": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "universeMembers": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "status": {
+            "type": "string"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "runId",
+          "evidenceClass",
+          "sourceDigest",
+          "historicalEvidenceDigest",
+          "sourceCount",
+          "executionRows",
+          "universeMembers",
+          "status",
+          "reasons"
+        ]
+      },
+      "PageOfRightsEvaluationSummary": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RightsEvaluationSummary"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "RightsEvaluationSummary": {
+        "type": "object",
+        "properties": {
+          "purpose": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "verifiedEvidenceDigest": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "purpose",
+          "status",
+          "reason",
+          "verifiedEvidenceDigest"
+        ]
+      },
+      "PageOfChampionSummary": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ChampionSummary"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "ChampionSummary": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "mode": {
+            "type": "string"
+          },
+          "formulaIdentity": {
+            "type": "string"
+          },
+          "universeDigest": {
+            "type": "string"
+          },
+          "signalDigest": {
+            "type": "string"
+          },
+          "observations": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "complete": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "coverage": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "commonEligible": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "rankIc": {
+            "$ref": "#/components/schemas/NumericMetric"
+          },
+          "status": {
+            "type": "string"
+          },
+          "closedCycles": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fills": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "performance": {
+            "$ref": "#/components/schemas/PerformanceReport"
+          },
+          "evidenceClass": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "model",
+          "mode",
+          "formulaIdentity",
+          "universeDigest",
+          "signalDigest",
+          "observations",
+          "complete",
+          "coverage",
+          "commonEligible",
+          "rankIc",
+          "status",
+          "closedCycles",
+          "fills",
+          "performance",
+          "evidenceClass"
+        ]
+      },
+      "NumericMetric": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "number",
+            "format": "decimal",
+            "nullable": true
+          },
+          "reason": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [
+          "value",
+          "reason"
+        ]
+      },
+      "PerformanceReport": {
+        "type": "object",
+        "properties": {
+          "metrics": {
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/components/schemas/NumericMetric"
+            }
+          },
+          "observations": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "policy": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "metrics",
+          "observations",
+          "policy"
+        ]
+      },
+      "PageOfTradeSampleSummary": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TradeSampleSummary"
+            }
+          },
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalCount": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "items",
+          "page",
+          "pageSize",
+          "totalCount"
+        ]
+      },
+      "TradeSampleSummary": {
+        "type": "object",
+        "properties": {
+          "model": {
+            "type": "string"
+          },
+          "fold": {
+            "type": "string"
+          },
+          "policyVersion": {
+            "type": "string"
+          },
+          "minimumClosedCycles": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "minimumInstruments": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "minimumCoverage": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "actualClosedCycles": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "actualInstruments": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "actualCoverage": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "status": {
+            "type": "string"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "evidenceDigest": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "model",
+          "fold",
+          "policyVersion",
+          "minimumClosedCycles",
+          "minimumInstruments",
+          "minimumCoverage",
+          "actualClosedCycles",
+          "actualInstruments",
+          "actualCoverage",
+          "status",
+          "evidenceClass",
+          "evidenceDigest"
+        ]
+      },
+      "HoldoutGovernanceSummary": {
+        "type": "object",
+        "properties": {
+          "runId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "evidenceClass": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "originalOosDigest": {
+            "type": "string",
+            "nullable": true
+          },
+          "reservations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "realOos": {
+            "type": "string"
+          },
+          "candidatePrimary": {
+            "type": "string"
+          },
+          "phase5": {
+            "type": "string"
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "runId",
+          "evidenceClass",
+          "status",
+          "originalOosDigest",
+          "reservations",
+          "realOos",
+          "candidatePrimary",
+          "phase5",
+          "reasons"
+        ]
+      },
       "HardeningSummary": {
         "type": "object",
         "properties": {
@@ -19317,24 +20550,6 @@
           "sampleReasons",
           "status",
           "protocolDigest"
-        ]
-      },
-      "NumericMetric": {
-        "type": "object",
-        "properties": {
-          "value": {
-            "type": "number",
-            "format": "decimal",
-            "nullable": true
-          },
-          "reason": {
-            "type": "string",
-            "nullable": true
-          }
-        },
-        "required": [
-          "value",
-          "reason"
         ]
       },
       "PageOfBoundarySensitivityResult": {
@@ -19811,29 +21026,6 @@
           "performance"
         ]
       },
-      "PerformanceReport": {
-        "type": "object",
-        "properties": {
-          "metrics": {
-            "type": "object",
-            "additionalProperties": {
-              "$ref": "#/components/schemas/NumericMetric"
-            }
-          },
-          "observations": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "policy": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "metrics",
-          "observations",
-          "policy"
-        ]
-      },
       "PageOfCorporateActionRecord": {
         "type": "object",
         "properties": {
@@ -20264,108 +21456,6 @@
           "years",
           "status",
           "requirement"
-        ]
-      },
-      "PageOfChampionSummary": {
-        "type": "object",
-        "properties": {
-          "items": {
-            "type": "array",
-            "items": {
-              "$ref": "#/components/schemas/ChampionSummary"
-            }
-          },
-          "page": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "pageSize": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "totalCount": {
-            "type": "integer",
-            "format": "int32"
-          }
-        },
-        "required": [
-          "items",
-          "page",
-          "pageSize",
-          "totalCount"
-        ]
-      },
-      "ChampionSummary": {
-        "type": "object",
-        "properties": {
-          "model": {
-            "type": "string"
-          },
-          "mode": {
-            "type": "string"
-          },
-          "formulaIdentity": {
-            "type": "string"
-          },
-          "universeDigest": {
-            "type": "string"
-          },
-          "signalDigest": {
-            "type": "string"
-          },
-          "observations": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "complete": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "coverage": {
-            "type": "number",
-            "format": "decimal"
-          },
-          "commonEligible": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "rankIc": {
-            "$ref": "#/components/schemas/NumericMetric"
-          },
-          "status": {
-            "type": "string"
-          },
-          "closedCycles": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "fills": {
-            "type": "integer",
-            "format": "int32"
-          },
-          "performance": {
-            "$ref": "#/components/schemas/PerformanceReport"
-          },
-          "evidenceClass": {
-            "type": "string"
-          }
-        },
-        "required": [
-          "model",
-          "mode",
-          "formulaIdentity",
-          "universeDigest",
-          "signalDigest",
-          "observations",
-          "complete",
-          "coverage",
-          "commonEligible",
-          "rankIc",
-          "status",
-          "closedCycles",
-          "fills",
-          "performance",
-          "evidenceClass"
         ]
       },
       "PageOfPromotionGate": {

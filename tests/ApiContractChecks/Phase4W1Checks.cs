@@ -26,6 +26,7 @@ public static class Phase4W1ApiChecks
         var original=new ModelResearchReadService(config);
         await using var app=ApiHost.Build(["--environment","Development","--StrategyCenter:Enabled","false","--RadarTracking:SchedulerEnabled","false","--InvestmentInsights:SchedulerEnabled","false"],b=>{
             b.WebHost.UseTestServer();b.Logging.ClearProviders();b.Services.AddSingleton(original);b.Services.AddSingleton(new HardeningReadService(config,original));
+            b.Services.AddSingleton(new ControlledResearchReadService(config,original,new HardeningReadService(config,original)));
             b.Services.AddAuthentication(o=>{o.DefaultAuthenticateScheme="phase4w1";o.DefaultChallengeScheme="phase4w1";o.DefaultForbidScheme="phase4w1";})
                 .AddScheme<AuthenticationSchemeOptions,TestAuth>("phase4w1",_=>{});
         });
@@ -67,9 +68,29 @@ public static class Phase4W1ApiChecks
         check((await http.GetAsync("/api/v1/research/model-runs/invalid/rebalance")).StatusCode==HttpStatusCode.BadRequest,"4W1 malformed id");
         check((await http.PostAsync(prefix+"rebalance",new StringContent("{}"))).StatusCode==HttpStatusCode.MethodNotAllowed,"4W1 no HTTP execution or approval");
         check(before.All(p=>p.Value.SequenceEqual(SHA256.HashData(File.ReadAllBytes(p.Key)))),"4W1 GET preserves immutable evidence");
+        var controlledRoutes=new[]{"controlled-readiness","source-lineage","rights-evaluation","real-baseline","trade-sample-validity","holdout-governance"};
+        foreach(var route in controlledRoutes) {
+            var response=await http.GetAsync(prefix+route);var body=await response.Content.ReadAsStringAsync();
+            check(response.IsSuccessStatusCode&&response.Headers.CacheControl?.NoStore==true&&!body.Contains(root),"4W2 actual HTTP sanitized no-store "+route);
+            check((await http.PostAsync(prefix+route,new StringContent("{}"))).StatusCode==HttpStatusCode.MethodNotAllowed,"4W2 read-only "+route);
+            check((await http.GetAsync("/api/v1/research/model-runs/"+Guid.NewGuid()+"/"+route)).StatusCode==HttpStatusCode.NotFound,"4W2 unknown run "+route);
+        }
+        var controlled=JsonNode.Parse(await http.GetStringAsync(prefix+"controlled-readiness"))!;
+        check(controlled["realBaseline"]!.GetValue<string>()=="NOT_RUN"&&controlled["realOos"]!.GetValue<string>()=="NOT_RUN"&&controlled["phase5"]!.GetValue<string>()=="LOCKED","4W2 missing real evidence explicit");
+        check(!controlled["limitations"]!["brokerFillValidated"]!.GetValue<bool>()&&!controlled["limitations"]!["fullCovarianceValidated"]!.GetValue<bool>(),"4W2 model limitations transported");
+        var rights=JsonNode.Parse(await http.GetStringAsync(prefix+"rights-evaluation"))!["items"]!.AsArray();
+        check(rights.Count==4&&rights.All(r=>r!["status"]!.GetValue<string>()=="BLOCKED"),"4W2 four independent current rights dimensions");
+        check(JsonNode.Parse(await http.GetStringAsync(prefix+"real-baseline"))!["totalCount"]!.GetValue<int>()==0,"4W2 no fabricated real baseline");
+        check((await http.GetAsync(prefix+"trade-sample-validity?pageSize=201")).StatusCode==HttpStatusCode.BadRequest,"4W2 pagination bound");
+        http.DefaultRequestHeaders.Remove("X-Test-Role");
+        foreach(var route in controlledRoutes)check((await http.GetAsync(prefix+route)).StatusCode==HttpStatusCode.Forbidden,"4W2 member denied "+route);
+        http.DefaultRequestHeaders.Remove("X-Test-User");
+        foreach(var route in controlledRoutes)check((await http.GetAsync(prefix+route)).StatusCode==HttpStatusCode.Unauthorized,"4W2 anonymous denied "+route);
+        http.DefaultRequestHeaders.Add("X-Test-User","alice");http.DefaultRequestHeaders.Add("X-Test-Role","Administrator");
         File.AppendAllText(Path.Combine(folder,"report.json")," ");var bad=await http.GetAsync(prefix+"rebalance");var error=await bad.Content.ReadAsStringAsync();
         check(bad.StatusCode==HttpStatusCode.ServiceUnavailable&&error.Contains("DATA_NOT_READY")&&!error.Contains(root),"4W1 corrupted evidence sanitized fail closed");
         var spec=WorkJournal.Api.OpenApi.ApiDocument.Create();
+        foreach(var route in controlledRoutes)check(spec["paths"]?["/api/v1/research/model-runs/{id}/"+route]?["get"] is not null,"4W2 OpenAPI "+route);
         foreach(var route in routes)check(spec["paths"]?["/api/v1/research/model-runs/{id}/"+route]?["get"] is not null,"4W1 OpenAPI "+route);
         check(spec["components"]?["schemas"]?["RebalanceRow"]?["properties"]?["targetShares"]?["format"]?.GetValue<string>()=="int64","4W1 shares int64 schema");
         check(spec["components"]?["schemas"]?["DailyRisk"]?["properties"]?["sectors"]?["additionalProperties"] is not null,"4W1 sector metric dictionary schema");

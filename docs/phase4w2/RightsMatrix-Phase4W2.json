@@ -1,0 +1,49 @@
+{
+  "version": "3.3.7",
+  "phase": "4W.2",
+  "codeCommitSha": "UNCOMMITTED_WORKING_TREE",
+  "generatedAt": "2026-12-13T14:09:34.203897+00:00",
+  "candidatePrimary": "DENIED_NOT_PROMOTED",
+  "phase5": "LOCKED",
+  "limitations": {
+    "executionModel": "ConservativeDailyOpen-v1",
+    "evidence": "DailyOHLCVSimulation",
+    "intradayOrderBookValidated": false,
+    "brokerFillValidated": false,
+    "guaranteedExecution": false,
+    "riskBudgetModel": "DiagonalCovarianceApproximation",
+    "fullCovarianceValidated": false,
+    "crossAssetCovarianceOptimization": false
+  },
+  "status": "BLOCKED",
+  "purposes": [
+    {
+      "purpose": "ACQUIRE",
+      "status": "BLOCKED",
+      "grant": null
+    },
+    {
+      "purpose": "STORE",
+      "status": "BLOCKED",
+      "grant": null
+    },
+    {
+      "purpose": "RESEARCH",
+      "status": "BLOCKED",
+      "grant": null
+    },
+    {
+      "purpose": "REDISTRIBUTE",
+      "status": "BLOCKED",
+      "grant": null
+    }
+  ],
+  "internalResearchRequiresRedistribute": false,
+  "currentRightsRevalidated": "Before execution, during sensitive transitions, before persistence, and on replay",
+  "reasons": [
+    "Independent current provider rights and pinned reviewer grants absent",
+    "Approved historical PIT dataset, benchmark, universe and execution archives absent",
+    "Independent corporate-action source approval absent"
+  ],
+  "documentDigest": "BF7BA0D6350B0B1F1D4D1587045A64F3307C91C3E06B4F3F771C28E34A27EC65"
+}
